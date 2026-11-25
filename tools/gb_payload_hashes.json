@@ -1,0 +1,585 @@
+{
+ "592991": {
+  "models/heroes_staging/wrecker/wrecker.vmdl_c": [
+   2201461,
+   "1c97c5033647d2e4"
+  ],
+  "models/heroes_staging/wrecker/wrecker_backup.vmdl_c": [
+   5021719,
+   "a9b567c68d0ac9b8"
+  ],
+  "models/heroes_staging/wrecker/materials/skin.vmat_c": [
+   4668,
+   "9ceef0027dc4b81e"
+  ]
+ },
+ "594818": {
+  "models/heroes_wip/abrams/abrams.vmdl_c": [
+   633846,
+   "386dce87f00a2e81"
+  ],
+  "panorama/images/heroes/hero_names/abrams_default.vmdl_c": [
+   713443,
+   "d0d12e102f5feaa2"
+  ],
+  "models/heroes_wip/abrams/abrams_gun_mat.vmat_c": [
+   4895,
+   "0c1a94ae2c1ea9cd"
+  ],
+  "models/heroes_wip/abrams/ball_black_mat.vmat_c": [
+   4927,
+   "5249876edffa447c"
+  ],
+  "models/heroes_wip/abrams/ball_orange_mat.vmat_c": [
+   4959,
+   "a9347b31a9f013c8"
+  ],
+  "models/heroes_wip/abrams/lebron_mat.vmat_c": [
+   4927,
+   "82fbc6891383a4cc"
+  ],
+  "panorama/images/heroes/hero_names/abrams_gun_mat.vmat_c": [
+   4895,
+   "0c1a94ae2c1ea9cd"
+  ],
+  "panorama/images/heroes/hero_names/ball_black_mat.vmat_c": [
+   4927,
+   "5249876edffa447c"
+  ],
+  "panorama/images/heroes/hero_names/ball_orange_mat.vmat_c": [
+   4959,
+   "a9347b31a9f013c8"
+  ],
+  "panorama/images/heroes/hero_names/lebron_mat.vmat_c": [
+   4927,
+   "82fbc6891383a4cc"
+  ]
+ },
+ "619131": {
+  "models/props_gameplay/soul_container/soul_container.vmdl_c": [
+   362095,
+   "d0ec59c373393699"
+  ],
+  "models/props_gameplay/soul_container/materials/labubu_1.vmat_c": [
+   4700,
+   "97ed006d17748576"
+  ]
+ },
+ "619268": {
+  "models/heroes_wip/mcginnis/mcginnis.vmdl_c": [
+   4381500,
+   "bf9f046f6d61514b"
+  ]
+ },
+ "620626": {
+  "models/heroes_staging/nano/nano_v2/nano.vmdl_c": [
+   4804401,
+   "a810f0f7cc2ad999"
+  ]
+ },
+ "623942": {
+  "models/heroes_staging/haze/haze.vmdl_c": [
+   2482979,
+   "d2ffe234dc609135"
+  ],
+  "models/heroes_staging/haze/materials/tec9.vmat_c": [
+   5163,
+   "07de3b67e909a2b5"
+  ]
+ },
+ "624294": {},
+ "626307": {
+  "models/npc/neutrals/materials/drain_hole_void.vmat_c": [
+   4300,
+   "79b84b458f5fe1fa"
+  ],
+  "models/npc/neutrals/materials/drain_hole_void_red.vmat_c": [
+   4380,
+   "3297245211bc2fa2"
+  ],
+  "models/npc/neutrals/materials/drain_hole_void_yellow.vmat_c": [
+   4396,
+   "6308a7faa3a29742"
+  ],
+  "models/npc/neutrals/materials/drain_neutral_01.vmat_c": [
+   5627,
+   "9fe5324b83e35b1b"
+  ],
+  "models/npc/neutrals/materials/drain_neutral_02.vmat_c": [
+   5643,
+   "4f097365f4b85831"
+  ],
+  "models/npc/neutrals/materials/drain_neutral_02_default.vmat_c": [
+   5403,
+   "f8e1af64a28dc126"
+  ],
+  "models/npc/neutrals/materials/drain_neutral_03.vmat_c": [
+   5643,
+   "601837f46e342012"
+  ],
+  "models/npc/neutrals/materials/drain_neutral_03_default.vmat_c": [
+   5387,
+   "bb73cec1a2fcad97"
+  ],
+  "models/npc/neutrals/materials/neutral_drain_cover_01.vmat_c": [
+   4396,
+   "361a34be351ce826"
+  ],
+  "models/npc/neutrals/materials/neutral_eye_rimglow.vmat_c": [
+   5279,
+   "e89bf34c54dc5f0a"
+  ],
+  "models/npc/neutrals/materials/neutral_eye_rimglow_red.vmat_c": [
+   5327,
+   "b2439048d733bfaa"
+  ],
+  "models/npc/neutrals/materials/neutral_eye_rimglow_yellow.vmat_c": [
+   5343,
+   "17c508316a8f27a0"
+  ]
+ },
+ "632723": {
+  "models/abilities/nano_catform_model.vmdl_c": [
+   301076,
+   "df4bb68e4e8d9f5d"
+  ],
+  "models/abilities/nano_catform_model_backup.vmdl_c": [
+   477213,
+   "23e52b6560d56ee0"
+  ],
+  "materials/particle/abilities/nano/black.vmat_c": [
+   5343,
+   "b375da362da68641"
+  ],
+  "materials/particle/abilities/nano/nano_cat_translucent.vmat_c": [
+   5835,
+   "53900dd1087deb3d"
+  ],
+  "materials/particle/abilities/nano/wing.vmat_c": [
+   5423,
+   "3cc2ac28cf07fd5a"
+  ],
+  "materials/particle/abilities/nano/yellow.vmat_c": [
+   5359,
+   "0a41f293d74afd69"
+  ]
+ },
+ "641750": {
+  "models/heroes_staging/haze/haze.vmdl_c": [
+   2232310,
+   "ceff50ba16359a24"
+  ],
+  "models/heroes_staging/haze/haze_backup.vmdl_c": [
+   2886820,
+   "edf896cae5e7db05"
+  ],
+  "models/heroes_staging/haze/materials/body.vmat_c": [
+   5327,
+   "95dd8a4c73b60c74"
+  ],
+  "models/heroes_staging/haze/materials/bullet.vmat_c": [
+   5215,
+   "18a5b7bba7ad0017"
+  ],
+  "models/heroes_staging/haze/materials/bullet_silver.vmat_c": [
+   5263,
+   "e35dc03714b8ff83"
+  ],
+  "models/heroes_staging/haze/materials/colt.vmat_c": [
+   5455,
+   "c3435121040b657c"
+  ],
+  "models/heroes_staging/haze/materials/digital_cameo.vmat_c": [
+   5375,
+   "6fec0c69805df3b1"
+  ],
+  "models/heroes_staging/haze/materials/eyes.vmat_c": [
+   5359,
+   "e0a6addaa21e458b"
+  ],
+  "models/heroes_staging/haze/materials/hair_pink.vmat_c": [
+   5407,
+   "f34ae9a521de3e50"
+  ],
+  "models/heroes_staging/haze/materials/hair_purple.vmat_c": [
+   5439,
+   "086805ed821e866a"
+  ],
+  "models/heroes_staging/haze/materials/tail.vmat_c": [
+   5295,
+   "2717327f1feeb80b"
+  ]
+ },
+ "644930": {
+  "models/heroes_staging/haze/haze_backup.vmdl_c": [
+   2885443,
+   "3ae55fe20955c438"
+  ],
+  "models/heroes_staging/haze/knives.vmdl_c": [
+   1180026,
+   "0bc463b4c44e4945"
+  ],
+  "models/heroes_staging/operative/operative.vmdl_c": [
+   3406063,
+   "069a3bf93c0ff801"
+  ],
+  "models/heroes_staging/vandal/vandal.vmdl_c": [
+   5273656,
+   "91b53516c06fdf0c"
+  ],
+  "models/heroes_staging/viper/fathom.vmdl_c": [
+   4042189,
+   "517f34109ed46108"
+  ],
+  "models/heroes_staging/viper/kali.vmdl_c": [
+   2021115,
+   "ba35d8747c565415"
+  ],
+  "models/heroes_staging/wrecker/wrecker.vmdl_c": [
+   4678226,
+   "a89f346934cc7fd7"
+  ],
+  "models/heroes_wip/pocket/trapper.vmdl_c": [
+   3332429,
+   "83fe0b1448b09298"
+  ],
+  "models/heroes_staging/haze_v2/materials/fr_haze_v2.vmat_c": [
+   5851,
+   "4a8c1d0967a06fbb"
+  ],
+  "models/heroes_staging/synth/materials/pocket_gun_v2.vmat_c": [
+   5103,
+   "031716b3fcb176a8"
+  ],
+  "models/heroes_staging/vandal/materials/vandal_shape_arms.vmat_c": [
+   4703,
+   "3e757e6667a0de61"
+  ],
+  "models/heroes_staging/vandal/materials/vandal_shape_body.vmat_c": [
+   5103,
+   "9a3a7b4399815da4"
+  ],
+  "models/heroes_staging/vandal/materials/vandal_shape_head.vmat_c": [
+   5183,
+   "74722331b86d871d"
+  ],
+  "models/heroes_staging/vandal/materials/vandal_urn.vmat_c": [
+   4232,
+   "7f52dada03d07dff"
+  ],
+  "models/heroes_staging/viper/materials/kali_armor.vmat_c": [
+   5039,
+   "f3a3c9a109f31a43"
+  ],
+  "models/heroes_staging/viper/materials/slork_armor.vmat_c": [
+   5359,
+   "cb8fed6968db1f4a"
+  ],
+  "models/heroes_staging/viper/materials/slork_body.vmat_c": [
+   4959,
+   "d71f0d644f7846b0"
+  ],
+  "models/heroes_staging/viper/materials/slork_bone.vmat_c": [
+   4927,
+   "09cd683987a70c55"
+  ],
+  "models/heroes_staging/viper/materials/slork_pants.vmat_c": [
+   4959,
+   "af92a800f11b3495"
+  ],
+  "models/heroes_staging/wraith_magician/materials/wraith_head.vmat_c": [
+   5531,
+   "eed523d3b95ff998"
+  ],
+  "models/heroes_wip/pocket/materials/trapper_body.vmat_c": [
+   4991,
+   "c5929f8f0a510182"
+  ],
+  "models/heroes_wip/pocket/materials/trapper_head.vmat_c": [
+   5295,
+   "59f846fb661e2654"
+  ],
+  "models/heroes_wip/pocket/materials/trapper_suitcase.vmat_c": [
+   5391,
+   "817270714fdc9c8a"
+  ]
+ },
+ "653836": {
+  "models/heroes_wip/fencer/fencer.vmdl_c": [
+   2973593,
+   "b17ba9fd2c174de9"
+  ],
+  "models/heroes_wip/fencer/materials/renone.vmat_c": [
+   5007,
+   "f2858ba6a7c0f346"
+  ],
+  "models/heroes_wip/fencer/materials/renthree.vmat_c": [
+   5103,
+   "9d6a0343e3c62acf"
+  ],
+  "models/heroes_wip/fencer/materials/rentwo.vmat_c": [
+   5439,
+   "12759ec5ef03a82d"
+  ],
+  "models/heroes_wip/fencer/materials/saber_outline.vmat_c": [
+   5423,
+   "d84c99c66d0d710b"
+  ],
+  "models/heroes_wip/fencer/materials/sword.vmat_c": [
+   5839,
+   "3b71aae51f3aa0c8"
+  ]
+ },
+ "658752": {
+  "models/heroes_wip/fencer/fencer.vmdl_c": [
+   2794799,
+   "5aca886c7373557f"
+  ],
+  "models/heroes_wip/fencer/materials/body.vmat_c": [
+   5259,
+   "97cc2ced96caebac"
+  ],
+  "models/heroes_wip/fencer/materials/eyes.vmat_c": [
+   5403,
+   "77405822cd993dda"
+  ],
+  "models/heroes_wip/fencer/materials/fur.vmat_c": [
+   5499,
+   "6b3541860699e7b9"
+  ],
+  "models/heroes_wip/fencer/materials/metals.vmat_c": [
+   5419,
+   "84b2f249fc743e07"
+  ]
+ },
+ "665822": {
+  "models/heroes_wip/fencer/fencer.vmdl_c": [
+   1323900,
+   "cb85ef684ad591f1"
+  ],
+  "models/heroes_wip/fencer/materials/limbus_body.vmat_c": [
+   5215,
+   "ab46fcef1c471df6"
+  ],
+  "models/heroes_wip/fencer/materials/limbus_cape.vmat_c": [
+   5231,
+   "203105aa17cfcc50"
+  ],
+  "models/heroes_wip/fencer/materials/limbus_hair.vmat_c": [
+   5215,
+   "edbb4cbf06ca5433"
+  ],
+  "models/heroes_wip/fencer/materials/limbus_weapons.vmat_c": [
+   5247,
+   "0525225f5b11cf5e"
+  ]
+ },
+ "668772": {
+  "models/heroes_wip/necro/necro.vmdl_c": [
+   1693336,
+   "0be05ee2ddc92e1a"
+  ],
+  "weapons/models/knife/knife_butterfly/materials/weapon_knife_butterfly.vmat_c": [
+   5354,
+   "3ed4a1f948ad6ad6"
+  ],
+  "weapons/models/knife/knife_butterfly/materials/weapon_knife_butterfly_2.vmat_c": [
+   5263,
+   "1fe633d67ec70c2c"
+  ]
+ },
+ "675565": {},
+ "685208": {},
+ "686138": {
+  "models/abilities/astro_explosive.vmdl_c": [
+   47167,
+   "c4d9bd313e033856"
+  ],
+  "models/abilities/materials/can.vmat_c": [
+   5099,
+   "2407b203dbe92321"
+  ],
+  "models/abilities/materials/metal.vmat_c": [
+   5035,
+   "c7586835e9c5abdc"
+  ]
+ },
+ "687330": {
+  "models/heroes_staging/haze/haze.vmdl_c": [
+   2350646,
+   "50f03d7bf18900e4"
+  ]
+ },
+ "687431": {
+  "models/heroes_staging/magician_v2/magician.vmdl_c": [
+   5893313,
+   "e7141fe76290e11d"
+  ],
+  "models/heroes_staging/magician/materials/body.vmat_c": [
+   4779,
+   "43ed3a6bd628d4b9"
+  ],
+  "models/heroes_staging/magician/materials/clothes.vmat_c": [
+   4779,
+   "7647ae107e97447d"
+  ],
+  "models/heroes_staging/magician/materials/eyes.vmat_c": [
+   5099,
+   "6ad5e2fc7e0f537a"
+  ],
+  "models/heroes_staging/magician/materials/hair.vmat_c": [
+   4779,
+   "d3b84166968b4061"
+  ],
+  "models/heroes_staging/magician/materials/skirt.vmat_c": [
+   4795,
+   "7308dd1812b1d4c6"
+  ]
+ },
+ "692786": {
+  "models/heroes_wip/ivy/ivy.vmdl_c": [
+   2749365,
+   "ac9c45012bed01d6"
+  ]
+ },
+ "695176": {
+  "models/heroes_wip/wraith/wraith.vmdl_c": [
+   3544244,
+   "79f7a9cca292e2e4"
+  ],
+  "models/heroes_wip/wraith/materials/000000003180.vmat_c": [
+   4811,
+   "de174217802101ef"
+  ],
+  "models/heroes_wip/wraith/materials/0000000082fb.vmat_c": [
+   5051,
+   "ae826b33608c807e"
+  ],
+  "models/heroes_wip/wraith/materials/00000000985c.vmat_c": [
+   4811,
+   "02e894b7b018778c"
+  ],
+  "models/heroes_wip/wraith/materials/00000000985d.vmat_c": [
+   4811,
+   "65fa4ee20f4a7863"
+  ],
+  "models/heroes_wip/wraith/materials/00000000985f.vmat_c": [
+   4827,
+   "9fc921e5b908de58"
+  ],
+  "models/heroes_wip/wraith/materials/000000009860.vmat_c": [
+   5403,
+   "fac6a5d118a3b78a"
+  ],
+  "models/heroes_wip/wraith/materials/00000000988a.vmat_c": [
+   5163,
+   "9e59725e5a9ad45c"
+  ],
+  "models/heroes_wip/wraith/materials/eyebrows.vmat_c": [
+   5195,
+   "05650b047a773f9d"
+  ],
+  "models/heroes_wip/wraith/materials/hair.vmat_c": [
+   4843,
+   "6ae530a1c3886c6a"
+  ]
+ },
+ "696578": {
+  "models/heroes_wip/pocket/pocket.vmdl_c": [
+   16974493,
+   "b99ecf326f044a06"
+  ]
+ },
+ "697789": {
+  "models/heroes_wip/inferno/inferno.vmdl_c": [
+   690915,
+   "c110f357b21b3516"
+  ],
+  "models/heroes_wip/inferno/materials/body.vmat_c": [
+   5019,
+   "82ae838853eb4867"
+  ]
+ },
+ "698733": {
+  "models/heroes_staging/chrono/chrono.vmdl_c": [
+   4808546,
+   "ee05014236903426"
+  ],
+  "models/heroes_staging/chrono/materials/moa_body.vmat_c": [
+   5339,
+   "6cbf2989c2b66e0f"
+  ],
+  "models/heroes_staging/chrono/materials/moa_head.vmat_c": [
+   5259,
+   "e283e61f5cc6c539"
+  ],
+  "models/heroes_staging/chrono/materials/moa_turret.vmat_c": [
+   5051,
+   "dcdd52a9153162ca"
+  ]
+ },
+ "701952": {
+  "models/heroes_staging/haze/materials/hazev2.vmat_c": [
+   5099,
+   "8557e36e65fc4577"
+  ],
+  "models/heroes_staging/haze/materials/hazev2_head.vmat_c": [
+   5035,
+   "679f0be21847b926"
+  ],
+  "models/heroes_staging/haze/materials/hazev2_headsmoke.vmat_c": [
+   5963,
+   "0ef73ce705224337"
+  ],
+  "models/heroes_staging/haze/materials/hazev2_headsmoke_invis.vmat_c": [
+   6347,
+   "07503048204baf45"
+  ],
+  "models/heroes_staging/haze/materials/hazev2_headsmoke_shell.vmat_c": [
+   5995,
+   "1099644bc685d3ab"
+  ],
+  "models/heroes_staging/haze/materials/hazev2_head_invis.vmat_c": [
+   5355,
+   "fccf0fcf49f63ac4"
+  ],
+  "models/heroes_staging/haze/materials/haze_backpack.vmat_c": [
+   5371,
+   "1aa2a720fed4b102"
+  ],
+  "models/heroes_staging/haze/materials/haze_body.vmat_c": [
+   4939,
+   "edc94f837d730271"
+  ],
+  "models/heroes_staging/haze/materials/haze_body_smoke.vmat_c": [
+   4939,
+   "c9efbfb0d4fdfdf0"
+  ],
+  "models/heroes_staging/haze/materials/haze_gun_smoke.vmat_c": [
+   4939,
+   "30d6bb2e29ecbced"
+  ],
+  "models/heroes_staging/haze/materials/haze_head.vmat_c": [
+   5003,
+   "4ccdcffd2186b18e"
+  ],
+  "models/heroes_staging/haze/materials/haze_head_smoke.vmat_c": [
+   5195,
+   "32365074efd1efba"
+  ],
+  "models/heroes_staging/haze_v2/materials/haze_v2_gun.vmat_c": [
+   5275,
+   "67bb3cd6fc3c434c"
+  ]
+ },
+ "705887": {
+  "models/heroes_wip/drifter/drifter.vmdl_c": [
+   3116405,
+   "460e723fafcff8ab"
+  ],
+  "models/heroes_wip/drifter/materials/head_0.vmat_c": [
+   4875,
+   "fa9a570236caebf0"
+  ]
+ }
+}

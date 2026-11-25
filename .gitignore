@@ -18,3 +18,10 @@ node_modules/
 
 # preview build scratch (VPK downloads + exported GLBs)
 _previews/
+
+# GameBanana cross-reference scratch: the metadata cache tools/gb_intake.py
+# fills, the packages it downloads, and the ad-hoc scan dumps a run leaves in
+# the repo root. All of it is regenerated on demand.
+_gbmeta/
+_gbpkg/
+_*.json

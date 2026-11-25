@@ -40,8 +40,16 @@ function stripGlb(buf) {
     off += 8 + len;
   }
   if (!json) throw new Error("no JSON chunk");
+  const materialNames = json.materials || [];
+  const materialSlots = (json.meshes || []).map(mesh => ({
+    mesh: mesh.name || "",
+    slots: (mesh.primitives || []).map(primitive => {
+      const material = primitive.material == null ? null : materialNames[primitive.material];
+      return material?.name || null;
+    }),
+  }));
   const dropped = {
-    materials: json.materials?.length ?? 0,
+    materials: materialNames.length,
     textures: json.textures?.length ?? 0,
     images: json.images?.length ?? 0,
   };
@@ -70,7 +78,7 @@ function stripGlb(buf) {
   }
   const out = Buffer.concat(parts);
   out.writeUInt32LE(out.length, 8);
-  return { out, dropped };
+  return { out, dropped, materialSlots };
 }
 
 const manifest = JSON.parse(readFileSync(MANIFEST, "utf8"));
@@ -87,6 +95,7 @@ for (const mod of manifest.mods) {
 let copied = 0;
 let glbs = 0;
 const remap = new Map();
+const slotMaps = new Map();
 for (const src of files) {
   if (!src.startsWith(SRC_ROOT)) throw new Error(`unexpected path outside ${SRC_ROOT}: ${src}`);
   if (!existsSync(src)) throw new Error(`missing: ${src}`);
@@ -102,8 +111,9 @@ for (const src of files) {
   }
   mkdirSync(dirname(dst), { recursive: true });
   if (src.toLowerCase().endsWith(".glb")) {
-    const { out, dropped } = stripGlb(readFileSync(src));
+    const { out, dropped, materialSlots } = stripGlb(readFileSync(src));
     writeFileSync(dst, out);
+    slotMaps.set(src, materialSlots);
     glbs++;
     console.log(`  glb ${src} -> ${dst}  (dropped ${dropped.materials} materials, ${dropped.textures} textures, ${dropped.images} images, ${statSync(src).size} -> ${out.length} bytes)`);
   } else {
@@ -116,7 +126,9 @@ if (!DRY) {
   let rewrites = 0;
   for (const mod of manifest.mods) {
     if (mod.browserModel) {
-      mod.browserModel = remap.get(mod.browserModel);
+      const sourceModel = mod.browserModel;
+      mod.browserModel = remap.get(sourceModel);
+      if (slotMaps.has(sourceModel)) mod.browserMaterialSlots = slotMaps.get(sourceModel);
       rewrites++;
     }
     for (const mat of mod.nprMaterials ?? []) {

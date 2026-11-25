@@ -72,7 +72,6 @@ for m in mpm["mods"]:
 # "assets/previews/...", but the Blender exporter writes channel URLs as bare
 # "previews/...". The page fetches channel URLs verbatim, so the bare form
 # 404s. Normalize every channel to the "assets/..." form.
-#
 # VRF writes a 1x1 PNG wherever the .vmat declares a constant vector
 # (TextureNormal1, TextureAmbientOcclusion1, TextureRoughness1, ...). Those are
 # constants, not textures - but a 1x1 load succeeds, so the viewer's "channel

@@ -92,10 +92,13 @@ def model_paths(vpk: str):
     return MODEL_RE.findall(out.stdout)
 
 
-def export_glb(vpk: str, inner: str, out_stem: str) -> str:
+def export_glb(vpk: str, inner: str, out_stem: str, game: str = "") -> str:
     """VRF emits <stem>.glb plus a <stem>_physics.glb sidecar; keep only the model."""
     args = [VRF, "-i", vpk, "-d", "--vpk_filepath", inner, "-o", out_stem + ".glb",
-            "--gltf_export_format", "glb", "--gltf_export_materials"]
+            "--gltf_export_format", "glb", "--gltf_export_materials",
+            "--gltf_export_animations", "--gltf_export_extras"]
+    if game:
+        args += ["--game", game]
     subprocess.run(args, capture_output=True, text=True, timeout=900)
     return out_stem + ".glb"
 
@@ -104,13 +107,19 @@ def glb_stats(path: str) -> dict:
     if not os.path.exists(path):
         return {"error": "missing"}
     d = open(path, "rb").read()
+    if len(d) < 12:
+        return {"error": "missing-or-empty"}
     magic, version, length = struct.unpack_from("<4sII", d, 0)
     stats = {"bytes": len(d), "valid": magic == b"glTF" and version == 2 and length == len(d)}
     off = 12
     while off + 8 <= length:
         clen, ctype = struct.unpack_from("<I4s", d, off)
         if ctype == b"JSON":
-            j = json.loads(d[off + 8:off + 8 + clen].decode("utf-8"))
+            # GLB JSON chunks are padded to a 4-byte boundary with spaces or
+            # NUL bytes. Source2Viewer emits valid padded chunks; strip only
+            # that transport padding before parsing the JSON.
+            chunk = d[off + 8:off + 8 + clen].rstrip(b"\x00 \t\r\n")
+            j = json.loads(chunk.decode("utf-8"))
             stats["meshes"] = len(j.get("meshes", []))
             stats["materials"] = len(j.get("materials", []))
             stats["images"] = len(j.get("images", []))
@@ -123,9 +132,11 @@ def main() -> int:
     ap.add_argument("--id", help="drive filename stem, e.g. sly_haze")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--offset", type=int, default=0, help="skip this many featured VPKs")
     ap.add_argument("--estimate", type=int, default=0, help="print a Pages budget for N mods")
     ap.add_argument("--mb-per-mod", type=float, default=3.5, help="measured geometry size")
     ap.add_argument("--page-budget-mb", type=float, default=1024.0)
+    ap.add_argument("--game", default="", help="game directory for resolving base-game dependencies")
     args = ap.parse_args()
 
     if args.estimate:
@@ -143,6 +154,8 @@ def main() -> int:
     elif not args.all:
         print("pick one with --id, or pass --all")
         return 2
+    if args.offset:
+        files = files[args.offset:]
     if args.limit:
         files = files[:args.limit]
     if not files:
@@ -162,7 +175,7 @@ def main() -> int:
         if not models:
             print("%-34s no .vmdl_c in the vpk" % f["name"])
             continue
-        glb = export_glb(vpk, models[0], os.path.join(OUT, stem))
+        glb = export_glb(vpk, models[0], os.path.join(OUT, stem), args.game)
         st = glb_stats(glb)
         if not st.get("valid"):
             print("%-34s export failed: %s" % (f["name"], st))

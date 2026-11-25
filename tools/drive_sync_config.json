@@ -1,30 +1,211 @@
 {
-  "source": "google-drive",
-  "folderId": "1yAQkguc1k1d2HncEdFA6d4ttaFomYZ-M",
-  "folderUrl": "https://drive.google.com/drive/folders/1yAQkguc1k1d2HncEdFA6d4ttaFomYZ-M",
-  "public": true,
-  "include": [
-    ".vpk",
-    ".zip",
-    ".mrpack",
-    ".txt"
-  ],
-  "exclude": [
-    ".gif"
-  ],
-  "generatedOutputs": [
-    "tools/catalog.json",
-    "tools/drive_index.json",
-    "tools/vpk_targets.json",
-    "tools/model_preview_manifest.json"
-  ],
-  "previewPolicy": "download-and-process-temporarily; never require source files to be committed",
-  "notes": ".vpk = Deadlock mods; .zip/.mrpack = Minecraft packs playable on the Monkestation partner servers; .txt = install/code notes.",
-  "ignore": [
-    "openlock_codes",
-    "openlock_codes.txt"
-  ],
-  "excludePaths": [
-    "not_featured"
-  ]
+ "source": "google-drive",
+ "folderId": "1yAQkguc1k1d2HncEdFA6d4ttaFomYZ-M",
+ "folderUrl": "https://drive.google.com/drive/folders/1yAQkguc1k1d2HncEdFA6d4ttaFomYZ-M",
+ "public": true,
+ "include": [
+  ".vpk",
+  ".zip",
+  ".mrpack",
+  ".txt"
+ ],
+ "exclude": [
+  ".gif"
+ ],
+ "generatedOutputs": [
+  "tools/catalog.json",
+  "tools/drive_index.json",
+  "tools/vpk_targets.json",
+  "tools/model_preview_manifest.json"
+ ],
+ "previewPolicy": "download-and-process-temporarily; never require source files to be committed",
+ "notes": ".vpk = Deadlock mods; .zip/.mrpack = Minecraft packs playable on the Monkestation partner servers; .txt = install/code notes.",
+ "ignore": [
+  "openlock_codes",
+  "openlock_codes.txt"
+ ],
+ "excludePaths": [
+  "not_featured"
+ ],
+ "gbDuplicates": {
+  "ava_headed_calico.vpk": {
+   "gb": "620626",
+   "gbName": "Ava-Headed Calico",
+   "tier": "strong",
+   "driveId": "1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX",
+   "evidence": [
+    "nano_card_critical_psd.vtex_c",
+    "nano_card_gloat_psd.vtex_c",
+    "nano_card_psd.vtex_c",
+    "nano_mm_psd.vtex_c"
+   ]
+  },
+  "blazion_inferno.vpk": {
+   "gb": "697789",
+   "gbName": "Blazion (Mega Blaziken) as Infernus [Commission]",
+   "tier": "strong",
+   "driveId": "1-hESOnuaaTzVeNqtyhClcdilbITQJQTh",
+   "evidence": [
+    "body.vmat_c"
+   ]
+  },
+  "cloakless_pocket_no_scarf.vpk": {
+   "gb": "696578",
+   "gbName": "Cloakless Pocket",
+   "tier": "model-only",
+   "driveId": "1QSMiu68dXhazkoN_TRDzzjV2agB5d_nx",
+   "evidence": [
+    "models/heroes_wip/pocket/pocket.vmdl_c"
+   ]
+  },
+  "cloakless_pocket_with_scarf.vpk": {
+   "gb": "696578",
+   "gbName": "Cloakless Pocket",
+   "tier": "exact",
+   "driveId": "12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h",
+   "evidence": [
+    "models/heroes_wip/pocket/pocket.vmdl_c"
+   ]
+  },
+  "gamma_doppler_graves.vpk": {
+   "gb": "668772",
+   "gbName": "Gamma Doppler Graves",
+   "tier": "strong",
+   "driveId": "1BzbR0k233CEd04Dkr7qduRNYK80VkQmM",
+   "evidence": [
+    "weapon_knife_butterfly.vmat_c",
+    "weapon_knife_butterfly_2.vmat_c"
+   ]
+  },
+  "gun_turret_mcginnis_v2.vpk": {
+   "gb": "619268",
+   "gbName": "Gun Turret McGinnis V2",
+   "tier": "exact",
+   "driveId": "1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h",
+   "evidence": [
+    "models/heroes_wip/mcginnis/mcginnis.vmdl_c"
+   ]
+  },
+  "ivy_with_big_wings.vpk": {
+   "gb": "692786",
+   "gbName": "Ivy with a MASSIVE wingspan",
+   "tier": "exact",
+   "driveId": "1hUozsl1JEr6yDfJyyz6Dn4kN-w2q_Rc0",
+   "evidence": [
+    "models/heroes_wip/ivy/ivy.vmdl_c"
+   ]
+  },
+  "jungle_creep_haze.vpk": {
+   "gb": "626307",
+   "gbName": "Glowing Jungle Creeps recolor",
+   "tier": "title",
+   "driveId": "1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi",
+   "evidence": [
+    "Glowing Jungle Creeps recolor == Glowing Jungle Creeps recolor"
+   ]
+  },
+  "limbus.vpk": {
+   "gb": "665822",
+   "gbName": "Sancho Mod (Apollo)",
+   "tier": "strong",
+   "driveId": "1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi",
+   "evidence": [
+    "limbus_body.vmat_c",
+    "limbus_cape.vmat_c",
+    "limbus_hair.vmat_c",
+    "limbus_weapons.vmat_c"
+   ]
+  },
+  "matara_magician.vpk": {
+   "gb": "687431",
+   "gbName": "Okina Matara Sinclair skin",
+   "tier": "strong",
+   "driveId": "17UrGoCqa_hEo_MXso-a3jEyM72amFOF-",
+   "evidence": [
+    "body.vmat_c",
+    "clothes.vmat_c",
+    "eyes.vmat_c",
+    "hair.vmat_c"
+   ]
+  },
+  "moa_chrono.vpk": {
+   "gb": "698733",
+   "gbName": "Moa from Warframe over Paradox",
+   "tier": "strong",
+   "driveId": "1lMP_r5eEN-GwvjtT8O75vfU4fDNEjnHx",
+   "evidence": [
+    "moa_body.vmat_c",
+    "moa_head.vmat_c",
+    "moa_turret.vmat_c"
+   ]
+  },
+  "noir-kodak-trix-400.vpk": {
+   "gb": "685208",
+   "gbName": "Noir Kodak Tri-x 400 PostProcessing",
+   "tier": "title",
+   "driveId": "1DBRaHeWecHVVWEnNKFQMc5zqUbrZ980S",
+   "evidence": [
+    "Noir Kodak Tri-X 400 == Noir Kodak Tri-x 400 PostProcessing"
+   ]
+  },
+  "sly_haze.vpk": {
+   "gb": "687330",
+   "gbName": "Sly Haze",
+   "tier": "model-only",
+   "driveId": "1y39qRsBdLEaD9rIZel1Mea8rJtyySkzQ",
+   "evidence": [
+    "models/heroes_staging/haze/haze.vmdl_c"
+   ]
+  },
+  "sly_haze_creature.vpk": {
+   "gb": "687330",
+   "gbName": "Sly Haze",
+   "tier": "exact",
+   "driveId": "1IOl9pTrgkmVX0OFaaxlF9YWLPiQXPBTm",
+   "evidence": [
+    "models/heroes_staging/haze/haze.vmdl_c"
+   ]
+  },
+  "sombra_wraith_wip.vpk": {
+   "gb": "695176",
+   "gbName": "Sombra Wraith Skin (Overwatch 2)",
+   "tier": "strong",
+   "driveId": "1joG-AqFEZfHRHrIuQ-ulKrR3L-mESpIo",
+   "evidence": [
+    "000000003180.vmat_c",
+    "0000000082fb.vmat_c",
+    "00000000985c.vmat_c",
+    "00000000985d.vmat_c"
+   ]
+  },
+  "tec-9_bobbyakimbo_haze.vpk": {
+   "gb": "623942",
+   "gbName": "Tec-9 bobbyakimbo Haze Refreshed",
+   "tier": "strong",
+   "driveId": "1i4f5CJjl6QBwMpxvJ-D_Y5IuZKf0cnrT",
+   "evidence": [
+    "tec9.vmat_c"
+   ]
+  },
+  "villince.vpk": {
+   "gb": "658752",
+   "gbName": "Villince The Nargacuga As Apollo",
+   "tier": "strong",
+   "driveId": "1szRtfsVvt8Hnee2W95QwmeUdJdrP5zdp",
+   "evidence": [
+    "body.vmat_c",
+    "eyes.vmat_c",
+    "fur.vmat_c",
+    "metals.vmat_c"
+   ]
+  }
+ },
+ "gbDuplicatesHeld": {
+  "face_drifter.vpk": {
+   "gb": "705887",
+   "gbName": "EVIL A$$ DYLAN",
+   "tier": "strong",
+   "reason": "the GameBanana card is hidden (nsfwx), so removing the Drive card would hide the mod"
+  }
+ }
 }

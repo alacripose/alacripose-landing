@@ -104,6 +104,9 @@ def main() -> int:
     cfg = json.load(io.open(CONFIG, encoding="utf-8"))
     root = cfg["folderId"]
     ignored = set(cfg.get("ignore") or [])
+    # releases that are also published on GameBanana are de-duplicated by
+    # tools/gb_precedence.py, so a re-scan must not treat them as missing
+    ignored |= set((cfg.get("gbDuplicates") or {}).keys())
     EXCLUDED[:] = cfg.get("excludePaths") or []
     print("scanning Drive folder %s (depth %d)" % (root, args.depth))
 

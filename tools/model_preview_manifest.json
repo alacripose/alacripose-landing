@@ -16,10 +16,10 @@
   },
   "mods": [
     {
-      "id": "mayu",
+      "id": "drive:11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g",
       "label": "Mayu over The Doorman",
       "root": "external-vpk://11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g",
-      "sourceId": "11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g",
+      "source": "drive",
       "model": "models/heroes_wip/doorman_v2/doorman.vmdl_c",
       "materials": "models/heroes_wip/doorman_v2/materials",
       "materialFiles": [
@@ -33,19 +33,13 @@
       "featureMaps": [
         "base_color",
         "normal",
-        "roughness",
-        "metalness",
         "ambient_occlusion",
-        "tint_mask",
-        "tint_color",
-        "subsurface_scattering",
         "npr_outline_mask",
         "rim_light_mask",
-        "transmissive_color"
+        "roughness",
+        "transmissive_color",
+        "tint_mask"
       ],
-      "notes": "Complete model source with body, head, hair, hoodie, collar, and weapon materials. Scanned: 42 entries in VPK.",
-      "materialSource": "drive-vpk",
-      "browserModel": "assets/preview-models/mayu/glb/models/heroes_wip/doorman_v2/doorman.glb",
       "files": [
         "models/heroes_wip/doorman_v2/doorman.vmdl",
         "models/heroes_wip/doorman_v2/materials/body.vmat",
@@ -56,6 +50,52 @@
         "models/heroes_wip/doorman_v2/materials/hoodie.vmat"
       ],
       "textureCount": 34,
+      "notes": "Scanned: 42 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/mayu.glb",
+      "browserMaterialSlots": [
+        {
+          "mesh": "models\\heroes_wip\\doorman_v2\\doorman.vmdl_c.doorman",
+          "slots": [
+            "body",
+            "collar",
+            null,
+            "deagle"
+          ]
+        },
+        {
+          "mesh": "models\\heroes_wip\\doorman_v2\\doorman.vmdl_c.doorman_keyglow",
+          "slots": [
+            null
+          ]
+        },
+        {
+          "mesh": "models\\heroes_wip\\doorman_v2\\doorman.vmdl_c.reload_door",
+          "slots": [
+            null,
+            null
+          ]
+        },
+        {
+          "mesh": "models\\heroes_wip\\doorman_v2\\doorman.vmdl_c.parry_door",
+          "slots": [
+            null,
+            null
+          ]
+        },
+        {
+          "mesh": "models\\heroes_wip\\doorman_v2\\doorman.vmdl_c.head",
+          "slots": [
+            "hair",
+            "head"
+          ]
+        },
+        {
+          "mesh": "models\\heroes_wip\\doorman_v2\\doorman.vmdl_c.gun",
+          "slots": [
+            "deagle"
+          ]
+        }
+      ],
       "nprMaterials": [
         {
           "name": "body",
@@ -401,13 +441,649 @@
             "g_flHighlightTintBrightness1": "1"
           }
         }
-      ]
+      ],
+      "materialSource": "drive-vpk",
+      "browserMaterialSource": "embedded-glb"
     },
     {
-      "id": "weiss",
-      "label": "Weiss over Apollo",
+      "id": "drive:16Em3TBg-TAaATdY9tlGw0MGaZH579S0W",
+      "label": "Xenomorph over Drifter",
+      "root": "external-vpk://16Em3TBg-TAaATdY9tlGw0MGaZH579S0W",
+      "source": "drive",
+      "model": "models/heroes_wip/drifter/drifter.vmdl_c",
+      "materials": "models/heroes_wip/drifter/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "head.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/drifter/drifter.vmdl",
+        "models/heroes_wip/drifter/materials/body.vmat",
+        "models/heroes_wip/drifter/materials/head.vmat"
+      ],
+      "textureCount": 29,
+      "notes": "Scanned: 54 entries in the VPK."
+    },
+    {
+      "id": "drive:16wSSIjPunzFR2SSd8Gg6GWxKKIW4Gdqp",
+      "label": "Old Deadlock Vindicta",
+      "root": "external-vpk://16wSSIjPunzFR2SSd8Gg6GWxKKIW4Gdqp",
+      "source": "drive",
+      "model": "models/heroes_staging/hornet_v3/hornet.vmdl_c",
+      "materials": "models/heroes_staging/hornet_v3/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_staging/hornet_v3/hornet.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "Scanned: 6 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/old_vindicta.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:17PvsQlhWy6js10GXtc1bRpFdnZ19nB-h",
+      "label": "Archer v2 model",
+      "root": "external-vpk://17PvsQlhWy6js10GXtc1bRpFdnZ19nB-h",
+      "source": "drive",
+      "model": "models/heroes_staging/archer/archer.vmdl_c",
+      "materials": "models/heroes_staging/archer/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_staging/archer/archer.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "Scanned: 2 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/archerv2.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1BDLOrXvymU9nl0uNpreKZ6dRu2b_jJxC",
+      "label": "Grungelock (lite)",
+      "root": "external-vpk://1BDLOrXvymU9nl0uNpreKZ6dRu2b_jJxC",
+      "source": "drive",
+      "model": "maps/dl_midtown/worldnodes/n0_lr0_agg_merge_park_wall_01_3.vmdl_c",
+      "materials": "maps/dl_midtown/worldnodes/materials",
+      "materialFiles": [
+        "asphalt_road_01_blend.vmat_c",
+        "blend_garden_01.vmat_c",
+        "bloom_downsample.vmat_c",
+        "brick_wall_indus_01a_layer.vmat_c",
+        "citadel_flashbang_overlay.vmat_c",
+        "cobble_floor_01_blend.vmat_c",
+        "cobblestone_01_waterfront_blend.vmat_c",
+        "concrete_architecture_01.vmat_c",
+        "concrete_architecture_01_blend.vmat_c",
+        "concrete_architecture_02_blend.vmat_c",
+        "copy_depth.vmat_c",
+        "debug_cloth.vmat_c",
+        "deferred_fogging.vmat_c",
+        "deferred_lighting.vmat_c",
+        "depthoffield_cs.vmat_c",
+        "distancefield_cs.vmat_c",
+        "dof1_blur.vmat_c",
+        "dof1_general.vmat_c",
+        "env_cubemap_model.vmat_c",
+        "fxaa_ps.vmat_c",
+        "glow_health_color.vmat_c",
+        "gray_50.vmat_c",
+        "hlmv_ground.vmat_c",
+        "icntlk_pl.vmat_c",
+        "mboitfinal.vmat_c",
+        "motionblur_cs.vmat_c",
+        "npr_dummy.vmat_c",
+        "park_curb_01.vmat_c",
+        "park_wall_01.vmat_c",
+        "park_wall_01_tintable.vmat_c",
+        "primary_white.vmat_c",
+        "primary_white_trans.vmat_c",
+        "reconstruct_static_motion_vectors.vmat_c",
+        "reflectivity_30.vmat_c",
+        "reflectivity_90.vmat_c",
+        "render_portal.vmat_c",
+        "reset_bounding_rects_cs.vmat_c",
+        "saturation_volumes.vmat_c",
+        "static_overlay_base.vmat_c",
+        "static_overlay_helper.vmat_c",
+        "stone_sidewalk_01_blend.vmat_c",
+        "stone_tile_01_tintable.vmat_c",
+        "stone_wall_block_01.vmat_c",
+        "stone_wall_block_01_blend.vmat_c",
+        "street_curb_01_blend.vmat_c",
+        "tools_postprocess_volume.vmat_c",
+        "upsample.vmat_c",
+        "wood_painted_trim_02_blend.vmat_c",
+        "xegtao_cs.vmat_c",
+        "zipline_cylinder.vmat_c",
+        "zipline_cylinder_glow.vmat_c",
+        "zipline_cylinder_trans.vmat_c",
+        "zipline_inner_rope.vmat_c",
+        "zipline_inner_secondary_rope.vmat_c",
+        "zipline_outer_glow.vmat_c"
+      ],
+      "featureMaps": [
+        "normal",
+        "roughness",
+        "rim_light_mask",
+        "tint_mask",
+        "metalness",
+        "ambient_occlusion"
+      ],
+      "files": [
+        "maps/dl_midtown/worldnodes/n0_lr0_agg_merge_park_wall_01_3.vmdl",
+        "maps/dl_midtown/worldnodes/materials/asphalt_road_01_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/blend_garden_01.vmat",
+        "maps/dl_midtown/worldnodes/materials/bloom_downsample.vmat",
+        "maps/dl_midtown/worldnodes/materials/brick_wall_indus_01a_layer.vmat",
+        "maps/dl_midtown/worldnodes/materials/citadel_flashbang_overlay.vmat",
+        "maps/dl_midtown/worldnodes/materials/cobble_floor_01_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/cobblestone_01_waterfront_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/concrete_architecture_01.vmat",
+        "maps/dl_midtown/worldnodes/materials/concrete_architecture_01_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/concrete_architecture_02_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/copy_depth.vmat",
+        "maps/dl_midtown/worldnodes/materials/debug_cloth.vmat",
+        "maps/dl_midtown/worldnodes/materials/deferred_fogging.vmat",
+        "maps/dl_midtown/worldnodes/materials/deferred_lighting.vmat",
+        "maps/dl_midtown/worldnodes/materials/depthoffield_cs.vmat",
+        "maps/dl_midtown/worldnodes/materials/distancefield_cs.vmat",
+        "maps/dl_midtown/worldnodes/materials/dof1_blur.vmat",
+        "maps/dl_midtown/worldnodes/materials/dof1_general.vmat",
+        "maps/dl_midtown/worldnodes/materials/env_cubemap_model.vmat",
+        "maps/dl_midtown/worldnodes/materials/fxaa_ps.vmat",
+        "maps/dl_midtown/worldnodes/materials/glow_health_color.vmat",
+        "maps/dl_midtown/worldnodes/materials/gray_50.vmat",
+        "maps/dl_midtown/worldnodes/materials/hlmv_ground.vmat",
+        "maps/dl_midtown/worldnodes/materials/icntlk_pl.vmat",
+        "maps/dl_midtown/worldnodes/materials/mboitfinal.vmat",
+        "maps/dl_midtown/worldnodes/materials/motionblur_cs.vmat",
+        "maps/dl_midtown/worldnodes/materials/npr_dummy.vmat",
+        "maps/dl_midtown/worldnodes/materials/park_curb_01.vmat",
+        "maps/dl_midtown/worldnodes/materials/park_wall_01.vmat",
+        "maps/dl_midtown/worldnodes/materials/park_wall_01_tintable.vmat",
+        "maps/dl_midtown/worldnodes/materials/primary_white.vmat",
+        "maps/dl_midtown/worldnodes/materials/primary_white_trans.vmat",
+        "maps/dl_midtown/worldnodes/materials/reconstruct_static_motion_vectors.vmat",
+        "maps/dl_midtown/worldnodes/materials/reflectivity_30.vmat",
+        "maps/dl_midtown/worldnodes/materials/reflectivity_90.vmat",
+        "maps/dl_midtown/worldnodes/materials/render_portal.vmat",
+        "maps/dl_midtown/worldnodes/materials/reset_bounding_rects_cs.vmat",
+        "maps/dl_midtown/worldnodes/materials/saturation_volumes.vmat",
+        "maps/dl_midtown/worldnodes/materials/static_overlay_base.vmat",
+        "maps/dl_midtown/worldnodes/materials/static_overlay_helper.vmat",
+        "maps/dl_midtown/worldnodes/materials/stone_sidewalk_01_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/stone_tile_01_tintable.vmat",
+        "maps/dl_midtown/worldnodes/materials/stone_wall_block_01.vmat",
+        "maps/dl_midtown/worldnodes/materials/stone_wall_block_01_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/street_curb_01_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/tools_postprocess_volume.vmat",
+        "maps/dl_midtown/worldnodes/materials/upsample.vmat",
+        "maps/dl_midtown/worldnodes/materials/wood_painted_trim_02_blend.vmat",
+        "maps/dl_midtown/worldnodes/materials/xegtao_cs.vmat",
+        "maps/dl_midtown/worldnodes/materials/zipline_cylinder.vmat",
+        "maps/dl_midtown/worldnodes/materials/zipline_cylinder_glow.vmat",
+        "maps/dl_midtown/worldnodes/materials/zipline_cylinder_trans.vmat",
+        "maps/dl_midtown/worldnodes/materials/zipline_inner_rope.vmat",
+        "maps/dl_midtown/worldnodes/materials/zipline_inner_secondary_rope.vmat",
+        "maps/dl_midtown/worldnodes/materials/zipline_outer_glow.vmat"
+      ],
+      "textureCount": 178,
+      "notes": "Scanned: 234 entries in the VPK."
+    },
+    {
+      "id": "drive:1D_b-FKBXDmTtv6M_2qrDTG72aReUPRMG",
+      "label": "Lovander horse (NSFW)",
+      "root": "external-vpk://1D_b-FKBXDmTtv6M_2qrDTG72aReUPRMG",
+      "source": "drive",
+      "model": "models/heroes_wip/priest/priest.vmdl_c",
+      "materials": "models/heroes_wip/priest/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "bowgun.vmat_c",
+        "bullet.vmat_c",
+        "bullet_silver.vmat_c",
+        "center_crystal.vmat_c",
+        "crystal.vmat_c",
+        "digital_cameo.vmat_c",
+        "eyes.vmat_c",
+        "hair_pink.vmat_c",
+        "hair_purple.vmat_c",
+        "tail.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/priest/priest.vmdl",
+        "models/heroes_wip/priest/materials/body.vmat",
+        "models/heroes_wip/priest/materials/bowgun.vmat",
+        "models/heroes_wip/priest/materials/bullet.vmat",
+        "models/heroes_wip/priest/materials/bullet_silver.vmat",
+        "models/heroes_wip/priest/materials/center_crystal.vmat",
+        "models/heroes_wip/priest/materials/crystal.vmat",
+        "models/heroes_wip/priest/materials/digital_cameo.vmat",
+        "models/heroes_wip/priest/materials/eyes.vmat",
+        "models/heroes_wip/priest/materials/hair_pink.vmat",
+        "models/heroes_wip/priest/materials/hair_purple.vmat",
+        "models/heroes_wip/priest/materials/tail.vmat"
+      ],
+      "textureCount": 117,
+      "notes": "Scanned: 130 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/lovander_horse(nsfw_warning).glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1EuPKtSb4iyNfRNQ_GySC2bBJFLd3zIsg",
+      "label": "Harrier du Bois over Lash",
+      "root": "external-vpk://1EuPKtSb4iyNfRNQ_GySC2bBJFLd3zIsg",
+      "source": "drive",
+      "model": "models/heroes_wip/lash/lash.vmdl_c",
+      "materials": "models/heroes_wip/lash/materials",
+      "materialFiles": [
+        "tequila_sunset_body.vmat_c",
+        "tequila_sunset_hairs.vmat_c",
+        "tequila_sunset_head.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/lash/lash.vmdl",
+        "models/heroes_wip/lash/materials/tequila_sunset_body.vmat",
+        "models/heroes_wip/lash/materials/tequila_sunset_hairs.vmat",
+        "models/heroes_wip/lash/materials/tequila_sunset_head.vmat"
+      ],
+      "textureCount": 26,
+      "notes": "Scanned: 32 entries in the VPK."
+    },
+    {
+      "id": "drive:1HwIrHiAg0zQ05lLSZ6gPLJjtXXwpbobn",
+      "label": "Face swap Drifter",
+      "root": "external-vpk://1HwIrHiAg0zQ05lLSZ6gPLJjtXXwpbobn",
+      "source": "drive",
+      "model": "models/heroes_wip/drifter/drifter.vmdl_c",
+      "materials": "models/heroes_wip/drifter/materials",
+      "materialFiles": [
+        "head_0.vmat_c"
+      ],
+      "featureMaps": [
+        "normal",
+        "ambient_occlusion",
+        "rim_light_mask"
+      ],
+      "files": [
+        "models/heroes_wip/drifter/drifter.vmdl",
+        "models/heroes_wip/drifter/materials/head_0.vmat"
+      ],
+      "textureCount": 6,
+      "notes": "Scanned: 9 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/face_drifter.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1K9yIfhYRrsTUhMSm7DHz9sBzpuQRzO7T",
+      "label": "Atlas Detective Abrams ult anim",
+      "root": "external-vpk://1K9yIfhYRrsTUhMSm7DHz9sBzpuQRzO7T",
+      "source": "drive",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 0,
+      "notes": "Scanned: 10 entries in the VPK."
+    },
+    {
+      "id": "drive:1KE5fyjl7GlDjwiZZJ0gxCAt3T5j3VBuG",
+      "label": "Holliday Dark Demon recolor",
+      "root": "external-vpk://1KE5fyjl7GlDjwiZZJ0gxCAt3T5j3VBuG",
+      "source": "drive",
+      "model": "",
+      "materials": "models/abilities/materials",
+      "materialFiles": [
+        "astro_barrelv2_noglow.vmat_c",
+        "astro_gun.vmat_c",
+        "astro_v2.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "emissive",
+        "normal",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color"
+      ],
+      "files": [
+        "models/abilities/materials/astro_barrelv2_noglow.vmat",
+        "models/abilities/materials/astro_gun.vmat",
+        "models/abilities/materials/astro_v2.vmat"
+      ],
+      "textureCount": 25,
+      "notes": "Scanned: 37 entries in the VPK."
+    },
+    {
+      "id": "drive:1LHM_58pKir8cgi_pL_2HwPRRVPujhnwm",
+      "label": "Bloons Monkey City Ivy",
+      "root": "external-vpk://1LHM_58pKir8cgi_pL_2HwPRRVPujhnwm",
+      "source": "drive",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 0,
+      "notes": "Scanned: 2 entries in the VPK."
+    },
+    {
+      "id": "drive:1LivG6I1Y2I0x53ZCZ9p4sWQEnmUvH3LJ",
+      "label": "Harlem Rose Ivy",
+      "root": "external-vpk://1LivG6I1Y2I0x53ZCZ9p4sWQEnmUvH3LJ",
+      "source": "drive",
+      "model": "models/heroes_wip/ivy/ivy.vmdl_c",
+      "materials": "models/heroes_wip/ivy/materials",
+      "materialFiles": [
+        "ivy_body_mod.vmat_c",
+        "ivy_modified.vmat_c",
+        "ivy_modified_v2.vmat_c",
+        "ivy_thornbomb.vmat_c",
+        "tengu_stone_form_model_additional.vmat_c",
+        "tengu_stone_form_model_additional2.vmat_c",
+        "tengu_stone_form_model_modified.vmat_c"
+      ],
+      "featureMaps": [
+        "emissive",
+        "roughness",
+        "ambient_occlusion",
+        "tint_mask",
+        "rim_light_mask",
+        "normal"
+      ],
+      "files": [
+        "models/heroes_wip/ivy/ivy.vmdl",
+        "models/heroes_wip/ivy/materials/ivy_body_mod.vmat",
+        "models/heroes_wip/ivy/materials/ivy_modified.vmat",
+        "models/heroes_wip/ivy/materials/ivy_modified_v2.vmat",
+        "models/heroes_wip/ivy/materials/ivy_thornbomb.vmat",
+        "models/heroes_wip/ivy/materials/tengu_stone_form_model_additional.vmat",
+        "models/heroes_wip/ivy/materials/tengu_stone_form_model_additional2.vmat",
+        "models/heroes_wip/ivy/materials/tengu_stone_form_model_modified.vmat"
+      ],
+      "textureCount": 57,
+      "notes": "Scanned: 96 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/harlem_rose_ivy.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1MknUTW4Qk1hSUkAE0dRSTo7CYWtBqKom",
+      "label": "Minecraft Archmother",
+      "root": "external-vpk://1MknUTW4Qk1hSUkAE0dRSTo7CYWtBqKom",
+      "source": "drive",
+      "model": "models/npc/patron_sapphire/patron_sapphire.vmdl_c",
+      "materials": "models/npc/patron_sapphire/materials",
+      "materialFiles": [
+        "black_concrete.vmat_c",
+        "black_concrete_powder.vmat_c",
+        "black_wool.vmat_c",
+        "blackstone.vmat_c",
+        "blackstone_top.vmat_c",
+        "blue_concrete_powder.vmat_c",
+        "blue_glazed_terracotta.vmat_c",
+        "blue_wool.vmat_c",
+        "clay.vmat_c",
+        "cracked_deepslate_tiles.vmat_c",
+        "crying_obsidian.vmat_c",
+        "cyan_concrete.vmat_c",
+        "cyan_concrete_powder.vmat_c",
+        "cyan_wool.vmat_c",
+        "dark_prismarine.vmat_c",
+        "gray_concrete.vmat_c",
+        "gray_concrete_powder.vmat_c",
+        "gray_glazed_terracotta.vmat_c",
+        "gray_wool.vmat_c",
+        "lapis_block.vmat_c",
+        "light_blue_concrete.vmat_c",
+        "light_blue_concrete_powder.vmat_c",
+        "netherrack.vmat_c",
+        "obsidian.vmat_c",
+        "prismarine.vmat_c",
+        "prismarine_bricks.vmat_c",
+        "sculk.vmat_c",
+        "sea_lantern.vmat_c",
+        "skulk.vmat_c",
+        "stripped_warped_stem.vmat_c",
+        "stripped_warped_stem_top.vmat_c",
+        "warped_planks.vmat_c",
+        "warped_stem.vmat_c",
+        "warped_stem_top.vmat_c",
+        "warped_wart_block.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "metalness"
+      ],
+      "files": [
+        "models/npc/patron_sapphire/patron_sapphire.vmdl",
+        "models/npc/patron_sapphire/materials/black_concrete.vmat",
+        "models/npc/patron_sapphire/materials/black_concrete_powder.vmat",
+        "models/npc/patron_sapphire/materials/black_wool.vmat",
+        "models/npc/patron_sapphire/materials/blackstone.vmat",
+        "models/npc/patron_sapphire/materials/blackstone_top.vmat",
+        "models/npc/patron_sapphire/materials/blue_concrete_powder.vmat",
+        "models/npc/patron_sapphire/materials/blue_glazed_terracotta.vmat",
+        "models/npc/patron_sapphire/materials/blue_wool.vmat",
+        "models/npc/patron_sapphire/materials/clay.vmat",
+        "models/npc/patron_sapphire/materials/cracked_deepslate_tiles.vmat",
+        "models/npc/patron_sapphire/materials/crying_obsidian.vmat",
+        "models/npc/patron_sapphire/materials/cyan_concrete.vmat",
+        "models/npc/patron_sapphire/materials/cyan_concrete_powder.vmat",
+        "models/npc/patron_sapphire/materials/cyan_wool.vmat",
+        "models/npc/patron_sapphire/materials/dark_prismarine.vmat",
+        "models/npc/patron_sapphire/materials/gray_concrete.vmat",
+        "models/npc/patron_sapphire/materials/gray_concrete_powder.vmat",
+        "models/npc/patron_sapphire/materials/gray_glazed_terracotta.vmat",
+        "models/npc/patron_sapphire/materials/gray_wool.vmat",
+        "models/npc/patron_sapphire/materials/lapis_block.vmat",
+        "models/npc/patron_sapphire/materials/light_blue_concrete.vmat",
+        "models/npc/patron_sapphire/materials/light_blue_concrete_powder.vmat",
+        "models/npc/patron_sapphire/materials/netherrack.vmat",
+        "models/npc/patron_sapphire/materials/obsidian.vmat",
+        "models/npc/patron_sapphire/materials/prismarine.vmat",
+        "models/npc/patron_sapphire/materials/prismarine_bricks.vmat",
+        "models/npc/patron_sapphire/materials/sculk.vmat",
+        "models/npc/patron_sapphire/materials/sea_lantern.vmat",
+        "models/npc/patron_sapphire/materials/skulk.vmat",
+        "models/npc/patron_sapphire/materials/stripped_warped_stem.vmat",
+        "models/npc/patron_sapphire/materials/stripped_warped_stem_top.vmat",
+        "models/npc/patron_sapphire/materials/warped_planks.vmat",
+        "models/npc/patron_sapphire/materials/warped_stem.vmat",
+        "models/npc/patron_sapphire/materials/warped_stem_top.vmat",
+        "models/npc/patron_sapphire/materials/warped_wart_block.vmat"
+      ],
+      "textureCount": 329,
+      "notes": "Scanned: 366 entries in the VPK."
+    },
+    {
+      "id": "drive:1O3oaimO2VC752xN3t2oEKj6IGLHAr6LQ",
+      "label": "Victor_yet_brokenly_ported_on",
+      "root": "external-vpk://1O3oaimO2VC752xN3t2oEKj6IGLHAr6LQ",
+      "source": "drive",
+      "model": "models/heroes_wip/frank/frank.vmdl_c",
+      "materials": "models/heroes_wip/frank/materials",
+      "materialFiles": [
+        "cable.vmat_c",
+        "coat.vmat_c",
+        "coat_coif.vmat_c",
+        "frank_wrap.vmat_c",
+        "rat_friend.vmat_c",
+        "shawl_base.vmat_c",
+        "shawl_test.vmat_c",
+        "shirt.vmat_c"
+      ],
+      "featureMaps": [
+        "roughness",
+        "normal",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "ambient_occlusion",
+        "metalness"
+      ],
+      "files": [
+        "models/heroes_wip/frank/frank.vmdl",
+        "models/heroes_wip/frank/materials/cable.vmat",
+        "models/heroes_wip/frank/materials/coat.vmat",
+        "models/heroes_wip/frank/materials/coat_coif.vmat",
+        "models/heroes_wip/frank/materials/frank_wrap.vmat",
+        "models/heroes_wip/frank/materials/rat_friend.vmat",
+        "models/heroes_wip/frank/materials/shawl_base.vmat",
+        "models/heroes_wip/frank/materials/shawl_test.vmat",
+        "models/heroes_wip/frank/materials/shirt.vmat"
+      ],
+      "textureCount": 40,
+      "notes": "Scanned: 56 entries in the VPK."
+    },
+    {
+      "id": "drive:1TNal6zvD9xkIOsLz1K3A3lNiaH_vqac2",
+      "label": "Mayu hoodie variant",
+      "root": "external-vpk://1TNal6zvD9xkIOsLz1K3A3lNiaH_vqac2",
+      "source": "drive",
+      "model": "models/heroes_wip/doorman_v2/doorman.vmdl_c",
+      "materials": "models/heroes_wip/doorman_v2/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "collar.vmat_c",
+        "hair.vmat_c",
+        "head.vmat_c",
+        "hoodie.vmat_c"
+      ],
+      "featureMaps": [
+        "base_color",
+        "normal",
+        "ambient_occlusion",
+        "npr_outline_mask",
+        "rim_light_mask",
+        "roughness",
+        "transmissive_color",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/doorman_v2/doorman.vmdl",
+        "models/heroes_wip/doorman_v2/materials/body.vmat",
+        "models/heroes_wip/doorman_v2/materials/collar.vmat",
+        "models/heroes_wip/doorman_v2/materials/hair.vmat",
+        "models/heroes_wip/doorman_v2/materials/head.vmat",
+        "models/heroes_wip/doorman_v2/materials/hoodie.vmat"
+      ],
+      "textureCount": 31,
+      "notes": "Scanned: 38 entries in the VPK."
+    },
+    {
+      "id": "drive:1UEnyjN5VC3ojg6S2SvAg0LaR5wPP6w2D",
+      "label": "Old Deadlock modern Ivy",
+      "root": "external-vpk://1UEnyjN5VC3ojg6S2SvAg0LaR5wPP6w2D",
+      "source": "drive",
+      "model": "models/heroes_wip/ivy/ivy.vmdl_c",
+      "materials": "models/heroes_wip/ivy/materials",
+      "materialFiles": [
+        "ivy_body.vmat_c",
+        "ivy_bodyv3.vmat_c",
+        "ivy_gearv3.vmat_c",
+        "ivy_vine_col.vmat_c",
+        "ivy_wingsv3.vmat_c",
+        "ivyv2_gun.vmat_c",
+        "tengu_gun.vmat_c"
+      ],
+      "featureMaps": [
+        "roughness",
+        "normal",
+        "ambient_occlusion",
+        "tint_mask",
+        "emissive"
+      ],
+      "files": [
+        "models/heroes_wip/ivy/ivy.vmdl",
+        "models/heroes_wip/ivy/materials/ivy_body.vmat",
+        "models/heroes_wip/ivy/materials/ivy_bodyv3.vmat",
+        "models/heroes_wip/ivy/materials/ivy_gearv3.vmat",
+        "models/heroes_wip/ivy/materials/ivy_vine_col.vmat",
+        "models/heroes_wip/ivy/materials/ivy_wingsv3.vmat",
+        "models/heroes_wip/ivy/materials/ivyv2_gun.vmat",
+        "models/heroes_wip/ivy/materials/tengu_gun.vmat"
+      ],
+      "textureCount": 41,
+      "notes": "Scanned: 51 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/old_deadlock_modern_ivy.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1UMDVM2VioPW0MxQh2JUM2AqUr56VR9Pb",
+      "label": "Cowboy Bebop outfit on Bebop",
+      "root": "external-vpk://1UMDVM2VioPW0MxQh2JUM2AqUr56VR9Pb",
+      "source": "drive",
+      "model": "models/heroes_staging/bebop/bebop.vmdl_c",
+      "materials": "models/heroes_staging/bebop/materials",
+      "materialFiles": [
+        "bebop_clothing.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "base_color",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_staging/bebop/bebop.vmdl",
+        "models/heroes_staging/bebop/materials/bebop_clothing.vmat"
+      ],
+      "textureCount": 12,
+      "notes": "Scanned: 15 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/bebop_delivery_service_ahze.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1UTrgn45X6DM4hKnzJxRBRcwWQhGSXjA5",
+      "label": "New items",
+      "root": "external-vpk://1UTrgn45X6DM4hKnzJxRBRcwWQhGSXjA5",
+      "source": "drive",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 0,
+      "notes": "Scanned: 7 entries in the VPK."
+    },
+    {
+      "id": "drive:1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk",
+      "label": "Weiss over Warden",
       "root": "external-vpk://1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk",
-      "sourceId": "1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk",
+      "source": "drive",
       "model": "models/heroes_wip/fencer/fencer.vmdl_c",
       "materials": "models/heroes_wip/fencer/materials",
       "materialFiles": [
@@ -418,20 +1094,14 @@
         "weapon.vmat_c"
       ],
       "featureMaps": [
-        "albedo",
-        "normal_roughness",
-        "roughness",
-        "metalness",
         "ambient_occlusion",
+        "roughness",
         "tint_mask",
-        "tint_color",
-        "subsurface_scattering",
-        "npr_outline_mask",
-        "rim_light_mask"
+        "base_color",
+        "normal"
       ],
-      "notes": "Complete model source with body, dress, hair, jacket, and weapon materials. Scanned: 43 entries in VPK.",
-      "materialSource": "drive-vpk",
       "files": [
+        "models/heroes_wip/fencer/fencer.vmdl",
         "models/heroes_wip/fencer/materials/body.vmat",
         "models/heroes_wip/fencer/materials/dress.vmat",
         "models/heroes_wip/fencer/materials/hair.vmat",
@@ -439,6 +1109,7 @@
         "models/heroes_wip/fencer/materials/weapon.vmat"
       ],
       "textureCount": 36,
+      "notes": "Scanned: 43 entries in the VPK.",
       "browserModel": "assets/preview-models/weiss/fencer.glb",
       "nprMaterials": [
         {
@@ -747,46 +1418,957 @@
             "g_flHighlightTintBrightness1": "1"
           }
         }
-      ]
+      ],
+      "materialSource": "drive-vpk"
     },
     {
-      "id": "ava-headed-calico",
-      "label": "Ava-Headed Calico",
-      "root": "external-vpk://1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX",
-      "sourceId": "1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX",
-      "model": "models/heroes_staging/nano/nano_v2/nano.vmdl_c",
-      "materials": "game://models/heroes_staging/nano/materials",
-      "materialSource": "inherited-game-assets",
+      "id": "drive:1WAtOqduTa90tDn2HzHtdNAUrBfGTcuCY",
+      "label": "Pit (Hades) over Grey Talon",
+      "root": "external-vpk://1WAtOqduTa90tDn2HzHtdNAUrBfGTcuCY",
+      "source": "drive",
+      "model": "models/heroes_staging/archer/archer.vmdl_c",
+      "materials": "models/heroes_staging/archer/materials",
+      "materialFiles": [
+        "def_1.vmat_c",
+        "def_2.vmat_c",
+        "eye_l.vmat_c",
+        "eye_r.vmat_c",
+        "met_1.vmat_c",
+        "pit_1.vmat_c",
+        "pit_2.vmat_c",
+        "pit_3.vmat_c",
+        "pit_4.vmat_c",
+        "skin.vmat_c"
+      ],
       "featureMaps": [
-        "game-resolved",
-        "albedo",
-        "tint_mask",
-        "tint_color",
-        "roughness",
-        "metalness",
         "ambient_occlusion",
-        "subsurface_scattering",
+        "normal",
+        "metalness",
+        "npr_outline_mask",
+        "roughness",
+        "rim_light_mask"
+      ],
+      "files": [
+        "models/heroes_staging/archer/archer.vmdl",
+        "models/heroes_staging/archer/materials/def_1.vmat",
+        "models/heroes_staging/archer/materials/def_2.vmat",
+        "models/heroes_staging/archer/materials/eye_l.vmat",
+        "models/heroes_staging/archer/materials/eye_r.vmat",
+        "models/heroes_staging/archer/materials/met_1.vmat",
+        "models/heroes_staging/archer/materials/pit_1.vmat",
+        "models/heroes_staging/archer/materials/pit_2.vmat",
+        "models/heroes_staging/archer/materials/pit_3.vmat",
+        "models/heroes_staging/archer/materials/pit_4.vmat",
+        "models/heroes_staging/archer/materials/skin.vmat"
+      ],
+      "textureCount": 91,
+      "notes": "Scanned: 106 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/pit_talon.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1WhROL9UkiY5vd0PDwlbvn6Io0rCbMh8b",
+      "label": "Gloink Queen over Viper",
+      "root": "external-vpk://1WhROL9UkiY5vd0PDwlbvn6Io0rCbMh8b",
+      "source": "drive",
+      "model": "models/heroes_staging/viper/viper.vmdl_c",
+      "materials": "models/heroes_staging/viper/materials",
+      "materialFiles": [
+        "black.vmat_c",
+        "blue.vmat_c",
+        "gloink.vmat_c",
+        "white.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "base_color"
+      ],
+      "files": [
+        "models/heroes_staging/viper/viper.vmdl",
+        "models/heroes_staging/viper/materials/black.vmat",
+        "models/heroes_staging/viper/materials/blue.vmat",
+        "models/heroes_staging/viper/materials/gloink.vmat",
+        "models/heroes_staging/viper/materials/white.vmat"
+      ],
+      "textureCount": 38,
+      "notes": "Scanned: 44 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/gloink_queen_viper.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1Wui7DOba2ADWrLlGoCgSwQDoXyf1NcuG",
+      "label": "Lovander Venator",
+      "root": "external-vpk://1Wui7DOba2ADWrLlGoCgSwQDoXyf1NcuG",
+      "source": "drive",
+      "model": "models/heroes_wip/priest/priest.vmdl_c",
+      "materials": "models/heroes_wip/priest/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "bowgun.vmat_c",
+        "bullet.vmat_c",
+        "bullet_silver.vmat_c",
+        "center_crystal.vmat_c",
+        "crystal.vmat_c",
+        "digital_cameo.vmat_c",
+        "eyes.vmat_c",
+        "hair_pink.vmat_c",
+        "hair_purple.vmat_c",
+        "tail.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/priest/priest.vmdl",
+        "models/heroes_wip/priest/materials/body.vmat",
+        "models/heroes_wip/priest/materials/bowgun.vmat",
+        "models/heroes_wip/priest/materials/bullet.vmat",
+        "models/heroes_wip/priest/materials/bullet_silver.vmat",
+        "models/heroes_wip/priest/materials/center_crystal.vmat",
+        "models/heroes_wip/priest/materials/crystal.vmat",
+        "models/heroes_wip/priest/materials/digital_cameo.vmat",
+        "models/heroes_wip/priest/materials/eyes.vmat",
+        "models/heroes_wip/priest/materials/hair_pink.vmat",
+        "models/heroes_wip/priest/materials/hair_purple.vmat",
+        "models/heroes_wip/priest/materials/tail.vmat"
+      ],
+      "textureCount": 117,
+      "notes": "Scanned: 130 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/lovander_venator.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1XIyL_L7TXyXtyGDq90gjT15d1dVHlu06",
+      "label": "Mayu v2 over The Doorman",
+      "root": "external-vpk://1XIyL_L7TXyXtyGDq90gjT15d1dVHlu06",
+      "source": "drive",
+      "model": "models/heroes_wip/doorman_v2/doorman.vmdl_c",
+      "materials": "models/heroes_wip/doorman_v2/materials",
+      "materialFiles": [
+        "bottom.vmat_c",
+        "glass.vmat_c",
+        "glasses.vmat_c",
+        "mayu_2_body.vmat_c",
+        "mayu_2_ears.vmat_c",
+        "mayu_2_head.vmat_c",
+        "mayuhair.vmat_c",
+        "shirt.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "tint_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "metalness"
+      ],
+      "files": [
+        "models/heroes_wip/doorman_v2/doorman.vmdl",
+        "models/heroes_wip/doorman_v2/materials/bottom.vmat",
+        "models/heroes_wip/doorman_v2/materials/glass.vmat",
+        "models/heroes_wip/doorman_v2/materials/glasses.vmat",
+        "models/heroes_wip/doorman_v2/materials/mayu_2_body.vmat",
+        "models/heroes_wip/doorman_v2/materials/mayu_2_ears.vmat",
+        "models/heroes_wip/doorman_v2/materials/mayu_2_head.vmat",
+        "models/heroes_wip/doorman_v2/materials/mayuhair.vmat",
+        "models/heroes_wip/doorman_v2/materials/shirt.vmat"
+      ],
+      "textureCount": 76,
+      "notes": "Scanned: 86 entries in the VPK."
+    },
+    {
+      "id": "drive:1Y_qw_ydFeC5FNoVwl2aKWbTxeXPEF3pN",
+      "label": "Bobbyakimbo Jacket Billy",
+      "root": "external-vpk://1Y_qw_ydFeC5FNoVwl2aKWbTxeXPEF3pN",
+      "source": "drive",
+      "model": "models/heroes_wip/punkgoat/punkgoat.vmdl_c",
+      "materials": "models/heroes_wip/punkgoat/materials",
+      "materialFiles": [
+        "bottlenew.vmat_c",
+        "jacket.vmat_c",
+        "tec9.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "metalness",
+        "roughness",
+        "tint_mask",
+        "normal",
         "npr_outline_mask",
         "rim_light_mask"
       ],
-      "notes": "The mod model uses Deadlock's existing Nano/Calico material assets; the preview renderer must resolve those game references.",
-      "textureCount": 7,
       "files": [
-        "panorama/images/heroes/nano_card_critical_psd.png",
-        "panorama/images/heroes/nano_card_gloat_psd.png",
-        "panorama/images/heroes/nano_card_psd.png",
-        "panorama/images/heroes/nano_mm_psd.png",
-        "panorama/images/heroes/nano_psd.png",
-        "panorama/images/heroes/nano_sm_psd.png",
-        "panorama/images/heroes/nano_vertical_psd.png"
-      ]
+        "models/heroes_wip/punkgoat/punkgoat.vmdl",
+        "models/heroes_wip/punkgoat/materials/bottlenew.vmat",
+        "models/heroes_wip/punkgoat/materials/jacket.vmat",
+        "models/heroes_wip/punkgoat/materials/tec9.vmat"
+      ],
+      "textureCount": 21,
+      "notes": "Scanned: 26 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/bobbyakimbo_jacket_billy.glb",
+      "browserMaterialSource": "embedded-glb"
     },
     {
-      "id": "okina-matara",
-      "label": "Okina Matara over Sinclair",
+      "id": "drive:1Z9EhvpBp64SfUYUFKSRqmQZJIQczexGY",
+      "label": "ROR Music Pack",
+      "root": "external-vpk://1Z9EhvpBp64SfUYUFKSRqmQZJIQczexGY",
+      "source": "drive",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 0,
+      "notes": "Scanned: 54 entries in the VPK."
+    },
+    {
+      "id": "drive:1ZbsFFnpegXoezgPVBY7oG7qZLCuYKm5j",
+      "label": "OpenLock — Plains",
+      "root": "external-vpk://1ZbsFFnpegXoezgPVBY7oG7qZLCuYKm5j",
+      "source": "drive",
+      "model": "maps/ol_plains/world_physics.vmdl_c",
+      "materials": "maps/ol_plains/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "maps/ol_plains/world_physics.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "Scanned: 12 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/ol_plains.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1dVahPI8fIh7Qw7cgy4MxNfoOvH0SoCJg",
+      "label": "Rogue Venator",
+      "root": "external-vpk://1dVahPI8fIh7Qw7cgy4MxNfoOvH0SoCJg",
+      "source": "drive",
+      "model": "models/heroes_wip/priest/priest.vmdl_c",
+      "materials": "models/heroes_wip/priest/materials",
+      "materialFiles": [
+        "agb42b.vmat_c",
+        "body_03.vmat_c",
+        "body_04.vmat_c",
+        "directors_death.vmat_c",
+        "ied.vmat_c",
+        "nailtrap.vmat_c",
+        "switchblade.vmat_c",
+        "tantalizer.vmat_c"
+      ],
+      "featureMaps": [
+        "roughness",
+        "ambient_occlusion",
+        "npr_outline_mask"
+      ],
+      "files": [
+        "models/heroes_wip/priest/priest.vmdl",
+        "models/heroes_wip/priest/materials/agb42b.vmat",
+        "models/heroes_wip/priest/materials/body_03.vmat",
+        "models/heroes_wip/priest/materials/body_04.vmat",
+        "models/heroes_wip/priest/materials/directors_death.vmat",
+        "models/heroes_wip/priest/materials/ied.vmat",
+        "models/heroes_wip/priest/materials/nailtrap.vmat",
+        "models/heroes_wip/priest/materials/switchblade.vmat",
+        "models/heroes_wip/priest/materials/tantalizer.vmat"
+      ],
+      "textureCount": 54,
+      "notes": "Scanned: 81 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/rogue_venator.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1fNiFTZ_yuGrMrfpi_MREZ0Rl8ii93y5X",
+      "label": "Trans flag bookworm tassel",
+      "root": "external-vpk://1fNiFTZ_yuGrMrfpi_MREZ0Rl8ii93y5X",
+      "source": "drive",
+      "model": "",
+      "materials": "models/heroes_wip/bookworm/materials",
+      "materialFiles": [
+        "bookworm_books.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "self_illum",
+        "roughness",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/bookworm/materials/bookworm_books.vmat"
+      ],
+      "textureCount": 10,
+      "notes": "Scanned: 12 entries in the VPK."
+    },
+    {
+      "id": "drive:1hlM9CRD2_gySsNIk695wf-PjrbcRhVWI",
+      "label": "Bookworm CU over Sinclair",
+      "root": "external-vpk://1hlM9CRD2_gySsNIk695wf-PjrbcRhVWI",
+      "source": "drive",
+      "model": "",
+      "materials": "models/heroes_wip/bookworm/materials",
+      "materialFiles": [
+        "bookworm_books.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "self_illum",
+        "roughness",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/bookworm/materials/bookworm_books.vmat"
+      ],
+      "textureCount": 10,
+      "notes": "Scanned: 12 entries in the VPK."
+    },
+    {
+      "id": "drive:1iAPd8V91HkGk09VyDeTnn81Z6RIskmvZ",
+      "label": "Werewolf model swap",
+      "root": "external-vpk://1iAPd8V91HkGk09VyDeTnn81Z6RIskmvZ",
+      "source": "drive",
+      "model": "models/heroes_wip/werewolf/werewolf.vmdl_c",
+      "materials": "models/heroes_wip/werewolf/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_wip/werewolf/werewolf.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "Scanned: 3 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/flipped.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1kBHBwtqhr8S7ucXr_tVy5MYkR5gMRIPb",
+      "label": "Punisher Abrams (NSFW)",
+      "root": "external-vpk://1kBHBwtqhr8S7ucXr_tVy5MYkR5gMRIPb",
+      "source": "drive",
+      "model": "models/heroes_wip/abrams/abrams.vmdl_c",
+      "materials": "models/heroes_wip/abrams/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "body_2.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "npr_outline_mask",
+        "transmissive_color"
+      ],
+      "files": [
+        "models/heroes_wip/abrams/abrams.vmdl",
+        "models/heroes_wip/abrams/materials/body.vmat",
+        "models/heroes_wip/abrams/materials/body_2.vmat"
+      ],
+      "textureCount": 27,
+      "notes": "Scanned: 31 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/punisher_abrams(nsfw warning).glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1uqLnOsJUiirJ3zb4on75-9B10SngTIBB",
+      "label": "RTL unicorn over Vyper",
+      "root": "external-vpk://1uqLnOsJUiirJ3zb4on75-9B10SngTIBB",
+      "source": "drive",
+      "model": "models/heroes_wip/unicorn/unicorn.vmdl_c",
+      "materials": "models/heroes_wip/unicorn/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "face.vmat_c",
+        "head.vmat_c"
+      ],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_wip/unicorn/unicorn.vmdl",
+        "models/heroes_wip/unicorn/materials/body.vmat",
+        "models/heroes_wip/unicorn/materials/face.vmat",
+        "models/heroes_wip/unicorn/materials/head.vmat"
+      ],
+      "textureCount": 21,
+      "notes": "Scanned: 26 entries in the VPK."
+    },
+    {
+      "id": "drive:1w9GOh67hAjvVGbe0zvy_X9PYmE6hTBEO",
+      "label": "Stamina Manager",
+      "root": "external-vpk://1w9GOh67hAjvVGbe0zvy_X9PYmE6hTBEO",
+      "source": "drive",
+      "model": "models/heroes_wip/lash/lash.vmdl_c",
+      "materials": "models/heroes_wip/lash/materials",
+      "materialFiles": [
+        "tequila_sunset_body.vmat_c",
+        "tequila_sunset_hairs.vmat_c",
+        "tequila_sunset_head.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "metalness",
+        "normal",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/lash/lash.vmdl",
+        "models/heroes_wip/lash/materials/tequila_sunset_body.vmat",
+        "models/heroes_wip/lash/materials/tequila_sunset_hairs.vmat",
+        "models/heroes_wip/lash/materials/tequila_sunset_head.vmat"
+      ],
+      "textureCount": 36,
+      "notes": "Scanned: 48 entries in the VPK."
+    },
+    {
+      "id": "drive:1xO9vetez0n97FlJK7kdfi535ghSL1spV",
+      "label": "Graf soul container",
+      "root": "external-vpk://1xO9vetez0n97FlJK7kdfi535ghSL1spV",
+      "source": "drive",
+      "model": "models/props_gameplay/soul_container/soul_container.vmdl_c",
+      "materials": "models/props_gameplay/soul_container/materials",
+      "materialFiles": [
+        "graf.vmat_c",
+        "graf_acc.vmat_c",
+        "graf_brown.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "metalness",
+        "roughness",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/props_gameplay/soul_container/soul_container.vmdl",
+        "models/props_gameplay/soul_container/materials/graf.vmat",
+        "models/props_gameplay/soul_container/materials/graf_acc.vmat",
+        "models/props_gameplay/soul_container/materials/graf_brown.vmat"
+      ],
+      "textureCount": 16,
+      "notes": "Scanned: 21 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/graf.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "drive:1yPUKa6gJunaePFdBd8kZm9XKFawt-t9T",
+      "label": "Kinger (TADC) over Mirage",
+      "root": "external-vpk://1yPUKa6gJunaePFdBd8kZm9XKFawt-t9T",
+      "source": "drive",
+      "model": "models/heroes_staging/mirage_v2/mirage.vmdl_c",
+      "materials": "models/heroes_staging/mirage_v2/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "body_queen.vmat_c",
+        "eyes.vmat_c",
+        "eyes_queen.vmat_c",
+        "fluff.vmat_c",
+        "head.vmat_c",
+        "head_queenie.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_staging/mirage_v2/mirage.vmdl",
+        "models/heroes_staging/mirage_v2/materials/body.vmat",
+        "models/heroes_staging/mirage_v2/materials/body_queen.vmat",
+        "models/heroes_staging/mirage_v2/materials/eyes.vmat",
+        "models/heroes_staging/mirage_v2/materials/eyes_queen.vmat",
+        "models/heroes_staging/mirage_v2/materials/fluff.vmat",
+        "models/heroes_staging/mirage_v2/materials/head.vmat",
+        "models/heroes_staging/mirage_v2/materials/head_queenie.vmat"
+      ],
+      "textureCount": 56,
+      "notes": "Scanned: 65 entries in the VPK.",
+      "browserModel": "assets/preview-models/generated/kinger_mirage.glb",
+      "browserMaterialSource": "embedded-glb"
+    },
+    {
+      "id": "pub:592991",
+      "label": "Stars (OC) Minecraft skin Wrecker",
+      "root": "gamebanana://mods/592991",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/wrecker/wrecker.vmdl_c",
+      "materials": "models/heroes_staging/wrecker/materials",
+      "materialFiles": [
+        "skin.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "metalness",
+        "roughness",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_staging/wrecker/wrecker.vmdl",
+        "models/heroes_staging/wrecker/materials/skin.vmat"
+      ],
+      "textureCount": 7,
+      "notes": "Read from the VPK inside the GameBanana package. 19 entries."
+    },
+    {
+      "id": "pub:594818",
+      "label": "LeBron James Abrams",
+      "root": "gamebanana://mods/594818",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/abrams/abrams.vmdl_c",
+      "materials": "models/heroes_wip/abrams/materials",
+      "materialFiles": [
+        "abrams_gun_mat.vmat_c",
+        "ball_black_mat.vmat_c",
+        "ball_orange_mat.vmat_c",
+        "lebron_mat.vmat_c"
+      ],
+      "featureMaps": [
+        "normal",
+        "roughness"
+      ],
+      "files": [
+        "models/heroes_wip/abrams/abrams.vmdl",
+        "models/heroes_wip/abrams/materials/abrams_gun_mat.vmat",
+        "models/heroes_wip/abrams/materials/ball_black_mat.vmat",
+        "models/heroes_wip/abrams/materials/ball_orange_mat.vmat",
+        "models/heroes_wip/abrams/materials/lebron_mat.vmat"
+      ],
+      "textureCount": 20,
+      "notes": "Read from the VPK inside the GameBanana package. 105 entries."
+    },
+    {
+      "id": "pub:619131",
+      "label": "Labubu Soul Container",
+      "root": "gamebanana://mods/619131",
+      "source": "gamebanana",
+      "model": "models/props_gameplay/soul_container/soul_container.vmdl_c",
+      "materials": "models/props_gameplay/soul_container/materials",
+      "materialFiles": [
+        "labubu_1.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "metalness",
+        "roughness",
+        "tint_mask"
+      ],
+      "files": [
+        "models/props_gameplay/soul_container/soul_container.vmdl",
+        "models/props_gameplay/soul_container/materials/labubu_1.vmat"
+      ],
+      "textureCount": 6,
+      "notes": "Read from the VPK inside the GameBanana package. 8 entries."
+    },
+    {
+      "id": "pub:619268",
+      "label": "Gun Turret McGinnis V2",
+      "root": "external-vpk://1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/mcginnis/mcginnis.vmdl_c",
+      "materials": "models/heroes_wip/mcginnis/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_wip/mcginnis/mcginnis.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 2 entries."
+    },
+    {
+      "id": "pub:620626",
+      "label": "Ava-Headed Calico",
+      "root": "external-vpk://1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/nano/nano_v2/nano.vmdl_c",
+      "materials": "models/heroes_staging/nano/nano_v2/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_staging/nano/nano_v2/nano.vmdl"
+      ],
+      "textureCount": 7,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 9 entries."
+    },
+    {
+      "id": "pub:623942",
+      "label": "Tec-9 bobbyakimbo Haze Refreshed",
+      "root": "external-vpk://1i4f5CJjl6QBwMpxvJ-D_Y5IuZKf0cnrT",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/haze/haze.vmdl_c",
+      "materials": "models/heroes_staging/haze/materials",
+      "materialFiles": [
+        "tec9.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask"
+      ],
+      "files": [
+        "models/heroes_staging/haze/haze.vmdl",
+        "models/heroes_staging/haze/materials/tec9.vmat"
+      ],
+      "textureCount": 6,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 9 entries."
+    },
+    {
+      "id": "pub:624294",
+      "label": "Neon Prime Overhaul",
+      "root": "gamebanana://mods/624294",
+      "source": "gamebanana",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 81,
+      "notes": "Read from the VPK inside the GameBanana package. 123 entries."
+    },
+    {
+      "id": "pub:626307",
+      "label": "Glowing Jungle Creeps recolor",
+      "root": "external-vpk://1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/haze/haze.vmdl_c",
+      "materials": "models/heroes_staging/haze/materials",
+      "materialFiles": [
+        "drain_neutral_03.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "emissive",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color"
+      ],
+      "files": [
+        "models/heroes_staging/haze/haze.vmdl",
+        "models/heroes_staging/haze/materials/drain_neutral_03.vmat"
+      ],
+      "textureCount": 14,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 17 entries."
+    },
+    {
+      "id": "pub:632723",
+      "label": "Ava Bee Costume",
+      "root": "gamebanana://mods/632723",
+      "source": "gamebanana",
+      "model": "models/abilities/nano_catform_model.vmdl_c",
+      "materials": "models/abilities/materials",
+      "materialFiles": [
+        "black.vmat_c",
+        "nano_cat_translucent.vmat_c",
+        "wing.vmat_c",
+        "yellow.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "metalness"
+      ],
+      "files": [
+        "models/abilities/nano_catform_model.vmdl",
+        "models/abilities/materials/black.vmat",
+        "models/abilities/materials/nano_cat_translucent.vmat",
+        "models/abilities/materials/wing.vmat",
+        "models/abilities/materials/yellow.vmat"
+      ],
+      "textureCount": 35,
+      "notes": "Read from the VPK inside the GameBanana package. 61 entries."
+    },
+    {
+      "id": "pub:641750",
+      "label": "Lovander [MasterManki7777] Haze skin",
+      "root": "gamebanana://mods/641750",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/haze/haze.vmdl_c",
+      "materials": "models/heroes_staging/haze/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "bullet.vmat_c",
+        "bullet_silver.vmat_c",
+        "colt.vmat_c",
+        "digital_cameo.vmat_c",
+        "eyes.vmat_c",
+        "hair_pink.vmat_c",
+        "hair_purple.vmat_c",
+        "tail.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "tint_mask",
+        "rim_light_mask",
+        "base_color",
+        "normal"
+      ],
+      "files": [
+        "models/heroes_staging/haze/haze.vmdl",
+        "models/heroes_staging/haze/materials/body.vmat",
+        "models/heroes_staging/haze/materials/bullet.vmat",
+        "models/heroes_staging/haze/materials/bullet_silver.vmat",
+        "models/heroes_staging/haze/materials/colt.vmat",
+        "models/heroes_staging/haze/materials/digital_cameo.vmat",
+        "models/heroes_staging/haze/materials/eyes.vmat",
+        "models/heroes_staging/haze/materials/hair_pink.vmat",
+        "models/heroes_staging/haze/materials/hair_purple.vmat",
+        "models/heroes_staging/haze/materials/tail.vmat"
+      ],
+      "textureCount": 70,
+      "notes": "Read from the VPK inside the GameBanana package. 102 entries."
+    },
+    {
+      "id": "pub:644930",
+      "label": "Snicker's Community Hero Labs",
+      "root": "gamebanana://mods/644930",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/pocket/trapper.vmdl_c",
+      "materials": "models/heroes_wip/pocket/materials",
+      "materialFiles": [
+        "trapper_body.vmat_c",
+        "trapper_head.vmat_c",
+        "trapper_suitcase.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "emissive",
+        "roughness",
+        "npr_outline_mask",
+        "tint_mask",
+        "rim_light_mask",
+        "transmissive_color",
+        "normal"
+      ],
+      "files": [
+        "models/heroes_wip/pocket/trapper.vmdl",
+        "models/heroes_wip/pocket/materials/trapper_body.vmat",
+        "models/heroes_wip/pocket/materials/trapper_head.vmat",
+        "models/heroes_wip/pocket/materials/trapper_suitcase.vmat"
+      ],
+      "textureCount": 129,
+      "notes": "Read from the VPK inside the GameBanana package. 282 entries."
+    },
+    {
+      "id": "pub:653836",
+      "label": "Kylo Ren BF2 Apollo skin",
+      "root": "gamebanana://mods/653836",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/fencer/fencer.vmdl_c",
+      "materials": "models/heroes_wip/fencer/materials",
+      "materialFiles": [
+        "renone.vmat_c",
+        "renthree.vmat_c",
+        "rentwo.vmat_c",
+        "saber_outline.vmat_c",
+        "sword.vmat_c"
+      ],
+      "featureMaps": [
+        "transmissive_color",
+        "rim_light_mask",
+        "ambient_occlusion",
+        "tint_mask",
+        "roughness",
+        "npr_outline_mask"
+      ],
+      "files": [
+        "models/heroes_wip/fencer/fencer.vmdl",
+        "models/heroes_wip/fencer/materials/renone.vmat",
+        "models/heroes_wip/fencer/materials/renthree.vmat",
+        "models/heroes_wip/fencer/materials/rentwo.vmat",
+        "models/heroes_wip/fencer/materials/saber_outline.vmat",
+        "models/heroes_wip/fencer/materials/sword.vmat"
+      ],
+      "textureCount": 37,
+      "notes": "Read from the VPK inside the GameBanana package. 74 entries."
+    },
+    {
+      "id": "pub:658752",
+      "label": "Villince The Nargacuga As Apollo",
+      "root": "external-vpk://1szRtfsVvt8Hnee2W95QwmeUdJdrP5zdp",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/fencer/fencer.vmdl_c",
+      "materials": "models/heroes_wip/fencer/materials",
+      "materialFiles": [
+        "body.vmat_c",
+        "eyes.vmat_c",
+        "fur.vmat_c",
+        "metals.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "roughness",
+        "metalness",
+        "base_color",
+        "normal"
+      ],
+      "files": [
+        "models/heroes_wip/fencer/fencer.vmdl",
+        "models/heroes_wip/fencer/materials/body.vmat",
+        "models/heroes_wip/fencer/materials/eyes.vmat",
+        "models/heroes_wip/fencer/materials/fur.vmat",
+        "models/heroes_wip/fencer/materials/metals.vmat"
+      ],
+      "textureCount": 48,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 54 entries."
+    },
+    {
+      "id": "pub:665822",
+      "label": "Sancho Mod (Apollo)",
+      "root": "external-vpk://1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/fencer/fencer.vmdl_c",
+      "materials": "models/heroes_wip/fencer/materials",
+      "materialFiles": [
+        "limbus_body.vmat_c",
+        "limbus_cape.vmat_c",
+        "limbus_hair.vmat_c",
+        "limbus_weapons.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "metalness"
+      ],
+      "files": [
+        "models/heroes_wip/fencer/fencer.vmdl",
+        "models/heroes_wip/fencer/materials/limbus_body.vmat",
+        "models/heroes_wip/fencer/materials/limbus_cape.vmat",
+        "models/heroes_wip/fencer/materials/limbus_hair.vmat",
+        "models/heroes_wip/fencer/materials/limbus_weapons.vmat"
+      ],
+      "textureCount": 33,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 39 entries."
+    },
+    {
+      "id": "pub:668772",
+      "label": "Gamma Doppler Graves",
+      "root": "external-vpk://1BzbR0k233CEd04Dkr7qduRNYK80VkQmM",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/necro/necro.vmdl_c",
+      "materials": "models/heroes_wip/necro/materials",
+      "materialFiles": [
+        "weapon_knife_butterfly.vmat_c",
+        "weapon_knife_butterfly_2.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "normal",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask"
+      ],
+      "files": [
+        "models/heroes_wip/necro/necro.vmdl",
+        "models/heroes_wip/necro/materials/weapon_knife_butterfly.vmat",
+        "models/heroes_wip/necro/materials/weapon_knife_butterfly_2.vmat"
+      ],
+      "textureCount": 19,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 23 entries."
+    },
+    {
+      "id": "pub:675565",
+      "label": "(OUTDATED) Minified Shop HUD Base style",
+      "root": "gamebanana://mods/675565",
+      "source": "gamebanana",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 0,
+      "notes": "Checked the GameBanana package: 8 entries, and none of them is a model, material or texture this preview can list."
+    },
+    {
+      "id": "pub:685208",
+      "label": "Noir Kodak Tri-x 400 PostProcessing",
+      "root": "external-vpk://1DBRaHeWecHVVWEnNKFQMc5zqUbrZ980S",
+      "source": "gamebanana",
+      "model": "",
+      "materials": "",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [],
+      "textureCount": 0,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 2 entries."
+    },
+    {
+      "id": "pub:686138",
+      "label": "Dr Pepper can Holliday barrel",
+      "root": "gamebanana://mods/686138",
+      "source": "gamebanana",
+      "model": "models/abilities/astro_explosive.vmdl_c",
+      "materials": "models/abilities/materials",
+      "materialFiles": [
+        "can.vmat_c",
+        "metal.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "npr_outline_mask",
+        "transmissive_color",
+        "tint_mask",
+        "rim_light_mask"
+      ],
+      "files": [
+        "models/abilities/astro_explosive.vmdl",
+        "models/abilities/materials/can.vmat",
+        "models/abilities/materials/metal.vmat"
+      ],
+      "textureCount": 14,
+      "notes": "Read from the VPK inside the GameBanana package. 17 entries."
+    },
+    {
+      "id": "pub:687330",
+      "label": "Sly Haze",
+      "root": "external-vpk://1IOl9pTrgkmVX0OFaaxlF9YWLPiQXPBTm",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/haze/haze.vmdl_c",
+      "materials": "models/heroes_staging/haze/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_staging/haze/haze.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 2 entries."
+    },
+    {
+      "id": "pub:687431",
+      "label": "Okina Matara Sinclair skin",
       "root": "external-vpk://17UrGoCqa_hEo_MXso-a3jEyM72amFOF-",
+      "source": "gamebanana",
       "model": "models/heroes_staging/magician_v2/magician.vmdl_c",
-      "materials": "external-vpk://17UrGoCqa_hEo_MXso-a3jEyM72amFOF-/models/heroes_staging/magician/materials",
+      "materials": "models/heroes_staging/magician_v2/materials",
       "materialFiles": [
         "body.vmat_c",
         "clothes.vmat_c",
@@ -794,29 +2376,215 @@
         "hair.vmat_c",
         "skirt.vmat_c"
       ],
-      "materialSource": "drive-vpk",
       "featureMaps": [
-        "albedo",
-        "tint_mask",
-        "tint_color",
-        "roughness",
-        "metalness",
         "ambient_occlusion",
-        "subsurface_scattering",
+        "roughness",
+        "metalness"
+      ],
+      "files": [
+        "models/heroes_staging/magician_v2/magician.vmdl",
+        "models/heroes_staging/magician_v2/materials/body.vmat",
+        "models/heroes_staging/magician_v2/materials/clothes.vmat",
+        "models/heroes_staging/magician_v2/materials/eyes.vmat",
+        "models/heroes_staging/magician_v2/materials/hair.vmat",
+        "models/heroes_staging/magician_v2/materials/skirt.vmat"
+      ],
+      "textureCount": 41,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 48 entries."
+    },
+    {
+      "id": "pub:692786",
+      "label": "Ivy with a MASSIVE wingspan",
+      "root": "external-vpk://1hUozsl1JEr6yDfJyyz6Dn4kN-w2q_Rc0",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/ivy/ivy.vmdl_c",
+      "materials": "models/heroes_wip/ivy/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_wip/ivy/ivy.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 2 entries."
+    },
+    {
+      "id": "pub:695176",
+      "label": "Sombra Wraith Skin (Overwatch 2)",
+      "root": "external-vpk://1joG-AqFEZfHRHrIuQ-ulKrR3L-mESpIo",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/wraith/wraith.vmdl_c",
+      "materials": "models/heroes_wip/wraith/materials",
+      "materialFiles": [
+        "000000003180.vmat_c",
+        "0000000082fb.vmat_c",
+        "00000000985c.vmat_c",
+        "00000000985d.vmat_c",
+        "00000000985f.vmat_c",
+        "000000009860.vmat_c",
+        "00000000988a.vmat_c",
+        "eyebrows.vmat_c",
+        "hair.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask",
+        "metalness"
+      ],
+      "files": [
+        "models/heroes_wip/wraith/wraith.vmdl",
+        "models/heroes_wip/wraith/materials/000000003180.vmat",
+        "models/heroes_wip/wraith/materials/0000000082fb.vmat",
+        "models/heroes_wip/wraith/materials/00000000985c.vmat",
+        "models/heroes_wip/wraith/materials/00000000985d.vmat",
+        "models/heroes_wip/wraith/materials/00000000985f.vmat",
+        "models/heroes_wip/wraith/materials/000000009860.vmat",
+        "models/heroes_wip/wraith/materials/00000000988a.vmat",
+        "models/heroes_wip/wraith/materials/eyebrows.vmat",
+        "models/heroes_wip/wraith/materials/hair.vmat"
+      ],
+      "textureCount": 60,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 71 entries."
+    },
+    {
+      "id": "pub:696578",
+      "label": "Cloakless Pocket",
+      "root": "external-vpk://12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/pocket/pocket.vmdl_c",
+      "materials": "models/heroes_wip/pocket/materials",
+      "materialFiles": [],
+      "featureMaps": [],
+      "files": [
+        "models/heroes_wip/pocket/pocket.vmdl"
+      ],
+      "textureCount": 0,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 2 entries."
+    },
+    {
+      "id": "pub:697789",
+      "label": "Blazion (Mega Blaziken) as Infernus [Commission]",
+      "root": "external-vpk://1-hESOnuaaTzVeNqtyhClcdilbITQJQTh",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/inferno/inferno.vmdl_c",
+      "materials": "models/heroes_wip/inferno/materials",
+      "materialFiles": [
+        "body.vmat_c"
+      ],
+      "featureMaps": [
+        "normal",
+        "ambient_occlusion",
         "npr_outline_mask",
+        "transmissive_color",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_wip/inferno/inferno.vmdl",
+        "models/heroes_wip/inferno/materials/body.vmat"
+      ],
+      "textureCount": 12,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 15 entries."
+    },
+    {
+      "id": "pub:698733",
+      "label": "Moa from Warframe over Paradox",
+      "root": "external-vpk://1lMP_r5eEN-GwvjtT8O75vfU4fDNEjnHx",
+      "source": "gamebanana",
+      "model": "models/heroes_staging/chrono/chrono.vmdl_c",
+      "materials": "models/heroes_staging/chrono/materials",
+      "materialFiles": [
+        "moa_body.vmat_c",
+        "moa_head.vmat_c",
+        "moa_turret.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "rim_light_mask",
+        "tint_mask"
+      ],
+      "files": [
+        "models/heroes_staging/chrono/chrono.vmdl",
+        "models/heroes_staging/chrono/materials/moa_body.vmat",
+        "models/heroes_staging/chrono/materials/moa_head.vmat",
+        "models/heroes_staging/chrono/materials/moa_turret.vmat"
+      ],
+      "textureCount": 23,
+      "notes": "The same release is published on GameBanana; this is its VPK listing. Scanned: 28 entries."
+    },
+    {
+      "id": "pub:701952",
+      "label": "Light mode Frutiger Aero Haze Recolor",
+      "root": "gamebanana://mods/701952",
+      "source": "gamebanana",
+      "model": "",
+      "materials": "models/heroes_staging/haze/materials",
+      "materialFiles": [
+        "haze_backpack.vmat_c",
+        "haze_body.vmat_c",
+        "haze_body_smoke.vmat_c",
+        "haze_gun_smoke.vmat_c",
+        "haze_head.vmat_c",
+        "haze_head_smoke.vmat_c",
+        "haze_v2_gun.vmat_c",
+        "hazev2.vmat_c",
+        "hazev2_head.vmat_c",
+        "hazev2_head_invis.vmat_c",
+        "hazev2_headsmoke.vmat_c",
+        "hazev2_headsmoke_invis.vmat_c",
+        "hazev2_headsmoke_shell.vmat_c"
+      ],
+      "featureMaps": [
+        "ambient_occlusion",
+        "roughness",
+        "transmissive_color",
+        "rim_light_mask",
+        "normal",
+        "tint_mask",
+        "npr_outline_mask",
+        "metalness"
+      ],
+      "files": [
+        "models/heroes_staging/haze/materials/haze_backpack.vmat",
+        "models/heroes_staging/haze/materials/haze_body.vmat",
+        "models/heroes_staging/haze/materials/haze_body_smoke.vmat",
+        "models/heroes_staging/haze/materials/haze_gun_smoke.vmat",
+        "models/heroes_staging/haze/materials/haze_head.vmat",
+        "models/heroes_staging/haze/materials/haze_head_smoke.vmat",
+        "models/heroes_staging/haze/materials/haze_v2_gun.vmat",
+        "models/heroes_staging/haze/materials/hazev2.vmat",
+        "models/heroes_staging/haze/materials/hazev2_head.vmat",
+        "models/heroes_staging/haze/materials/hazev2_head_invis.vmat",
+        "models/heroes_staging/haze/materials/hazev2_headsmoke.vmat",
+        "models/heroes_staging/haze/materials/hazev2_headsmoke_invis.vmat",
+        "models/heroes_staging/haze/materials/hazev2_headsmoke_shell.vmat"
+      ],
+      "textureCount": 42,
+      "notes": "Read from the VPK inside the GameBanana package. 71 entries."
+    },
+    {
+      "id": "pub:705887",
+      "label": "EVIL A$$ DYLAN",
+      "root": "gamebanana://mods/705887",
+      "source": "gamebanana",
+      "model": "models/heroes_wip/drifter/drifter.vmdl_c",
+      "materials": "models/heroes_wip/drifter/materials",
+      "materialFiles": [
+        "head_0.vmat_c"
+      ],
+      "featureMaps": [
+        "normal",
+        "ambient_occlusion",
         "rim_light_mask"
       ],
-      "fallback": "assets/thumbs/matara_magician-a8cf9548.webp",
-      "notes": "Prototype entry. Portrait fallback committed; compiled model (magician_v2) and materials (magician/materials, 5 vmats) live in the Drive VPK. Scanned: 48 entries in VPK.",
-      "textureCount": 41,
       "files": [
-        "panorama/images/heroes/magician_card_critical_psd.png",
-        "panorama/images/heroes/magician_card_gloat_psd.png",
-        "panorama/images/heroes/magician_card_psd.png",
-        "panorama/images/heroes/magician_mm_psd.png",
-        "panorama/images/heroes/magician_sm_psd.png",
-        "panorama/images/heroes/magician_vertical_psd.png"
-      ]
+        "models/heroes_wip/drifter/drifter.vmdl",
+        "models/heroes_wip/drifter/materials/head_0.vmat"
+      ],
+      "textureCount": 5,
+      "notes": "Read from the VPK inside the GameBanana package. 9 entries."
     }
   ]
 }

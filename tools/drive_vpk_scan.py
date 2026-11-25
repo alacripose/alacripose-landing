@@ -57,7 +57,7 @@ def vpk_summary(path: str) -> dict:
         out["files"] = entries
         # hero/model hints from paths
         models = [e for e in entries if "models/heroes" in e or "heroes" in e]
-        mats = [e for e in entries if e.endswith("_c.vmat")]
+        mats = [e for e in entries if e.endswith(".vmat_c")]
         docs = [e for e in entries if "docs" in e or e.endswith(".txt") or e.endswith(".vcd")]
         out["heroes"] = sorted({
             re.search(r"heroes[/\\]([a-z_0-9]+)", e).group(1)

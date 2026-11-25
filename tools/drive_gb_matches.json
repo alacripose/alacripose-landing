@@ -1,0 +1,236 @@
+[
+ {
+  "drive": "face_drifter.vpk",
+  "gb": "705887",
+  "gbName": "EVIL A$$ DYLAN",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "head_0.vmat_c"
+  ]
+ },
+ {
+  "drive": "limbus.vpk",
+  "gb": "665822",
+  "gbName": "Sancho Mod (Apollo)",
+  "tier": "strong",
+  "texJaccard": 0.658,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "limbus_body.vmat_c",
+   "limbus_cape.vmat_c",
+   "limbus_hair.vmat_c",
+   "limbus_weapons.vmat_c"
+  ]
+ },
+ {
+  "drive": "matara_magician.vpk",
+  "gb": "687431",
+  "gbName": "Okina Matara Sinclair skin",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "body.vmat_c",
+   "clothes.vmat_c",
+   "eyes.vmat_c",
+   "hair.vmat_c"
+  ]
+ },
+ {
+  "drive": "moa_chrono.vpk",
+  "gb": "698733",
+  "gbName": "Moa from Warframe over Paradox",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "moa_body.vmat_c",
+   "moa_head.vmat_c",
+   "moa_turret.vmat_c"
+  ]
+ },
+ {
+  "drive": "sly_haze.vpk",
+  "gb": "687330",
+  "gbName": "Sly Haze",
+  "tier": "model-only",
+  "evidence": [
+   "models/heroes_staging/haze/haze.vmdl_c"
+  ],
+  "sameModel": true
+ },
+ {
+  "drive": "sly_haze_creature.vpk",
+  "gb": "687330",
+  "gbName": "Sly Haze",
+  "tier": "exact",
+  "evidence": [
+   "models/heroes_staging/haze/haze.vmdl_c"
+  ],
+  "bytes": [
+   2350646
+  ]
+ },
+ {
+  "drive": "villince.vpk",
+  "gb": "658752",
+  "gbName": "Villince The Nargacuga As Apollo",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "body.vmat_c",
+   "eyes.vmat_c",
+   "fur.vmat_c",
+   "metals.vmat_c"
+  ]
+ },
+ {
+  "drive": "noir-kodak-trix-400.vpk",
+  "gb": "685208",
+  "gbName": "Noir Kodak Tri-x 400 PostProcessing",
+  "tier": "title",
+  "evidence": [
+   "Noir Kodak Tri-X 400 == Noir Kodak Tri-x 400 PostProcessing"
+  ]
+ },
+ {
+  "drive": "gun_turret_mcginnis_v2.vpk",
+  "gb": "619268",
+  "gbName": "Gun Turret McGinnis V2",
+  "tier": "exact",
+  "evidence": [
+   "models/heroes_wip/mcginnis/mcginnis.vmdl_c"
+  ],
+  "bytes": [
+   4381500
+  ]
+ },
+ {
+  "drive": "jungle_creep_haze.vpk",
+  "gb": "626307",
+  "gbName": "Glowing Jungle Creeps recolor",
+  "tier": "title",
+  "evidence": [
+   "Glowing Jungle Creeps recolor == Glowing Jungle Creeps recolor"
+  ]
+ },
+ {
+  "drive": "tec-9_bobbyakimbo_haze.vpk",
+  "gb": "623942",
+  "gbName": "Tec-9 bobbyakimbo Haze Refreshed",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "tec9.vmat_c"
+  ]
+ },
+ {
+  "drive": "cloakless_pocket_no_scarf.vpk",
+  "gb": "696578",
+  "gbName": "Cloakless Pocket",
+  "tier": "model-only",
+  "evidence": [
+   "models/heroes_wip/pocket/pocket.vmdl_c"
+  ],
+  "sameModel": true
+ },
+ {
+  "drive": "cloakless_pocket_with_scarf.vpk",
+  "gb": "696578",
+  "gbName": "Cloakless Pocket",
+  "tier": "exact",
+  "evidence": [
+   "models/heroes_wip/pocket/pocket.vmdl_c"
+  ],
+  "bytes": [
+   16974493
+  ]
+ },
+ {
+  "drive": "ava_headed_calico.vpk",
+  "gb": "620626",
+  "gbName": "Ava-Headed Calico",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": null,
+  "noMaterials": true,
+  "sameModel": true,
+  "evidence": [
+   "nano_card_critical_psd.vtex_c",
+   "nano_card_gloat_psd.vtex_c",
+   "nano_card_psd.vtex_c",
+   "nano_mm_psd.vtex_c"
+  ]
+ },
+ {
+  "drive": "blazion_inferno.vpk",
+  "gb": "697789",
+  "gbName": "Blazion (Mega Blaziken) as Infernus [Commission]",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "body.vmat_c"
+  ]
+ },
+ {
+  "drive": "gamma_doppler_graves.vpk",
+  "gb": "668772",
+  "gbName": "Gamma Doppler Graves",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "weapon_knife_butterfly.vmat_c",
+   "weapon_knife_butterfly_2.vmat_c"
+  ]
+ },
+ {
+  "drive": "ivy_with_big_wings.vpk",
+  "gb": "692786",
+  "gbName": "Ivy with a MASSIVE wingspan",
+  "tier": "exact",
+  "evidence": [
+   "models/heroes_wip/ivy/ivy.vmdl_c"
+  ],
+  "bytes": [
+   2749365
+  ]
+ },
+ {
+  "drive": "sombra_wraith_wip.vpk",
+  "gb": "695176",
+  "gbName": "Sombra Wraith Skin (Overwatch 2)",
+  "tier": "strong",
+  "texJaccard": 1.0,
+  "vmatJaccard": 1.0,
+  "noMaterials": false,
+  "sameModel": true,
+  "evidence": [
+   "000000003180.vmat_c",
+   "0000000082fb.vmat_c",
+   "00000000985c.vmat_c",
+   "00000000985d.vmat_c"
+  ]
+ }
+]

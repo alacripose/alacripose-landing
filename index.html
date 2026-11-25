@@ -224,6 +224,11 @@
   #pop .go .material-icons { font-size: 18px; }
   .preview-btn { margin-top: 10px; min-height: 36px; padding: 0 10px; border: 1px solid var(--brass-dim); color: var(--brass); background: transparent; font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
   .preview-btn:hover { background: var(--surface8); color: var(--brass-hi); }
+  .mirror-link { display: inline-flex; align-items: center; min-height: 24px; padding: 3px 0; margin-top: 9px; color: var(--teal); font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid var(--divider); }
+  .preview-btn + .mirror-link { margin-left: 8px; }
+  .mirror-link:hover { color: var(--brass-hi); border-bottom-color: var(--brass); }
+  .mirror-link:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+  .mirror-link.mirror-inline { margin-top: 0; font-size: 11px; letter-spacing: 0; text-transform: none; }
   #model-preview { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 18px; background: rgba(0,0,0,.78); }
   #model-preview[hidden] { display: none; }
   .model-preview-panel { width: min(720px, 100%); max-height: min(760px, 92vh); overflow: auto; background: #0b0a08; border: 1px solid var(--brass-dim); box-shadow: 8px 10px 0 rgba(0,0,0,.5); }
@@ -237,6 +242,8 @@
   .model-preview-body { padding: 16px 18px 20px; }
   .model-preview-status { color: var(--teal); font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
   .model-preview-body p { color: var(--ink70); font-size: 13.5px; margin-top: 8px; }
+  .model-preview-animation { display: flex; align-items: center; gap: 10px; margin-top: 14px; color: var(--ink50); font-family: "IBM Plex Mono", monospace; font-size: 11px; text-transform: uppercase; }
+  .model-preview-animation select { min-height: 34px; min-width: 190px; padding: 5px 8px; border: 1px solid var(--divider); background: var(--surface); color: var(--ink); font: inherit; }
   .model-preview-meta { display: grid; gap: 5px; margin-top: 12px; color: var(--ink50); font-family: "IBM Plex Mono", monospace; font-size: 11px; overflow-wrap: anywhere; }
   .model-preview-meta b { color: var(--brass); font-weight: 500; }
   .model-file-section { margin-top: 16px; }
@@ -378,12 +385,13 @@
   <div class="wrap">
     <h2 class="sec">18+ drops</h2>
     <p class="sec-sub">Adult content, Drive-only. Hidden until you confirm.</p>
-    <div id="nsfw-gate" role="dialog" aria-label="age confirmation">
+    <div id="nsfw-gate" role="dialog" aria-modal="true" aria-labelledby="nsfw-title" aria-describedby="nsfw-description">
+      <h3 id="nsfw-title" class="sr-only">Age confirmation</h3>
       <span class="material-icons" aria-hidden="true">lock</span>
-      <p>This section contains adult (NSFW) mods. Confirm you're 18 or older to reveal it.</p>
+      <p id="nsfw-description">This section contains adult (NSFW) mods. Confirm you're 18 or older to reveal it.</p>
       <button class="btn primary" id="nsfw-ok"><span class="material-icons" aria-hidden="true">key</span>I'm 18+</button>
     </div>
-    <div class="mods blurred" id="nsfwgrid" aria-hidden="true"><!-- filled by JS --></div>
+    <div class="mods blurred" id="nsfwgrid" aria-hidden="true" inert><!-- filled by JS --></div>
   </div>
 </section>
 
@@ -455,7 +463,7 @@
   </div>
 </footer>
 
-<div id="model-preview" hidden role="dialog" aria-modal="true" aria-labelledby="model-preview-title">
+<div id="model-preview" hidden role="dialog" aria-modal="true" aria-labelledby="model-preview-title" aria-describedby="model-preview-description">
   <div class="model-preview-panel">
     <div class="model-preview-head">
       <h3 id="model-preview-title">Source 2 asset preview</h3>
@@ -466,6 +474,11 @@
     <div class="model-preview-body">
       <div class="model-preview-status" id="model-preview-status">Compiled model source</div>
       <p id="model-preview-description"></p>
+      <p id="model-preview-notes"></p>
+      <div class="model-preview-animation" id="model-preview-animation" hidden>
+        <label for="model-preview-animation-select">Animation</label>
+        <select id="model-preview-animation-select"></select>
+      </div>
       <div class="model-preview-meta" id="model-preview-meta"></div>
       <div class="model-file-section">
         <h4>Files in source package</h4>
@@ -492,7 +505,7 @@ const PUB = [
   {n:"LeBron James Abrams", gb:594818, img:"594818", cat:"skin", dl:"144k", d:"Abrams, but LeBron.", hero:"Abrams", badge:"collab", credit:"Model config: P1g · Audio: Swordifyy", },
   {n:"Kylo Ren BF2 Apollo", gb:653836, img:"653836", cat:"skin", dl:"35k", d:"Battlefront II Kylo on Apollo.", hero:"Apollo", badge:"collab", credit:"Modeler, Sound Effects, Portraits: Ahzealion · Star Wars Battlefront 2: EA DICE", },
   {n:"Sancho Mod", gb:665822, img:"665822", cat:"skin", dl:"22k", d:"Sancho on Apollo.", hero:"Apollo", badge:"collab", credit:"Modder: Lunartique · Model Modder: DeerLaloutus · Character Model: Nobu08 · Weapon Model: Driscoll Gamer · Character Default and Gloating Portrait…", },
-  {n:"Ava-Headed Calico", gb:620626, img:"620626", previewId:"ava-headed-calico", cat:"skin", dl:"15k", d:"Ava from Gloink, on Calico.", hero:"Calico", badge:"collab", credit:"Concept and Icons: SnickerPuffs", },
+  {n:"Ava-Headed Calico", gb:620626, img:"620626", cat:"skin", dl:"15k", d:"Calico with her cat Ava's head — custom icons and ult effects included.", hero:"Calico", badge:"collab", credit:"Concept and Icons: SnickerPuffs", },
   {n:"Tec-9 bobbyakimbo Haze", gb:623942, img:"623942", cat:"skin", dl:"16k", d:"Bobbyakimbo's Tec-9 fit on Haze.", hero:"Haze", badge:"collab", credit:"model: bobbyakimbo"},
   {n:"Labubu Soul Container", gb:619131, img:"619131", cat:"prop", dl:"12k", d:"A Labubu trapped in the soul container. Commission for LGTK.", hero:"—", badge:"collab", credit:"Key Authors: RobloxBundlez", },
   {n:"Lovander Haze skin", gb:641750, img:"641750", cat:"skin", dl:"6.7k", d:"MasterManki7777's Lovander model, rigged and shaded by me.", hero:"Haze", badge:"collab", credit:"model: MasterManki7777"},
@@ -502,7 +515,7 @@ const PUB = [
   {n:"Snicker's Community Hero Labs", gb:644930, img:"644930", cat:"skin", dl:"2.7k", d:"Community collab pack — Knives, Operative, Vandal, Kali, Wrecker.", hero:"pack", badge:"collab", credit:"community pack"},
   {n:"Glowing Jungle Creeps recolor", gb:626307, img:"626307", cat:"prop", dl:"2.6k", d:"Glowing neutrals.", hero:"world"},
   {n:"COD Zombies SoE Soundtrack", gb:"sounds/82432", img:null, cat:"sound", dl:"1.9k", d:"Round-timer cues at 2/5/6/8/10 minutes. Extended randomized version planned.", hero:"sound", badge:"collab", credit:"music: Jack Wall, Brian Tuey, Kevin Sherwood (BO3)"},
-  {n:"Ava Bee Costume", gb:632723, img:"632723", cat:"skin", dl:"1.4k", d:"Bee costume Ava.", hero:"world", badge:"collab", credit:"Discovered the Ava modelling fix: GigWhat", },
+  {n:"Ava Bee Costume", gb:632723, img:"632723", cat:"skin", dl:"1.4k", d:"Bee costume for Ava when she runs around; the cat riding Calico's back is unchanged.", hero:"world", badge:"collab", credit:"Discovered the Ava modelling fix: GigWhat", },
   {n:"Stars (OC) Minecraft Wrecker", gb:592991, img:"592991", cat:"skin", dl:"1.5k", d:"Stars OC, Minecraft-styled, on Wrecker.", hero:"Wrecker", badge:"collab", credit:"2D Artwork design: @designbybell_", },
   {n:"Sly Haze", gb:687330, img:"687330", cat:"skin", dl:"1.2k", d:"Sly Cooper-flavored Haze.", hero:"Haze"},
   {n:"Okina Matara Sinclair", gb:687431, img:null, cat:"skin", dl:"805", d:"Touhou Okina Matara on Sinclair.", hero:"Sinclair", badge:"collab", credit:"2D Portraits: Ochuspin", },
@@ -521,14 +534,11 @@ const PUB = [
   {n:"Neon Prime Overhaul", gb:624294, img:"624294", cat:"hud", dl:"2.3k", d:"Community HUD restoring the Neon Prime look. I made the NP coins — punchable coin bags, SFX and particles.", hero:"HUD", badge:"collab", credit:"lead: Space Bear · shop: Taski Maiden · icons: Ivanov"},
 ];
 const DRIVE = [
-  {n:"Mayu over The Doorman", id:"11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g", img:"mayu", previewId:"mayu", d:"Full PMMM Mayu skin — cards, deagle, hoodie body.", hero:"The Doorman"},
+  {n:"Mayu over The Doorman", id:"11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g", img:"mayu", d:"Full PMMM Mayu skin — cards, deagle, hoodie body.", hero:"The Doorman"},
   {n:"Mayu v2", id:"1XIyL_L7TXyXtyGDq90gjT15d1dVHlu06", img:"mayu_2", d:"Second pass with updated portrait cards.", hero:"The Doorman"},
   {n:"Mayu hoodie", id:"1TNal6zvD9xkIOsLz1K3A3lNiaH_vqac2", img:"mayu_hoodie", d:"Hoodie variant of the body.", hero:"The Doorman"},
-  {n:"Weiss over Apollo", id:"1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk", img:"weiss", previewId:"weiss", d:"Weiss skin with portrait cards.", hero:"Apollo"},
-  {n:"Limbus Company over Apollo", id:"1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi", img:"limbus", d:"Limbus Company outfit.", hero:"Apollo"},
-  {n:"Villince over Apollo", id:"1szRtfsVvt8Hnee2W95QwmeUdJdrP5zdp", img:"villince", d:"Villince with fencer-card portraits.", hero:"Apollo", badge:"collab", credit:"Artist: Villince", },
+  {n:"Weiss over Apollo", id:"1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk", img:"weiss", d:"Weiss skin with portrait cards.", hero:"Apollo"},
   {n:"Graf soul container", id:"1xO9vetez0n97FlJK7kdfi535ghSL1spV", img:"graf", d:"Brown-fur cat accessory for the soul container.", hero:"prop"},
-  {n:"Moa (Warframe) over Paradox", id:"1lMP_r5eEN-GwvjtT8O75vfU4fDNEjnHx", img:"moa_chrono", d:"Older build of the GB release.", hero:"Paradox"},
   {n:"Pit (Hades) over archer slot", id:"1WAtOqduTa90tDn2HzHtdNAUrBfGTcuCY", img:"pit_talon", d:"Pit on the unreleased archer staging slot.", hero:"archer*"},
   {n:"Kinger (TADC) over Mirage", id:"1yPUKa6gJunaePFdBd8kZm9XKFawt-t9T", img:"kinger_mirage", d:"Kinger with queen-body material variants.", hero:"Mirage"},
   {n:"Xenomorph over Drifter", id:"16Em3TBg-TAaATdY9tlGw0MGaZH579S0W", img:"xenomorph", d:"Model swap plus desperation VO lines.", hero:"Drifter"},
@@ -539,37 +549,23 @@ const DRIVE = [
   {n:"Trunks (DBZ) over Rem", id:"1lgJr9ewEiG6WuxS3CBkhIuecfoE5EVir", img:"trunks_rem", d:"Trunks on the familiar slot.", hero:"Rem"},
   {n:"Harlem Rose Ivy", id:"1LivG6I1Y2I0x53ZCZ9p4sWQEnmUvH3LJ", img:"harlem_rose_ivy", d:"With tengu portrait cards.", hero:"Ivy"},
   {n:"Harrier du Bois over Lash", id:"1EuPKtSb4iyNfRNQ_GySC2bBJFLd3zIsg", img:"harrier_du_bois_lash", d:"Tequila-sunset materials.", hero:"Lash"},
-  {n:"Okina Matara over Sinclair", id:"17UrGoCqa_hEo_MXso-a3jEyM72amFOF-", img:"matara_magician", previewId:"okina-matara", d:"Magician-card portraits included.", hero:"Sinclair", badge:"collab", credit:"2D Portraits: Ochuspin", },
   {n:"Bookworm CU (Paige)", id:"1hlM9CRD2_gySsNIk695wf-PjrbcRhVWI", img:"bookworm_cu", d:"Bookworm outfit on Paige.", hero:"Paige"},
   {n:"Trans flag bookworm tassel", id:"1fNiFTZ_yuGrMrfpi_MREZ0Rl8ii93y5X", img:"trans_flag_bookworm_tassle", d:"Trans-flag tassel for Paige's books.", hero:"Paige"},
   {n:"Face swap Drifter", id:"1HwIrHiAg0zQ05lLSZ6gPLJjtXXwpbobn", img:"face_drifter", d:"Face texture swap.", hero:"Drifter"},
-  {n:"Sly Haze creature variant", id:"1IOl9pTrgkmVX0OFaaxlF9YWLPiQXPBTm", img:null, d:"Model-only variant.", hero:"Haze"},
   {n:"Atlas Detective Abrams ult", id:"1K9yIfhYRrsTUhMSm7DHz9sBzpuQRzO7T", img:null, d:"Ult animation clip set.", hero:"Abrams"},
   {n:"Archer v2 model", id:"17PvsQlhWy6js10GXtc1bRpFdnZ19nB-h", img:null, d:"Bare model swap.", hero:"archer*"},
   {n:"Old Deadlock Vindicta", id:"16wSSIjPunzFR2SSd8Gg6GWxKKIW4Gdqp", img:null, d:"hornet_v3-era model restore.", hero:"Vindicta"},
   {n:"Old Deadlock modern Ivy", id:"1UEnyjN5VC3ojg6S2SvAg0LaR5wPP6w2D", img:"old_deadlock_modern_ivy", d:"Old-build Ivy with modern textures.", hero:"Ivy"},
   {n:"Victor WIP port", id:"1O3oaimO2VC752xN3t2oEKj6IGLHAr6LQ", img:"victor_yet_brokenly_ported_on", d:"'yet brokenly ported on' — as the file says.", hero:"Victor"},
-  {n:"Ava-Headed Calico", id:"1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX", img:"ava_headed_calico", cat:"skin", hero:"Calico", d:"Drive build of the published release."},
-  {n:"Blazion (Mega Blaziken) Infernus", id:"1-hESOnuaaTzVeNqtyhClcdilbITQJQTh", cat:"skin", hero:"Infernus", badge:"collab", credit:"Character Owner: SpaceDrago · Modeler: Stuffy_01 · Rigger: HiddenMask18"},
   {n:"Bloons Monkey City Ivy", id:"1LHM_58pKir8cgi_pL_2HwPRRVPujhnwm", cat:"skin", hero:"Ivy"},
   {n:"Bobbyakimbo Jacket Billy", id:"1Y_qw_ydFeC5FNoVwl2aKWbTxeXPEF3pN", cat:"skin", hero:"Billy", badge:"collab", credit:"Jacket: bobbyakimbo"},
-  {n:"Cloakless Pocket (no scarf)", id:"1QSMiu68dXhazkoN_TRDzzjV2agB5d_nx", cat:"skin", hero:"Pocket"},
-  {n:"Cloakless Pocket (with scarf)", id:"12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h", cat:"skin", hero:"Pocket"},
-  {n:"Gamma Doppler Graves", id:"1BzbR0k233CEd04Dkr7qduRNYK80VkQmM", cat:"skin", hero:"Graves"},
   {n:"Grungelock (lite)", id:"1BDLOrXvymU9nl0uNpreKZ6dRu2b_jJxC", img:"grungelock_lite", cat:"hud", hero:"visual"},
-  {n:"Gun Turret McGinnis V2", id:"1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h", cat:"prop", hero:"McGinnis", badge:"collab", credit:"Special Thanks: Hoxdolum"},
   {n:"Holliday Dark Demon recolor", id:"1KE5fyjl7GlDjwiZZJ0gxCAt3T5j3VBuG", cat:"skin", hero:"Holliday"},
-  {n:"Ivy MASSIVE wingspan", id:"1hUozsl1JEr6yDfJyyz6Dn4kN-w2q_Rc0", cat:"skin", hero:"Ivy"},
-  {n:"Glowing Jungle Creeps recolor", id:"1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi", img:"jungle_creep_haze", cat:"prop", hero:"world"},
   {n:"Minecraft Archmother", id:"1MknUTW4Qk1hSUkAE0dRSTo7CYWtBqKom", img:"minecraft_archmother", cat:"skin", hero:"—"},
   {n:"New items", id:"1UTrgn45X6DM4hKnzJxRBRcwWQhGSXjA5", cat:"prop", hero:"—", d:"Unlabelled item pack from the releases folder."},
-  {n:"Noir Kodak Tri-X 400", id:"1DBRaHeWecHVVWEnNKFQMc5zqUbrZ980S", cat:"hud", hero:"post-fx"},
   {n:"Rogue Venator", id:"1dVahPI8fIh7Qw7cgy4MxNfoOvH0SoCJg", cat:"skin", hero:"Venator"},
   {n:"ROR Music Pack", id:"1Z9EhvpBp64SfUYUFKSRqmQZJIQczexGY", cat:"sound", hero:"sound", badge:"collab", credit:"Music: Lurkeww"},
-  {n:"Sly Haze", id:"1y39qRsBdLEaD9rIZel1Mea8rJtyySkzQ", cat:"skin", hero:"Haze"},
-  {n:"Sombra Wraith (WIP)", id:"1joG-AqFEZfHRHrIuQ-ulKrR3L-mESpIo", cat:"skin", hero:"Wraith"},
   {n:"Stamina Manager", id:"1w9GOh67hAjvVGbe0zvy_X9PYmE6hTBEO", cat:"hud", hero:"QoL"},
-  {n:"Tec-9 bobbyakimbo Haze", id:"1i4f5CJjl6QBwMpxvJ-D_Y5IuZKf0cnrT", img:"tec-9_bobbyakimbo_haze", cat:"skin", hero:"Haze", badge:"collab", credit:"model: bobbyakimbo"},
   {n:"Map sources (zip)", id:"1Hya9jr_O5ZnklDrp4jl50pnGSsKez3fs", cat:"misc", hero:"—", d:"Source files for the custom maps."},
   {n:"Mayu jump (gif)", id:"14RXFh0XaT_8bEBJGbXdHcYFB4CYk1Jim", cat:"misc", hero:"—"},
   {n:"OpenLock — Plains", id:"1ZbsFFnpegXoezgPVBY7oG7qZLCuYKm5j", cat:"misc", hero:"map"},
@@ -621,6 +617,22 @@ const modelManifestReady = fetch("tools/model_preview_manifest.json", {cache: "n
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
   .then(data => { MODEL_MANIFEST = data.mods || []; return MODEL_MANIFEST; })
   .catch(() => []);
+/* Every string a card shows arrives from outside this page — a GameBanana title, a
+   Drive filename, a hand-written note. It is therefore inserted as text, never as
+   markup: a title containing an angle bracket must not become an element. There is
+   no innerHTML in this block, and the manifest is data to display, never something
+   to act on. */
+const el = (tag, className, text) => {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  return node;
+};
+const iconSpan = ligature => {
+  const span = el("span", "material-icons", ligature);
+  span.setAttribute("aria-hidden", "true");
+  return span;
+};
 function card(m, kind) {
   const gbUrl = m.gb ? `https://gamebanana.com/${typeof m.gb === "string" && m.gb.includes("/") ? m.gb : "mods/" + m.gb}` : null;
   const drvUrl = m.id ? `https://drive.google.com/file/d/${m.id}/view` : null;
@@ -629,34 +641,57 @@ function card(m, kind) {
   if (kind === "pub") img = m.img ? `assets/gbthumbs/${m.img}.webp` : null;
   else img = THUMBFILE(m.img);
   const badgeList = Array.isArray(m.badge) ? m.badge : (m.badge ? [m.badge] : []);
-  const badges = [];
-  if (badgeList.includes("collab")) badges.push(`<span class="badge collab">collab</span>`);
-  if (badgeList.includes("nsfw") || kind === "nsfw") badges.push(`<span class="badge nsfw">18+</span>`);
   const previewId = m.previewId || (m.id ? `drive:${m.id}` : (m.gb != null ? `pub:${m.gb}` : `mod:${m.n}`));
-  const card = document.createElement("article");
-  card.className = "mod-card";
+  const card = el("article", "mod-card");
   card.tabIndex = 0;
+  if (url) {
+    card.setAttribute("role", "link");
+    card.setAttribute("aria-label", `${m.n}, opens in a new tab`);
+  }
   card.dataset.cat = m.cat || "skin";
   card.dataset.collab = badgeList.includes("collab") ? "1" : "";
-  card.dataset.previewId = previewId || "";
+  card.dataset.previewId = previewId;
   card.dataset.pop = JSON.stringify({n:m.n, d:m.d, dl:m.dl||"", hero:m.hero||"", credit:m.credit||"", url, img, faceFocus:m.cat === "skin" || m.cat === "collab"});
-  card.innerHTML = `
-    ${badges.length ? `<div class="badges">${badges.join("")}</div>` : ""}
-    ${img ? `<img class="thumb${m.cat === "skin" || m.cat === "collab" ? " face-focus" : ""}" src="${img}" alt="${m.n} preview" loading="lazy">`
-           : `<div class="noimg">no preview</div>`}
-    <div class="cardbody">
-      <div class="mname">${m.n}</div>
-      <div class="mmeta">${m.dl ? `<span class="dl">${m.dl} dl</span>` : ""}<span>${m.hero}</span></div>
-      <button class="preview-btn" type="button" data-preview-id="${previewId}">View source preview</button>
-    </div>`;
-  const previewButton = card.querySelector(".preview-btn");
-  if (previewButton) previewButton.onclick = e => {
-    e.stopPropagation();
-    openModelPreview(previewButton.dataset.previewId, img, m.n);
+  if (badgeList.includes("collab") || badgeList.includes("nsfw") || kind === "nsfw") {
+    const badges = el("div", "badges");
+    if (badgeList.includes("collab")) badges.append(el("span", "badge collab", "collab"));
+    if (badgeList.includes("nsfw") || kind === "nsfw") badges.append(el("span", "badge nsfw", "18+"));
+    card.append(badges);
+  }
+  if (img) {
+    const thumb = el("img", "thumb" + (m.cat === "skin" || m.cat === "collab" ? " face-focus" : ""));
+    thumb.src = img;
+    thumb.alt = `${m.n} preview`;
+    thumb.loading = "lazy";
+    card.append(thumb);
+  } else {
+    card.append(el("div", "noimg", "no preview"));
+  }
+  const body = el("div", "cardbody");
+  body.append(el("div", "mname", m.n));
+  const meta = el("div", "mmeta");
+  if (m.dl) meta.append(el("span", "dl", `${m.dl} dl`));
+  meta.append(el("span", null, m.hero));
+  body.append(meta);
+  const previewButton = el("button", "preview-btn", "View source preview");
+  previewButton.type = "button";
+  previewButton.dataset.previewId = previewId;
+  previewButton.onclick = e => { e.stopPropagation(); openModelPreview(previewId, img, m.n); };
+  body.append(previewButton);
+  // the released copy of the same mod, which the folder still holds
+  const mirror = m.gb != null ? MIRRORS[m.gb] : null;
+  if (mirror) body.append(mirrorLink(mirror));
+  card.append(body);
+  const openCard = e => {
+    if (e.target.closest("a, .preview-btn, button") || !url || e.target.closest(".badge")) return;
+    window.open(url, "_blank", "noopener");
   };
-  card.addEventListener("click", e => {
-    if (e.target.closest(".preview-btn")) return;
-    if (url && !e.target.closest(".badge")) window.open(url, "_blank", "noopener");
+  card.addEventListener("click", openCard);
+  card.addEventListener("keydown", e => {
+    if ((e.key === "Enter" || e.key === " ") && url && e.target === card) {
+      e.preventDefault();
+      openCard(e);
+    }
   });
   return card;
 }
@@ -664,58 +699,226 @@ const modelPreview = document.getElementById("model-preview");
 const modelPreviewImage = document.getElementById("model-preview-image");
 const modelPreviewTitle = document.getElementById("model-preview-title");
 const modelPreviewStatus = document.getElementById("model-preview-status");
-const modelPreviewDescription = document.getElementById("model-preview-description");  const modelPreviewMeta = document.getElementById("model-preview-meta");
+const modelPreviewDescription = document.getElementById("model-preview-description");
+const modelPreviewMeta = document.getElementById("model-preview-meta");
 const modelPreviewFiles = document.getElementById("model-preview-files");
+const modelPreviewAnimation = document.getElementById("model-preview-animation");
+const modelPreviewAnimationSelect = document.getElementById("model-preview-animation-select");
+const modalBackground = [".topbar", ".hero", "main", "footer", "#pop"];
+let previewReturnFocus = null;
+function setPreviewBackgroundInert(inert) {
+  modalBackground.forEach(selector => document.querySelector(selector)?.toggleAttribute("inert", inert));
+}
+function focusableInPreview() {
+  return [...modelPreview.querySelectorAll("button, a[href], input, select, textarea, [tabindex]:not([tabindex='-1'])")]
+    .filter(node => !node.hidden && !node.disabled && node.getClientRects().length);
+}
+
+/* A card looks itself up by the key it already carries — `drive:<file id>` or
+   `pub:<gb id>` — so a GameBanana release and a Drive release take the same path
+   and neither is a special case. tools/build_preview_manifest.py writes one
+   record per card under exactly those keys. */
+function previewRecord(id) {
+  return MODEL_MANIFEST.find(x => x.id === id) || null;
+}
+function metaRow(label, value) {
+  const row = el("span");
+  row.append(label + " ", el("b", null, value));
+  return row;
+}
 function openModelPreview(id, fallbackImg, fallbackTitle) {
-  const item = MODEL_MANIFEST.find(x => x.id === id);
-  modelPreviewTitle.textContent = item ? item.label : fallbackTitle;
+  const item = previewRecord(id);
+  const label = (item && item.label) || fallbackTitle || "Source preview";
   const modelCanvas = document.getElementById("model-preview-canvas");
+  // a second open must not leave the previous canvas still rendering
+  stopPreview3d();
   modelCanvas.hidden = true;
-  modelPreviewImage.style.display = fallbackImg ? "" : "none";
-  modelPreviewImage.src = fallbackImg || "";
-  modelPreviewImage.alt = (item ? item.label : fallbackTitle) + " texture fallback";
-  modelPreviewStatus.textContent = item ? "Source 2 model source · texture fallback" : "Texture preview";
-  if (item && item.browserModel && window.renderSource2Model) {
-    modelPreviewStatus.textContent = "NPR 3D preview · Source 2 channels";
-    const nprByMesh = {};
-    (item.nprMaterials || []).forEach(m => nprByMesh[m.name.toLowerCase()] = m);
-    window.renderSource2Model(modelCanvas, item.browserModel, item.nprMaterials || []).then(h => {
-      modelPreview._dispose = h && h.dispose;
-      modelCanvas.hidden = false;
-      modelPreviewImage.style.display = "none";
-    }).catch(e => { modelPreviewStatus.textContent = "WebGL unavailable · texture fallback"; console.warn(e); });
-  }
+  modelPreviewTitle.textContent = label;
+  // A source preview is never allowed to silently degrade into a flat texture
+  // card. Texture art remains available in the catalog itself, but this modal
+  // only claims success when it has a browser-loadable model.
+  modelPreviewImage.style.display = "none";
+  modelPreviewImage.src = "";
+  modelPreviewImage.alt = "";
+
+  const wants3d = Boolean(item && item.browserModel);
+  const can3d = typeof window.renderSource2Model === "function";
+  modelPreviewAnimation.hidden = true;
+  modelPreviewAnimationSelect.replaceChildren();
+  modelPreviewStatus.textContent = !item ? "3D preview unavailable · manifest record missing"
+    : wants3d && can3d ? "NPR 3D preview · Source 2 channels"
+    : wants3d ? "3D preview unavailable · renderer not supported"
+    : "3D preview unavailable · model export pending";
   modelPreviewDescription.textContent = item
-    ? "The compiled model is available for Source 2 tooling. This lightweight browser fallback keeps the card usable on phones until a Valve Resource Format browser renderer is available."
-    : "No compiled model manifest is available for this drop yet.";
-  modelPreviewMeta.innerHTML = item ? `<span>model <b>${item.root}/${item.model}</b></span><span>materials <b>${item.materials || "inherited game assets"}</b></span><span>maps <b>${item.featureMaps.join(", ") || "not listed"}</b></span>` : "";
-  const files = item && Array.isArray(item.files) ? item.files : (item ? [item.model, item.materials, ...item.featureMaps.map(x => `material-map:${x}`)].filter(Boolean) : []);
-  modelPreviewFiles.innerHTML = files.length
-    ? files.map(file => `<li><span class="material-icons" aria-hidden="true">description</span><span>${file}</span></li>`).join("")
-    : `<li class="empty"><span class="material-icons" aria-hidden="true">hourglass_empty</span><span>No compiled model files are indexed for this drop yet.</span></li>`;
+    ? (item.source === "gamebanana"
+        ? "Read from the VPK published on GameBanana, so the same model, materials and maps can be checked here as on the Drive releases."
+        : "The compiled model is available for Source 2 tooling. This preview requires WebGPU or the compatibility renderer; it will not substitute a flat texture.")
+    : "No browser-loadable model export is available for this release yet.";
+
+  // what the manifest actually read, in its own words — the one line that tells
+  // an empty preview apart from a preview that has not loaded
+  document.getElementById("model-preview-notes").textContent = (item && item.notes) || "";
+
+  modelPreviewMeta.replaceChildren();
+  if (item) {
+    if (item.model) modelPreviewMeta.append(metaRow("model", `${item.root}/${item.model}`));
+    if (item.materials) modelPreviewMeta.append(metaRow("materials", item.materials));
+    if (item.textureCount) modelPreviewMeta.append(metaRow("textures", String(item.textureCount)));
+    if ((item.featureMaps || []).length) modelPreviewMeta.append(metaRow("maps", item.featureMaps.join(", ")));
+    const mirror = mirrorFor(id);
+    if (mirror) {
+      const row = el("span");
+      row.append("mirror ", mirrorLink(mirror, "mirror-link mirror-inline"));
+      modelPreviewMeta.append(row);
+    }
+  }
+
+  const files = item && Array.isArray(item.files) ? item.files : [];
+  modelPreviewFiles.replaceChildren();
+  if (files.length) {
+    files.forEach(file => {
+      const li = el("li");
+      li.append(iconSpan("description"), el("span", null, file));
+      modelPreviewFiles.append(li);
+    });
+  } else {
+    const li = el("li", "empty");
+    li.append(iconSpan("hourglass_empty"), el("span", null, "No compiled model files are indexed for this drop yet."));
+    modelPreviewFiles.append(li);
+  }
+
+  previewReturnFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  setPreviewBackgroundInert(true);
   modelPreview.hidden = false;
   document.getElementById("model-preview-close").focus();
+
+  if (wants3d && can3d) {
+    // The canvas is unhidden *before* the renderer starts. A `hidden` canvas is
+    // `display:none`, so it has no box for the drawing buffer to size itself
+    // from, and the viewer used to skip its first frame for that very reason —
+    // leaving a blank canvas that never recovered. Unhiding first also means the
+    // renderer measures the real panel instead of the 640x360 fallback.
+    modelCanvas.hidden = false;
+    modelPreviewImage.style.display = "none";
+    window.renderSource2Model(modelCanvas, item.browserModel, item.nprMaterials || [], item.browserMaterialSlots || [])
+      .then(h => {
+        modelPreview._handle = h || null;
+        if (h?.backend === "WebGL fallback") modelPreviewStatus.textContent = "WebGL fallback · Source 2 material preview";
+        else if (h?.backend === "WebGPU") modelPreviewStatus.textContent = "WebGPU 3D preview · Source 2 material slots";
+        if (h?.animations?.length) {
+          h.animations.forEach(name => modelPreviewAnimationSelect.append(el("option", null, name)));
+          modelPreviewAnimation.hidden = false;
+          modelPreviewAnimationSelect.onchange = () => h.play(modelPreviewAnimationSelect.value);
+          const preferred = h.animations.find(name => /(^|[_.])primary_stand_idle$/i.test(name))
+            || h.animations.find(name => /(^|[_.])stand_idle$/i.test(name))
+            || h.animations.find(name => /(^|[_.])idle/i.test(name))
+            || h.animations[0];
+          modelPreviewAnimationSelect.value = preferred;
+          h.play(preferred);
+        }
+      })
+      .catch(err => {
+        // A failed 3D preview must not look like a successful flat preview.
+        modelCanvas.hidden = true;
+        modelPreviewImage.style.display = "none";
+        const reason = (err && err.message) || "unknown error";
+        modelPreviewStatus.textContent = /WebGPU|WebGL context/i.test(reason)
+          ? "3D preview unavailable on this device"
+          : "3D preview failed · " + reason;
+        console.warn("3D preview failed:", id, err);
+      });
+  }
+}
+/* The render handle reports frames and triangles, so a blank preview can be told
+   apart from one that never ran (see tools/npr_probe.mjs). */
+function stopPreview3d() {
+  const handle = modelPreview._handle;
+  modelPreview._handle = null;
+  if (handle && typeof handle.dispose === "function") { try { handle.dispose(); } catch {} }
+  // The promise may still be loading, so no handle exists yet. Stop the active
+  // viewer directly to prevent a late-resolving load from starting RAF work.
+  if (typeof window.stopSource2Model === "function") { try { window.stopSource2Model(); } catch {} }
 }
 function closeModelPreview() {
-  if (modelPreview._dispose) { try { modelPreview._dispose(); } catch {} modelPreview._dispose = null; }
+  stopPreview3d();
   modelPreview.hidden = true;
+  setPreviewBackgroundInert(false);
+  if (previewReturnFocus && previewReturnFocus.isConnected && !previewReturnFocus.hasAttribute("inert")) {
+    previewReturnFocus.focus();
+  }
+  previewReturnFocus = null;
 }
+modelPreview.addEventListener("keydown", e => {
+  if (e.key !== "Tab") return;
+  const controls = focusableInPreview();
+  if (!controls.length) return;
+  const first = controls[0], last = controls[controls.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
 document.getElementById("model-preview-close").addEventListener("click", closeModelPreview);
 modelPreview.addEventListener("click", e => { if (e.target === modelPreview) closeModelPreview(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !modelPreview.hidden) closeModelPreview(); });
 
 const pubgrid = document.getElementById("pubgrid");
-PUB.forEach(m => { if (m.badge !== "nsfwx") pubgrid.appendChild(card(m, "pub")); });
-document.getElementById("pub-count").textContent = PUB.length;
-document.getElementById("drive-count").textContent = DRIVE.length;
-document.getElementById("drivegrid") && DRIVE.forEach(m => document.getElementById("drivegrid").appendChild(card(m, "drive")));
-// Keep the headline totals in sync with the checked catalog when the site is served with tools/catalog.json.
-fetch("tools/catalog.json", {cache: "no-store"}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(data => {
-  if (Array.isArray(data.published)) document.getElementById("pub-count").textContent = data.published.length;
-  if (Array.isArray(data.drive_only)) document.getElementById("drive-count").textContent = data.drive_only.length;
-  if (Array.isArray(data.modpacks)) document.getElementById("pack-count").textContent = data.modpacks.length;
-}).catch(() => { /* Static arrays remain the offline fallback. */ });
-document.getElementById("nsfwgrid") && NSFW.forEach(m => document.getElementById("nsfwgrid").appendChild(card(m, "nsfw")));
+const drivegrid = document.getElementById("drivegrid");
+
+/* ── the GameBanana releases that are also on the Drive ─────────
+   tools/gb_precedence.py records each pair with the Drive file id, so the
+   surviving GameBanana card can offer the Drive copy as well — otherwise
+   de-duplicating a release would make one copy of it unreachable. Read from the
+   catalog rather than hard-coded here, so the pair list lives in one place. */
+let MIRRORS = {};
+function mirrorFor(previewKey) {
+  return previewKey && previewKey.startsWith("pub:") ? MIRRORS[previewKey.slice(4)] || null : null;
+}
+function mirrorLink(mirror, className) {
+  const a = el("a", className || "mirror-link", "Drive mirror");
+  a.href = `https://drive.google.com/file/d/${mirror.id}/view`;
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.title = `The same mod on the Drive: ${mirror.file}`;
+  return a;
+}
+function renderGrids() {
+  // the 18+ grid's element is looked up here rather than bound at the top, because
+  // the gate section below already declares `nsfwgrid` in this scope
+  const nsfw = document.getElementById("nsfwgrid");
+  pubgrid.replaceChildren();
+  if (drivegrid) drivegrid.replaceChildren();
+  if (nsfw) nsfw.replaceChildren();
+  PUB.forEach(m => { if (m.badge !== "nsfwx") pubgrid.appendChild(card(m, "pub")); });
+  if (drivegrid) DRIVE.forEach(m => drivegrid.appendChild(card(m, "drive")));
+  if (nsfw) NSFW.forEach(m => nsfw.appendChild(card(m, "nsfw")));
+}
+function setCount(id, value) {
+  const node = document.getElementById(id);
+  if (node) node.textContent = value;
+}
+// tools/catalog.json is the checked copy, so the mirrors and the headline totals
+// come from it. The static arrays stay the offline fallback: if the file cannot
+// be fetched the page still renders, just without the pairs.
+fetch("tools/catalog.json", {cache: "no-store"})
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(data => {
+    // Two Drive files can be the same mod (a scarf and a no-scarf build), so when
+    // a pair already exists the stronger match wins rather than whichever file
+    // happens to sort last — the mirror should be the copy we proved.
+    const RANK = { exact: 4, strong: 3, "model-only": 2, title: 1 };
+    for (const [file, pair] of Object.entries(data.also_on_gamebanana || {})) {
+      if (!pair || !pair.driveId) continue;
+      const key = String(pair.gb);
+      const known = MIRRORS[key];
+      if (!known || (RANK[pair.tier] || 0) > (RANK[known.tier] || 0)) {
+        MIRRORS[key] = { file, id: pair.driveId, tier: pair.tier };
+      }
+    }
+    renderGrids();
+    if (Array.isArray(data.published)) setCount("pub-count", data.published.length);
+    if (Array.isArray(data.drive_only)) setCount("drive-count", data.drive_only.length);
+    if (Array.isArray(data.modpacks)) setCount("pack-count", data.modpacks.length);
+  })
+  .catch(() => renderGrids());
 
 
 /* filters */
@@ -745,7 +948,9 @@ function showPop(el) {
   const d = JSON.parse(el.dataset.pop);
   popName.textContent = d.n;
   popDesc.textContent = d.d;
-  popMeta.innerHTML = `${d.dl ? `<span>downloads <b>${d.dl}</b></span>` : ""}${d.hero ? `<span>slot <b>${d.hero}</b></span>` : ""}`;
+  popMeta.replaceChildren();
+  if (d.dl) popMeta.append(metaRow("downloads", d.dl));
+  if (d.hero) popMeta.append(metaRow("slot", d.hero));
   popCredit.textContent = d.credit || "";
   if (d.img) {
     popImg.src = d.img;
@@ -787,6 +992,7 @@ function revealNsfw() {
   localStorage.setItem("ageOk", "1");
   gate.style.display = "none";
   nsfwgrid.classList.remove("blurred");
+  nsfwgrid.removeAttribute("inert");
   nsfwgrid.setAttribute("aria-hidden", "false");
 }
 </script>
@@ -796,10 +1002,11 @@ function revealNsfw() {
    pbr.vfx NPR channels on top of it: per-pixel tint masks, rim light,
    inverted-hull solid outline, and AO. Channel URLs + tint vectors come
    from tools/model_preview_manifest.json (nprMaterials). */
-import * as THREE from "https://esm.sh/three@0.170.0";
-import { GLTFLoader } from "https://esm.sh/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
-import { OrbitControls } from "https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js";
-import { KTX2Loader } from "https://esm.sh/three@0.170.0/examples/jsm/loaders/KTX2Loader.js";
+import * as THREE from "https://esm.sh/three@0.181.2";
+import { WebGPURenderer } from "https://esm.sh/three@0.181.2/webgpu?bundle";
+import { GLTFLoader } from "https://esm.sh/three@0.181.2/examples/jsm/loaders/GLTFLoader.js";
+import { OrbitControls } from "https://esm.sh/three@0.181.2/examples/jsm/controls/OrbitControls.js";
+import { KTX2Loader } from "https://esm.sh/three@0.181.2/examples/jsm/loaders/KTX2Loader.js";
 
 const NPR_VERT = /* glsl */`
   #include <common>
@@ -874,12 +1081,15 @@ const OUTLINE_VERT = /* glsl */`
     transformed += objectNormal * uOutlineWidth;
     #include <project_vertex>
   }
-`;
-
-const OUTLINE_FRAG = /* glsl */`
+`;const OUTLINE_FRAG = /* glsl */`
   uniform vec3 uOutlineColor;
   void main() { gl_FragColor = vec4(uOutlineColor, 1.0); }
 `;
+
+// Browsers cap the number of live WebGL contexts, especially on mobile. Keep
+// only one viewer alive and explicitly release its context before opening the
+// next preview instead of waiting for garbage collection.
+let activePreviewDispose = null;
 
 function loadTex(loader, src) {
   // A channel is normally a URL. When the .vmat declared a constant vector
@@ -896,17 +1106,68 @@ function loadTex(loader, src) {
   return loader.loadAsync(src).catch(() => null);
 }
 
-window.renderSource2Model = async (canvas, glbUrl, nprMaterials) => {
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: "low-power" });
+window.renderSource2Model = async (canvas, glbUrl, nprMaterials, browserMaterialSlots = []) => {
+  if (activePreviewDispose) activePreviewDispose();
+
+  // WebGPU is the primary backend. It maps to the browser's native backend
+  // (Vulkan/D3D12/Metal depending on the platform); a web page cannot force the
+  // browser to select Vulkan. Keep WebGL as a compatibility fallback for older
+  // browsers, but never prefer it when WebGPU is available.
+  let renderer;
+  let backend = "WebGPU";
+  try {
+    if (!navigator.gpu) throw new Error("WebGPU API unavailable");
+    renderer = new WebGPURenderer({ canvas, antialias: true, alpha: false, powerPreference: "low-power", outputBufferType: THREE.UnsignedByteType });
+    await renderer.init();
+  } catch (webgpuError) {
+    backend = "WebGL fallback";
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: "low-power", preserveDrawingBuffer: true });
+  }
+  let released = false;
+  const releaseRenderer = () => {
+    if (released) return;
+    released = true;
+    renderer.setAnimationLoop(null);
+    renderer.dispose();
+    // Three.js exposes this explicitly because dispose() alone may leave the
+    // browser's context quota occupied until a later GC cycle.
+    if (typeof renderer.forceContextLoss === "function") renderer.forceContextLoss();
+  };
+  activePreviewDispose = releaseRenderer;
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
   renderer.setSize(canvas.clientWidth || 640, canvas.clientHeight || 360, false);
   renderer.outputColorSpace = "srgb";
   renderer.setClearColor(0x161209);
 
   const scene = new THREE.Scene();
+  // MeshStandardMaterial needs explicit lights; the previous custom GLSL path
+  // embedded lighting in the fragment shader, but the WebGPU-compatible material
+  // path correctly uses the scene lighting pipeline.
+  scene.add(new THREE.HemisphereLight(0xe9f0ff, 0x241b12, 1.6));
+  const keyLight = new THREE.DirectionalLight(0xffffff, 2.4);
+  keyLight.position.set(3, 5, 4);
+  scene.add(keyLight);
   const camera = new THREE.PerspectiveCamera(35, (canvas.clientWidth || 640) / (canvas.clientHeight || 360), .01, 100);
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
+  let raf = 0;
+  let disposed = false;
+  let observer = null;
+  const stopViewer = () => {
+    if (disposed) return;
+    disposed = true;
+    cancelAnimationFrame(raf);
+    if (observer) observer.disconnect();
+    controls.dispose();
+    releaseRenderer();
+    if (activePreviewDispose === stopViewer) activePreviewDispose = null;
+    if (window.stopSource2Model === stopViewer) window.stopSource2Model = null;
+  };
+  // Register cleanup before any asynchronous GLB or texture work begins. This
+  // is essential: closing the dialog while a model is loading must still stop
+  // the future render loop when its promise eventually settles.
+  activePreviewDispose = stopViewer;
+  window.stopSource2Model = stopViewer;
 
   // Channel textures are KTX2 (Basis Universal), so they load through
   // KTX2Loader, which transcodes to whichever GPU format this device supports.
@@ -915,7 +1176,13 @@ window.renderSource2Model = async (canvas, glbUrl, nprMaterials) => {
   const texLoader = new KTX2Loader()
     .setTranscoderPath("assets/vendor/basis/")
     .detectSupport(renderer);
-  const gltf = await new GLTFLoader().loadAsync(glbUrl);
+  let gltf;
+  try {
+    gltf = await new GLTFLoader().loadAsync(glbUrl);
+  } catch (error) {
+    stopViewer();
+    throw error;
+  }
   const model = gltf.scene;
   scene.add(model);
 
@@ -930,84 +1197,179 @@ window.renderSource2Model = async (canvas, glbUrl, nprMaterials) => {
   controls.minDistance = size * 0.3; controls.maxDistance = size * 3;
 
   const outlineWidth = size * 0.004;
-  const matsByMesh = {};
+  const defsByMesh = new Map();
+  let resolveMaterials;
+  const materialsReady = new Promise(resolve => { resolveMaterials = resolve; });
+  let materialsFinished = 0;
   model.traverse(node => {
     if (!node.isMesh) return;
     node.castShadow = true;
-    const meshName = (node.name || "").toLowerCase();
-    // match manifest material by mesh name fragment, else first
-    let def = nprMaterials && nprMaterials[0];
-    if (nprMaterials) {
-      for (const m of nprMaterials) {
-        const n = m.name.toLowerCase();
-        if (meshName.includes(n) || n.includes(meshName.split("_")[0])) { def = m; break; }
-      }
-    }
-    matsByMesh[node.uuid] = def;
+    // GLTF permits one mesh primitive to carry several material slots. Keep the
+    // slot array and match each source material independently; assigning one
+    // "main" material to the whole mesh silently loses clothing, hair, weapons,
+    // and other material regions.
+    const source = Array.isArray(node.material) ? node.material : [node.material];
+    const meshName = String(node.name || "").toLowerCase();
+    const byName = name => (nprMaterials || []).find(def => String(def.name || "").toLowerCase() === String(name || "").toLowerCase()) || null;
+    const exportedSlots = (browserMaterialSlots || []).find(entry =>
+      String(entry.mesh || "").toLowerCase() === meshName);
+    const exportedNames = exportedSlots?.slots || [];
+    const meshPreferred = meshName.includes(".gun") ? byName("deagle")
+      : meshName.includes(".head") ? byName("head")
+      : meshName.includes("keyglow") || meshName.includes("reload_door") || meshName.includes("parry_door") ? byName("hoodie")
+      : null;
+    const defs = source.map((material, index) => {
+      const materialName = (material?.name || "").toLowerCase();
+      return byName(exportedNames[index]) || (nprMaterials || []).find(def => {
+        const name = String(def.name || "").toLowerCase();
+        return materialName && (materialName.includes(name) || name.includes(materialName));
+      }) || meshPreferred || nprMaterials?.[index] || nprMaterials?.[0] || null;
+    });
+    defsByMesh.set(node.uuid, defs);
   });
 
   model.traverse(async node => {
     if (!node.isMesh) return;
-    const def = matsByMesh[node.uuid] || (nprMaterials && nprMaterials[0]);
-    const ch = (def && def.channels) || {};
-    const params = (def && def.params) || {};
+    // Generated GLBs that carry their own glTF materials are already complete.
+    // Preserve those materials instead of replacing them with a flat fallback;
+    // Source 2 channel materials are only synthesized when the manifest has
+    // explicit nprMaterials for this model.
+    if (!(nprMaterials || []).length) {
+      materialsFinished++;
+      if (materialsFinished >= defsByMesh.size) resolveMaterials();
+      return;
+    }
+    const defs = defsByMesh.get(node.uuid) || [null];
+    const materials = await Promise.all(defs.map(async def => {
+      const ch = (def && def.channels) || {};
+      const params = (def && def.params) || {};
+      const [albedo, normalRoughness, ao, tintRim] = await Promise.all([
+        loadTex(texLoader, ch.albedo || ch.albedoFallback),
+        loadTex(texLoader, ch.normalRoughness || ch.normal),
+        typeof ch.ambientOcclusion === "string" ? loadTex(texLoader, ch.ambientOcclusion) : Promise.resolve(null),
+        loadTex(texLoader, ch.tintMaskRimLightMask || ch.tintMask),
+      ]);
+      if (albedo) albedo.colorSpace = THREE.SRGBColorSpace;
+      const tint = params.g_vColorTint1 || [1, 1, 1];
+      // Start with an albedo-first material. Source 2's packed normal/roughness
+      // and optional AO channels are not interchangeable with glTF's normalMap
+      // and aoMap semantics; assigning them blindly is what made valid slots
+      // render black. The WebGPU path can add those channels once decoded by the
+      // backend, but it must never suppress the base color.
+      const material = new THREE.MeshBasicMaterial({
+        color: new THREE.Color(tint[0], tint[1], tint[2]),
+        map: albedo || null,
+        transparent: Boolean(albedo && albedo.format === THREE.RGBAFormat),
+        opacity: 1,
+      });
+      material.name = def?.name || "source2-material";
+      return { material, def };
+    }));
+    node.material = materials.length === 1 ? materials[0].material : materials.map(entry => entry.material);
 
-    const [albedo, normalRoughness, ao, tintRim] = await Promise.all([
-      loadTex(texLoader, ch.albedo || ch.albedoFallback),
-      loadTex(texLoader, ch.normalRoughness || ch.normal),
-      // A constant AO channel means the material has no AO map. Sampling it
-      // would multiply albedo by that constant (0,0,0 for most Deadlock
-      // materials) and render the model black, so a constant resolves to
-      // "absent" and uHasAO falls to 0.
-      loadTex(texLoader, typeof ch.ambientOcclusion === "string" ? ch.ambientOcclusion : null),
-      loadTex(texLoader, ch.tintMaskRimLightMask || ch.tintMask),
-    ]);
-    if (albedo) albedo.colorSpace = THREE.SRGBColorSpace;
-
-    const tintVec = params.g_vColorTint1 || [1, 1, 1];
-    const outlineTint = params.g_vSolidOutlineTint || [0.1, 0.1, 0.1];
-    const uniforms = {
-      uAlbedo: { value: albedo || new THREE.Color(0.5, 0.5, 0.5) },
-      uNormalRoughness: { value: normalRoughness || new THREE.Color(0.5, 0.5, 1.0) },
-      uAO: { value: ao || new THREE.Color(1, 1, 1) },
-      uTintMaskRimLightMask: { value: tintRim || new THREE.Color(0, 0, 0) },
-      uTintColor: { value: new THREE.Vector3(tintVec[0], tintVec[1], tintVec[2]) },
-      uRimColor: { value: new THREE.Vector3(0.75, 0.85, 0.9) },
-      uRimStrength: { value: 0.35 },
-      uRimPower: { value: 2.2 },
-      uLightDir: { value: new THREE.Vector3(0.4, 0.8, 0.6).normalize() },
-      uHasAO: { value: ao ? 1 : 0 },
-      uHasTint: { value: tintRim ? 1 : 0 },
-    };
-    const mat = new THREE.ShaderMaterial({
-      vertexShader: NPR_VERT, fragmentShader: NPR_FRAG, uniforms,
-    });
-    node.material = mat;
-
-    // Inverted-hull solid outline. Only materials that declare an
-    // nprOutlineMask channel get one - that is how the game marks meshes that
-    // take an outline. In this manifest that is everything except mayu's collar
-    // and deagle, which are the transmissive/accessory meshes to skip.
-    if (ch.nprOutlineMask !== undefined) {
-      const outline = new THREE.Mesh(node.geometry, new THREE.ShaderMaterial({
-        vertexShader: OUTLINE_VERT, fragmentShader: OUTLINE_FRAG,
-        uniforms: { uOutlineWidth: { value: outlineWidth }, uOutlineColor: { value: new THREE.Vector3(outlineTint[0], outlineTint[1], outlineTint[2]) } },
+    // Source 2 outlines are additive shells, not opaque duplicate meshes. A
+    // declared but zero-valued mask means outline disabled for that slot.
+    const enabledMask = value => typeof value === "string"
+      || (value && Array.isArray(value.const) && value.const.slice(0, 3).some(channel => Number(channel) > 0));
+    const outlineEntry = materials.find(entry => enabledMask(entry.def?.channels?.nprOutlineMask));
+    if (outlineEntry) {
+      const params = outlineEntry.def?.params || {};
+      const tint = params.g_vSolidOutlineTint || [0.1, 0.1, 0.1];
+      const additive = params.g_vSolidOutlineAdditive || [0, 0, 0];
+      const outlineColor = new THREE.Color(
+        Math.min(1, Math.max(0, (tint[0] || 0) + (additive[0] || 0))),
+        Math.min(1, Math.max(0, (tint[1] || 0) + (additive[1] || 0))),
+        Math.min(1, Math.max(0, (tint[2] || 0) + (additive[2] || 0))),
+      );
+      const outlineMaterial = new THREE.MeshBasicMaterial({
+        color: outlineColor,
         side: THREE.BackSide,
-      }));
-      outline.name = node.name + "__outline";
+        transparent: true,
+        opacity: 1,
+        blending: THREE.AdditiveBlending,
+        depthTest: true,
+        depthWrite: false,
+      });
+      const outline = node.isSkinnedMesh
+        ? new THREE.SkinnedMesh(node.geometry, outlineMaterial)
+        : new THREE.Mesh(node.geometry, outlineMaterial);
+      if (node.isSkinnedMesh) {
+        outline.bind(node.skeleton, node.bindMatrix);
+        outline.bindMode = node.bindMode;
+      }
+      outline.name = node.name + "__additive_outline";
+      outline.scale.setScalar(1 + outlineWidth);
+      outline.renderOrder = node.renderOrder + 1;
       node.add(outline);
     }
+    materialsFinished++;
+    if (materialsFinished >= defsByMesh.size) resolveMaterials();
   });
-
-  let raf;
-  const tick = () => {
-    if (!canvas.isConnected || canvas.hidden) { cancelAnimationFrame(raf); return; }
-    controls.update();
-    renderer.render(scene, camera);
-    raf = requestAnimationFrame(tick);
+  if (!defsByMesh.size) resolveMaterials();
+  await materialsReady;
+  const mixer = gltf.animations?.length ? new THREE.AnimationMixer(model) : null;
+  const animationNames = (gltf.animations || []).map((clip, index) => clip.name || `Animation ${index + 1}`);
+  let activeAction = null;
+  const playAnimation = name => {
+    if (!mixer) return;
+    const index = animationNames.indexOf(name);
+    if (index < 0) return;
+    const action = mixer.clipAction(gltf.animations[index]);
+    if (activeAction && activeAction !== action) activeAction.fadeOut(0.15);
+    action.reset().fadeIn(0.15).play();
+    activeAction = action;
   };
+  const clock = new THREE.Clock();
+
+  // The loop stays alive while the canvas is hidden and skips the draw, so a
+  // canvas that becomes visible later resumes rendering. Cancelling the loop on
+  // the first hidden frame is what left an opened preview permanently blank.
+  let drawn = 0;
+  const tick = () => {
+    if (disposed) return;
+    let frame = Promise.resolve();
+    if (canvas.isConnected && !canvas.hidden) {
+      const delta = clock.getDelta();
+      if (mixer) mixer.update(delta);
+      controls.update();
+      // WebGPU submits work asynchronously. renderAsync is required to await
+      // the command submission; calling render() here only updated renderer
+      // statistics while the canvas could still contain its clear color.
+      frame = backend === "WebGPU" && typeof renderer.renderAsync === "function"
+        ? renderer.renderAsync(scene, camera)
+        : Promise.resolve(renderer.render(scene, camera));
+    }
+    frame.catch(() => {}).then(() => {
+      if (disposed) return;
+      drawn++;
+      raf = requestAnimationFrame(tick);
+    });
+  };
+  // Follow the canvas's real box. The drawing buffer is sized once up front from
+  // whichever box exists then, so without this a panel that lays out or resizes
+  // afterwards shows a stretched or cropped model.
+  let lastW = 0, lastH = 0;
+  const resize = () => {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h || (w === lastW && h === lastH)) return;
+    lastW = w; lastH = h;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  };
+  observer = typeof ResizeObserver === "function" ? new ResizeObserver(resize) : null;
+  if (observer) observer.observe(canvas);
+  resize();
   tick();
-  return { dispose: () => { cancelAnimationFrame(raf); controls.dispose(); renderer.dispose(); } };
+  return {
+    backend,
+    animations: animationNames,
+    play: playAnimation,
+    frames: () => drawn,
+    triangles: () => renderer.info.render.triangles,
+    meshes: () => { let n = 0; model.traverse(o => { if (o.isMesh) n++; }); return n; },
+    dispose: stopViewer,
+  };
 };
 </script>
 <script>
@@ -1041,8 +1403,13 @@ window.renderSource2Model = async (canvas, glbUrl, nprMaterials) => {
     el.href = it.url || "#published";
     if (it.url) { el.target = "_blank"; el.rel = "noopener"; }
     el.setAttribute("aria-label", `${it.n}${it.dl ? ", " + it.dl + " downloads" : ""}, opens in a new tab`);
+    // Deliberately not `loading="lazy"`: the slides ride a 3D cylinder, so most of
+    // them sit off-screen or inside a transform, and a lazy hint left 39 of 45
+    // slides without art indefinitely (they only loaded if the carousel happened
+    // to rotate them in). These are the same files the grids below need, so
+    // loading them up front costs nothing extra.
     const img = document.createElement("img");
-    img.src = it.img; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
+    img.src = it.img; img.alt = ""; img.decoding = "async";
     const cap = document.createElement("span");
     cap.className = "cf-cap";
     cap.textContent = it.dl ? `${it.n} \u00b7 ${it.dl}` : it.n;
@@ -1059,7 +1426,11 @@ window.renderSource2Model = async (canvas, glbUrl, nprMaterials) => {
   function announce(text) { if (live) live.textContent = text; }
   function paintToggle() {
     if (!toggle) return;
-    toggle.innerHTML = `<span class="material-icons" aria-hidden="true">${userPaused ? "play_arrow" : "pause"}</span>`;
+    const glyph = document.createElement("span");
+    glyph.className = "material-icons";
+    glyph.setAttribute("aria-hidden", "true");
+    glyph.textContent = userPaused ? "play_arrow" : "pause";
+    toggle.replaceChildren(glyph);
     toggle.setAttribute("aria-label", userPaused ? "Play rotating thumbnails" : "Pause rotating thumbnails");
   }
 

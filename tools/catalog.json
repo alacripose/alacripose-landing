@@ -1,739 +1,793 @@
 {
-  "published": [
-    {
-      "name": "LeBron James Abrams",
-      "gb": "594818",
-      "dl": "144k",
-      "kind": "hero skin",
-      "note": "Abrams, but LeBron."
-    },
-    {
-      "name": "Ava-Headed Calico",
-      "gb": "620626",
-      "dl": "15k",
-      "kind": "hero skin",
-      "note": "Ava from Gloink, on Calico."
-    },
-    {
-      "name": "Kylo Ren BF2 Apollo skin",
-      "gb": "653836",
-      "dl": "35k",
-      "kind": "hero skin",
-      "note": "Battlefront II Kylo on Apollo."
-    },
-    {
-      "name": "Sancho Mod (Apollo)",
-      "gb": "665822",
-      "dl": "22k",
-      "kind": "hero skin",
-      "note": "Sancho on Apollo."
-    },
-    {
-      "name": "Tec-9 bobbyakimbo Haze Refreshed",
-      "gb": "623942",
-      "dl": "16k",
-      "kind": "hero skin",
-      "note": "Bobbyakimbo's Tec-9 outfit on Haze."
-    },
-    {
-      "name": "2 BONUS Haze Colors — Rainbow Heroes Pack",
-      "gb": "632290",
-      "dl": "5.2k",
-      "kind": "skin pack",
-      "note": ""
-    },
-    {
-      "name": "Lovander [MasterManki7777] Haze skin",
-      "gb": "641750",
-      "dl": "6.7k",
-      "kind": "hero skin",
-      "note": "Collab — MasterManki7777's Lovander."
-    },
-    {
-      "name": "Labubu Soul Container",
-      "gb": "619131",
-      "dl": "12k",
-      "kind": "prop",
-      "note": "Commission for LGTK."
-    },
-    {
-      "name": "Snicker's Community Hero Labs",
-      "gb": "644930",
-      "dl": "2.7k",
-      "kind": "skin pack",
-      "note": "Community collab."
-    },
-    {
-      "name": "Villince The Nargacuga As Apollo",
-      "gb": "658752",
-      "dl": "4k",
-      "kind": "hero skin",
-      "note": "Nargacuga on Apollo."
-    },
-    {
-      "name": "Gun Turret McGinnis V2",
-      "gb": "619268",
-      "dl": "811",
-      "kind": "prop",
-      "note": ""
-    },
-    {
-      "name": "Ava Bee Costume",
-      "gb": "632723",
-      "dl": "1.4k",
-      "kind": "hero skin",
-      "note": "World prop; Ava bee."
-    },
-    {
-      "name": "Glowing Jungle Creeps recolor",
-      "gb": "626307",
-      "dl": "2.6k",
-      "kind": "world",
-      "note": ""
-    },
-    {
-      "name": "Stars (OC) Minecraft skin Wrecker",
-      "gb": "592991",
-      "dl": "1.5k",
-      "kind": "hero skin",
-      "note": "Stars OC, Minecraft style."
-    },
-    {
-      "name": "Moa from Warframe over Paradox",
-      "gb": "698733",
-      "dl": "617",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "name": "COD Zombies Shadows of Evil Soundtrack",
-      "gb": "sounds/82432",
-      "dl": "1.9k",
-      "kind": "sound",
-      "note": "Round-timer sound cues; music by the BO3 composers."
-    },
-    {
-      "name": "(OUTDATED) Minified Shop HUD",
-      "gb": "675565",
-      "dl": "869",
-      "kind": "HUD",
-      "note": "Trims the shop UI."
-    },
-    {
-      "name": "Ivy with a MASSIVE wingspan",
-      "gb": "692786",
-      "dl": "288",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "name": "Sly Haze",
-      "gb": "687330",
-      "dl": "1.2k",
-      "kind": "hero skin",
-      "note": "Sly Cooper-style Haze."
-    },
-    {
-      "name": "Gamma Doppler Graves",
-      "gb": "668772",
-      "dl": "897",
-      "kind": "hero skin",
-      "note": "CS2 gamma doppler look on Graves."
-    },
-    {
-      "name": "Sombra Wraith Skin (Overwatch 2)",
-      "gb": "695176",
-      "dl": "2.8k",
-      "kind": "hero skin",
-      "note": "OW2 Sombra on Wraith."
-    },
-    {
-      "name": "Blazion (Mega Blaziken) as Infernus [Commission]",
-      "gb": "697789",
-      "dl": "684",
-      "kind": "hero skin",
-      "note": "Commission."
-    },
-    {
-      "name": "Okina Matara Sinclair skin",
-      "gb": "687431",
-      "dl": "805",
-      "kind": "hero skin",
-      "note": "Touhou Okina Matara on Sinclair."
-    },
-    {
-      "name": "Noir Kodak Tri-X 400 PostProcessing",
-      "gb": "685208",
-      "dl": "126",
-      "kind": "post-fx",
-      "note": "Expired B&W film stock look."
-    },
-    {
-      "name": "Cloakless Pocket",
-      "gb": "696578",
-      "dl": "372",
-      "kind": "hero skin",
-      "note": "Two variants: with/without scarf."
-    },
-    {
-      "name": "Dr Pepper can Holliday barrel",
-      "gb": "686138",
-      "dl": "521",
-      "kind": "prop",
-      "note": ""
-    },
-    {
-      "name": "EVIL A$$ DYLAN",
-      "gb": "705887",
-      "dl": "203",
-      "kind": "hero skin",
-      "note": "NSFW."
-    },
-    {
-      "name": "Light mode Frutiger Aero Haze Recolor",
-      "gb": "701952",
-      "dl": "213",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "name": "Remove Shooting From Cover Red X UI",
-      "gb": "658752-caution",
-      "dl": "870",
-      "kind": "QoL",
-      "note": "Removes crosshair red-X behind cover."
-    },
-    {
-      "name": "Neon Prime Overhaul",
-      "gb": "collab-624294",
-      "dl": "2.3k",
-      "kind": "HUD collab",
-      "note": "Community collab led by Space Bear; alacripose = NP Coins creator."
-    }
-  ],
-  "drive_only": [
-    {
-      "file": "mayu.vpk",
-      "name": "Mayu over The Doorman",
-      "id": "11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g",
-      "kind": "hero skin",
-      "note": "Full skin + cards + deagle; 42 files."
-    },
-    {
-      "file": "mayu_2.vpk",
-      "name": "Mayu v2 over The Doorman",
-      "id": "1XIyL_L7TXyXtyGDq90gjT15d1dVHlu06",
-      "kind": "hero skin",
-      "note": "86 files."
-    },
-    {
-      "file": "mayu_hoodie.vpk",
-      "name": "Mayu hoodie variant",
-      "id": "1TNal6zvD9xkIOsLz1K3A3lNiaH_vqac2",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "file": "weiss.vpk",
-      "name": "Weiss over Warden",
-      "id": "1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk",
-      "kind": "hero skin",
-      "note": "43 files, cards included."
-    },
-    {
-      "file": "limbus.vpk",
-      "name": "Limbus Company over Warden",
-      "id": "1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi",
-      "kind": "hero skin",
-      "note": "39 files."
-    },
-    {
-      "file": "graf.vpk",
-      "name": "Graf soul container",
-      "id": "1xO9vetez0n97FlJK7kdfi535ghSL1spV",
-      "kind": "prop",
-      "note": "Brown-fur cat soul container accessory."
-    },
-    {
-      "file": "moa_chrono.vpk",
-      "name": "Moa (Warframe) over Paradox",
-      "id": "1lMP_r5eEN-GwvjtT8O75vfU4fDNEjnHx",
-      "kind": "hero skin",
-      "note": "Body+gun textures."
-    },
-    {
-      "file": "pit_talon.vpk",
-      "name": "Pit (Hades) over Grey Talon",
-      "id": "1WAtOqduTa90tDn2HzHtdNAUrBfGTcuCY",
-      "kind": "hero skin",
-      "note": "106 files."
-    },
-    {
-      "file": "kinger_mirage.vpk",
-      "name": "Kinger (TADC) over Mirage",
-      "id": "1yPUKa6gJunaePFdBd8kZm9XKFawt-t9T",
-      "kind": "hero skin",
-      "note": "Body/queen variants."
-    },
-    {
-      "file": "xenomorph.vpk",
-      "name": "Xenomorph over Drifter",
-      "id": "16Em3TBg-TAaATdY9tlGw0MGaZH579S0W",
-      "kind": "hero skin",
-      "note": "Model + desperation VO lines."
-    },
-    {
-      "file": "rtl_unicorn.vpk",
-      "name": "RTL unicorn over Vyper",
-      "id": "1uqLnOsJUiirJ3zb4on75-9B10SngTIBB",
-      "kind": "hero skin",
-      "note": "Scary-bear-based unicorn."
-    },
-    {
-      "file": "sly_haze_creature.vpk",
-      "id": "1IOl9pTrgkmVX0OFaaxlF9YWLPiQXPBTm",
-      "kind": "hero skin",
-      "note": "Model-only variant.",
-      "name": "Sly Haze creature variant"
-    },
-    {
-      "file": "flipped.vpk",
-      "name": "Werewolf model swap",
-      "id": "1iAPd8V91HkGk09VyDeTnn81Z6RIskmvZ",
-      "kind": "hero skin",
-      "note": "werewolf + transform models."
-    },
-    {
-      "file": "old_vindicta.vpk",
-      "name": "Old Deadlock Vindicta",
-      "id": "16wSSIjPunzFR2SSd8Gg6GWxKKIW4Gdqp",
-      "kind": "restore",
-      "note": "hornet_v3 era model restore."
-    },
-    {
-      "file": "archerv2.vpk",
-      "name": "Archer v2 model",
-      "id": "17PvsQlhWy6js10GXtc1bRpFdnZ19nB-h",
-      "kind": "model",
-      "note": ""
-    },
-    {
-      "file": "bebop_delivery_service_ahze.vpk",
-      "name": "Cowboy Bebop outfit on Bebop",
-      "id": "1UMDVM2VioPW0MxQh2JUM2AqUr56VR9Pb",
-      "kind": "hero skin",
-      "note": "Delivery-service clothing."
-    },
-    {
-      "file": "gloink_queen_viper.vpk",
-      "name": "Gloink Queen over Viper",
-      "id": "1WhROL9UkiY5vd0PDwlbvn6Io0rCbMh8b",
-      "kind": "hero skin",
-      "note": "44 files."
-    },
-    {
-      "file": "atlas_detective_ult.vpk",
-      "name": "Atlas Detective Abrams ult anim",
-      "id": "1K9yIfhYRrsTUhMSm7DHz9sBzpuQRzO7T",
-      "kind": "animation",
-      "note": "Ult animation clips."
-    },
-    {
-      "file": "old_deadlock_modern_ivy.vpk",
-      "name": "Old Deadlock modern Ivy",
-      "id": "1UEnyjN5VC3ojg6S2SvAg0LaR5wPP6w2D",
-      "kind": "restore",
-      "note": ""
-    },
-    {
-      "file": "trunks_rem.vpk",
-      "name": "Trunks (DBZ) over Rem",
-      "id": "1lgJr9ewEiG6WuxS3CBkhIuecfoE5EVir",
-      "kind": "hero skin",
-      "note": "118 files, familiar slot."
-    },
-    {
-      "file": "victor_yet_brokenly_ported_on.vpk",
-      "name": "Victor WIP port",
-      "id": "1O3oaimO2VC752xN3t2oEKj6IGLHAr6LQ",
-      "kind": "WIP",
-      "note": "'yet brokenly ported on' — frank/doorman cards."
-    },
-    {
-      "file": "harlem_rose_ivy.vpk",
-      "name": "Harlem Rose Ivy",
-      "id": "1LivG6I1Y2I0x53ZCZ9p4sWQEnmUvH3LJ",
-      "kind": "hero skin",
-      "note": "tengu cards."
-    },
-    {
-      "file": "harrier_du_bois_lash.vpk",
-      "name": "Harrier du Bois over Lash",
-      "id": "1EuPKtSb4iyNfRNQ_GySC2bBJFLd3zIsg",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "file": "matara_magician.vpk",
-      "name": "Okina Matara over Mirage",
-      "id": "17UrGoCqa_hEo_MXso-a3jEyM72amFOF-",
-      "kind": "hero skin",
-      "note": "magician cards."
-    },
-    {
-      "file": "villince.vpk",
-      "name": "Villince over Warden",
-      "id": "1szRtfsVvt8Hnee2W95QwmeUdJdrP5zdp",
-      "kind": "hero skin",
-      "note": "fencer cards."
-    },
-    {
-      "file": "bookworm_cu.vpk",
-      "name": "Bookworm CU over Sinclair",
-      "id": "1hlM9CRD2_gySsNIk695wf-PjrbcRhVWI",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "file": "trans_flag_bookworm_tassle.vpk",
-      "name": "Trans flag bookworm tassel",
-      "id": "1fNiFTZ_yuGrMrfpi_MREZ0Rl8ii93y5X",
-      "kind": "hero skin",
-      "note": "Sinclair."
-    },
-    {
-      "file": "face_drifter.vpk",
-      "name": "Face swap Drifter",
-      "id": "1HwIrHiAg0zQ05lLSZ6gPLJjtXXwpbobn",
-      "kind": "hero skin",
-      "note": ""
-    },
-    {
-      "file": "ava_headed_calico.vpk",
-      "name": "Ava-Headed Calico",
-      "id": "1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX",
-      "kind": "skin",
-      "note": "Drive build of the published release."
-    },
-    {
-      "file": "blazion_inferno.vpk",
-      "name": "Blazion (Mega Blaziken) Infernus",
-      "id": "1-hESOnuaaTzVeNqtyhClcdilbITQJQTh",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "bloons monkey city ivy.vpk",
-      "name": "Bloons Monkey City Ivy",
-      "id": "1LHM_58pKir8cgi_pL_2HwPRRVPujhnwm",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "bobbyakimbo_jacket_billy.vpk",
-      "name": "Bobbyakimbo Jacket Billy",
-      "id": "1Y_qw_ydFeC5FNoVwl2aKWbTxeXPEF3pN",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "cloakless_pocket_no_scarf.vpk",
-      "name": "Cloakless Pocket (no scarf)",
-      "id": "1QSMiu68dXhazkoN_TRDzzjV2agB5d_nx",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "cloakless_pocket_with_scarf.vpk",
-      "name": "Cloakless Pocket (with scarf)",
-      "id": "12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "gamma_doppler_graves.vpk",
-      "name": "Gamma Doppler Graves",
-      "id": "1BzbR0k233CEd04Dkr7qduRNYK80VkQmM",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "grungelock_lite.vpk",
-      "name": "Grungelock (lite)",
-      "id": "1BDLOrXvymU9nl0uNpreKZ6dRu2b_jJxC",
-      "kind": "hud",
-      "note": ""
-    },
-    {
-      "file": "gun_turret_mcginnis_v2.vpk",
-      "name": "Gun Turret McGinnis V2",
-      "id": "1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h",
-      "kind": "prop",
-      "note": ""
-    },
-    {
-      "file": "holliday_dark_demon_recolor.vpk",
-      "name": "Holliday Dark Demon recolor",
-      "id": "1KE5fyjl7GlDjwiZZJ0gxCAt3T5j3VBuG",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "ivy_with_big_wings.vpk",
-      "name": "Ivy MASSIVE wingspan",
-      "id": "1hUozsl1JEr6yDfJyyz6Dn4kN-w2q_Rc0",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "jungle_creep_haze.vpk",
-      "name": "Glowing Jungle Creeps recolor",
-      "id": "1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi",
-      "kind": "prop",
-      "note": ""
-    },
-    {
-      "file": "minecraft_archmother.vpk",
-      "name": "Minecraft Archmother",
-      "id": "1MknUTW4Qk1hSUkAE0dRSTo7CYWtBqKom",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "newitems.vpk",
-      "name": "New items",
-      "id": "1UTrgn45X6DM4hKnzJxRBRcwWQhGSXjA5",
-      "kind": "prop",
-      "note": "Unlabelled item pack from the releases folder."
-    },
-    {
-      "file": "noir-kodak-trix-400.vpk",
-      "name": "Noir Kodak Tri-X 400",
-      "id": "1DBRaHeWecHVVWEnNKFQMc5zqUbrZ980S",
-      "kind": "hud",
-      "note": ""
-    },
-    {
-      "file": "rogue_venator.vpk",
-      "name": "Rogue Venator",
-      "id": "1dVahPI8fIh7Qw7cgy4MxNfoOvH0SoCJg",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "ROR Music Pack by Lurkeww with musicsoundevents from 4-10-2026.vpk",
-      "name": "ROR Music Pack",
-      "id": "1Z9EhvpBp64SfUYUFKSRqmQZJIQczexGY",
-      "kind": "sound",
-      "note": ""
-    },
-    {
-      "file": "sly_haze.vpk",
-      "name": "Sly Haze",
-      "id": "1y39qRsBdLEaD9rIZel1Mea8rJtyySkzQ",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "sombra_wraith_wip.vpk",
-      "name": "Sombra Wraith (WIP)",
-      "id": "1joG-AqFEZfHRHrIuQ-ulKrR3L-mESpIo",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "stamina_manager.vpk",
-      "name": "Stamina Manager",
-      "id": "1w9GOh67hAjvVGbe0zvy_X9PYmE6hTBEO",
-      "kind": "hud",
-      "note": ""
-    },
-    {
-      "file": "tec-9_bobbyakimbo_haze.vpk",
-      "name": "Tec-9 bobbyakimbo Haze",
-      "id": "1i4f5CJjl6QBwMpxvJ-D_Y5IuZKf0cnrT",
-      "kind": "skin",
-      "note": ""
-    },
-    {
-      "file": "maps.zip",
-      "name": "Map sources (zip)",
-      "id": "1Hya9jr_O5ZnklDrp4jl50pnGSsKez3fs",
-      "kind": "misc",
-      "note": "Source files for the custom maps."
-    },
-    {
-      "file": "mayu_jump.gif",
-      "name": "Mayu jump (gif)",
-      "id": "14RXFh0XaT_8bEBJGbXdHcYFB4CYk1Jim",
-      "kind": "misc",
-      "note": ""
-    },
-    {
-      "file": "ol_plains.vpk",
-      "name": "OpenLock — Plains",
-      "id": "1ZbsFFnpegXoezgPVBY7oG7qZLCuYKm5j",
-      "kind": "misc",
-      "note": ""
-    }
-  ],
-  "nsfw_drive_only": [
-    {
-      "file": "lovander_horse(nsfw_warning).vpk",
-      "name": "Lovander horse (NSFW)",
-      "id": "1D_b-FKBXDmTtv6M_2qrDTG72aReUPRMG",
-      "kind": "hero skin"
-    },
-    {
-      "file": "punisher_abrams(nsfw warning).vpk",
-      "name": "Punisher Abrams (NSFW)",
-      "id": "1kBHBwtqhr8S7ucXr_tVy5MYkR5gMRIPb",
-      "kind": "hero skin"
-    },
-    {
-      "file": "lovander_venator.vpk",
-      "name": "Lovander Venator",
-      "id": "1Wui7DOba2ADWrLlGoCgSwQDoXyf1NcuG",
-      "kind": "hero skin"
-    }
-  ],
-  "modpacks": [
-    {
-      "file": "Secret Pack.mrpack",
-      "name": "Secret Pack — \"F O R E V E R\"",
-      "id": "1bAyK4BjVtyOCYQHdx9AJnbeBUVp2iQ5E",
-      "format": "mrpack",
-      "size": "226 MB",
-      "minecraft": "1.21.1",
-      "loader": "NeoForge 21.1.217",
-      "mods": 247,
-      "verified_from": "modrinth.index.json inside the pack",
-      "note": "Ships pre-generated Distant Horizons LODs for the server world."
-    },
-    {
-      "file": "Coalescent Moons.zip",
-      "name": "Coalescent Moons 1.0",
-      "id": "1M-1Zzi-rzdqgNUjcKOauGGJCidSUhlTz",
-      "format": "zip (Prism instance)",
-      "size": "1.35 GB",
-      "minecraft": "1.21.1",
-      "loader": "NeoForge 21.1.229",
-      "mods": 551,
-      "verified_from": "mmc-pack.json and instance.cfg inside the archive",
-      "note": "Full Prism Launcher instance. Asks for 11 GB of RAM."
-    }
-  ],
-  "excluded_from_site": [
-    {
-      "file": "lovander_haze.vpk",
-      "name": "lovander_haze.vpk",
-      "id": "1zH6yAvjqr4afdLVsB0z2N5TJzrCCHxqN",
-      "path": "not_featured/lovander_haze.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "testmap.vpk",
-      "name": "testmap.vpk",
-      "id": "1KQszr8NWcZtjZUace7Sj6pL5N8D-FNjj",
-      "path": "not_featured/maps/testmap.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "black_white_bg.vpk",
-      "name": "black_white_bg.vpk",
-      "id": "1B2VEE7ws0hvKFd93eUdVsnlmY-BAf6nH",
-      "path": "not_featured/Minified-shop/black_white_bg.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak05_dir.vpk",
-      "name": "pak05_dir.vpk",
-      "id": "1kQVPT8bJBp28NDg9p8464zKvb7ajf3SE",
-      "path": "not_featured/pak05_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak15_dir.vpk",
-      "name": "pak15_dir.vpk",
-      "id": "1lhPMGHBHkbe_NzxCv_Q9hkiz-LcW939O",
-      "path": "not_featured/pak15_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak01_dir.vpk",
-      "name": "pak01_dir.vpk",
-      "id": "1oTKxTzc7WslsJe6XR171Eg8vvVIA-4vR",
-      "path": "not_featured/unknown/pak01_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak02_dir.vpk",
-      "name": "pak02_dir.vpk",
-      "id": "1sKJKQ2ru3D1jsWqwD1evSSUpUlKaIrtu",
-      "path": "not_featured/unknown/pak02_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak02_dir.vpk",
-      "name": "pak02_dir.vpk",
-      "id": "1ymUap4m9PNWM-Smd0274QDb7DbgaNTJt",
-      "path": "not_featured/unknown/pak02_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak06_dir.vpk",
-      "name": "pak06_dir.vpk",
-      "id": "1_Kjkdx7u9NCdNB42W5mTivto76nSHt4t",
-      "path": "not_featured/unknown/pak06_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    },
-    {
-      "file": "pak44_dir.vpk",
-      "name": "pak44_dir.vpk",
-      "id": "153I3wf3jjNA3BZmeyPJveL0f916nYY1c",
-      "path": "not_featured/unknown/pak44_dir.vpk",
-      "reason": "in the Drive not_featured folder"
-    }
-  ],
-  "servers": [
-    {
-      "name": "All The Mods 10 Aeronautics",
-      "address": "play-direct.monkestation.com:25583",
-      "kind": "modded",
-      "note": "The modded server the 1.21.1 NeoForge packs connect to."
-    },
-    {
-      "name": "Kitty Kat Server",
-      "address": "play-direct.monkestation.com:25582",
-      "kind": "optional vanilla+",
-      "note": "Vanilla+ 1.16.5 with Geyser (Bedrock cross-play), hosted for the Deadlock Modding Discord."
-    }
-  ],
-  "community": [
-    {
-      "name": "Coalescent Nights",
-      "note": "A small gaming community built around the Minecraft project Rainworld: Coalescence. Minecraft is the main focus, but we also support Don't Starve, Deadlock, Roblox, TF2 and more. We are LGBTQIA+ friendly, and both the Discord and the Minecraft server are moderated and updated constantly.",
-      "action": {
-        "label": "Join the Discord",
-        "href": "https://discord.gg/sQYHfY6Eyc"
-      }
-    },
-    {
-      "name": "Helpers team",
-      "note": "We are always looking for people to help out with creating the mod for our server. Reach out to @Cosmic if you would like to be added to the helpers team. This is a volunteer role that provides no compensation.",
-      "action": null
-    },
-    {
-      "name": "Build team and roles",
-      "note": "We have a build team role for anyone who would like creative build access on the server. That and other roles, such as game-specific ones, can be assigned by yourself in #reaction-roles.",
-      "action": null
-    },
-    {
-      "name": "Community events",
-      "note": "We can help set up community events if you want somewhere to hang out, play together, or just chat.",
-      "action": null
-    }
-  ],
-  "communityInvite": "https://discord.gg/sQYHfY6Eyc",
-  "hosting": "Minecraft servers hosted by Monkestation"
+ "published": [
+  {
+   "name": "LeBron James Abrams",
+   "gb": "594818",
+   "dl": "144k",
+   "kind": "hero skin",
+   "note": "Abrams, but LeBron."
+  },
+  {
+   "name": "Ava-Headed Calico",
+   "gb": "620626",
+   "dl": "15k",
+   "kind": "hero skin",
+   "note": "Calico with her cat Ava's head; custom icons and ult effects."
+  },
+  {
+   "name": "Kylo Ren BF2 Apollo skin",
+   "gb": "653836",
+   "dl": "35k",
+   "kind": "hero skin",
+   "note": "Battlefront II Kylo on Apollo."
+  },
+  {
+   "name": "Sancho Mod (Apollo)",
+   "gb": "665822",
+   "dl": "22k",
+   "kind": "hero skin",
+   "note": "Sancho on Apollo."
+  },
+  {
+   "name": "Tec-9 bobbyakimbo Haze Refreshed",
+   "gb": "623942",
+   "dl": "16k",
+   "kind": "hero skin",
+   "note": "Bobbyakimbo's Tec-9 outfit on Haze."
+  },
+  {
+   "name": "2 BONUS Haze Colors — Rainbow Heroes Pack",
+   "gb": "632290",
+   "dl": "5.2k",
+   "kind": "skin pack",
+   "note": ""
+  },
+  {
+   "name": "Lovander [MasterManki7777] Haze skin",
+   "gb": "641750",
+   "dl": "6.7k",
+   "kind": "hero skin",
+   "note": "Collab — MasterManki7777's Lovander."
+  },
+  {
+   "name": "Labubu Soul Container",
+   "gb": "619131",
+   "dl": "12k",
+   "kind": "prop",
+   "note": "Commission for LGTK."
+  },
+  {
+   "name": "Snicker's Community Hero Labs",
+   "gb": "644930",
+   "dl": "2.7k",
+   "kind": "skin pack",
+   "note": "Community collab."
+  },
+  {
+   "name": "Villince The Nargacuga As Apollo",
+   "gb": "658752",
+   "dl": "4k",
+   "kind": "hero skin",
+   "note": "Nargacuga on Apollo."
+  },
+  {
+   "name": "Gun Turret McGinnis V2",
+   "gb": "619268",
+   "dl": "811",
+   "kind": "prop",
+   "note": ""
+  },
+  {
+   "name": "Ava Bee Costume",
+   "gb": "632723",
+   "dl": "1.4k",
+   "kind": "hero skin",
+   "note": "Bee costume for Ava when she runs around; the cat riding Calico's back is unchanged."
+  },
+  {
+   "name": "Glowing Jungle Creeps recolor",
+   "gb": "626307",
+   "dl": "2.6k",
+   "kind": "world",
+   "note": ""
+  },
+  {
+   "name": "Stars (OC) Minecraft skin Wrecker",
+   "gb": "592991",
+   "dl": "1.5k",
+   "kind": "hero skin",
+   "note": "Stars OC, Minecraft style."
+  },
+  {
+   "name": "Moa from Warframe over Paradox",
+   "gb": "698733",
+   "dl": "617",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "name": "COD Zombies Shadows of Evil Soundtrack",
+   "gb": "sounds/82432",
+   "dl": "1.9k",
+   "kind": "sound",
+   "note": "Round-timer sound cues; music by the BO3 composers."
+  },
+  {
+   "name": "(OUTDATED) Minified Shop HUD",
+   "gb": "675565",
+   "dl": "869",
+   "kind": "HUD",
+   "note": "Trims the shop UI."
+  },
+  {
+   "name": "Ivy with a MASSIVE wingspan",
+   "gb": "692786",
+   "dl": "288",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "name": "Sly Haze",
+   "gb": "687330",
+   "dl": "1.2k",
+   "kind": "hero skin",
+   "note": "Sly Cooper-style Haze."
+  },
+  {
+   "name": "Gamma Doppler Graves",
+   "gb": "668772",
+   "dl": "897",
+   "kind": "hero skin",
+   "note": "CS2 gamma doppler look on Graves."
+  },
+  {
+   "name": "Sombra Wraith Skin (Overwatch 2)",
+   "gb": "695176",
+   "dl": "2.8k",
+   "kind": "hero skin",
+   "note": "OW2 Sombra on Wraith."
+  },
+  {
+   "name": "Blazion (Mega Blaziken) as Infernus [Commission]",
+   "gb": "697789",
+   "dl": "684",
+   "kind": "hero skin",
+   "note": "Commission."
+  },
+  {
+   "name": "Okina Matara Sinclair skin",
+   "gb": "687431",
+   "dl": "805",
+   "kind": "hero skin",
+   "note": "Touhou Okina Matara on Sinclair."
+  },
+  {
+   "name": "Noir Kodak Tri-X 400 PostProcessing",
+   "gb": "685208",
+   "dl": "126",
+   "kind": "post-fx",
+   "note": "Expired B&W film stock look."
+  },
+  {
+   "name": "Cloakless Pocket",
+   "gb": "696578",
+   "dl": "372",
+   "kind": "hero skin",
+   "note": "Two variants: with/without scarf."
+  },
+  {
+   "name": "Dr Pepper can Holliday barrel",
+   "gb": "686138",
+   "dl": "521",
+   "kind": "prop",
+   "note": ""
+  },
+  {
+   "name": "EVIL A$$ DYLAN",
+   "gb": "705887",
+   "dl": "203",
+   "kind": "hero skin",
+   "note": "NSFW."
+  },
+  {
+   "name": "Light mode Frutiger Aero Haze Recolor",
+   "gb": "701952",
+   "dl": "213",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "name": "Remove Shooting From Cover Red X UI",
+   "gb": "658752-caution",
+   "dl": "870",
+   "kind": "QoL",
+   "note": "Removes crosshair red-X behind cover."
+  },
+  {
+   "name": "Neon Prime Overhaul",
+   "gb": "collab-624294",
+   "dl": "2.3k",
+   "kind": "HUD collab",
+   "note": "Community collab led by Space Bear; alacripose = NP Coins creator."
+  }
+ ],
+ "drive_only": [
+  {
+   "file": "mayu.vpk",
+   "name": "Mayu over The Doorman",
+   "id": "11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g",
+   "kind": "hero skin",
+   "note": "Full skin + cards + deagle; 42 files."
+  },
+  {
+   "file": "mayu_2.vpk",
+   "name": "Mayu v2 over The Doorman",
+   "id": "1XIyL_L7TXyXtyGDq90gjT15d1dVHlu06",
+   "kind": "hero skin",
+   "note": "86 files."
+  },
+  {
+   "file": "mayu_hoodie.vpk",
+   "name": "Mayu hoodie variant",
+   "id": "1TNal6zvD9xkIOsLz1K3A3lNiaH_vqac2",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "file": "weiss.vpk",
+   "name": "Weiss over Warden",
+   "id": "1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk",
+   "kind": "hero skin",
+   "note": "43 files, cards included."
+  },
+  {
+   "file": "graf.vpk",
+   "name": "Graf soul container",
+   "id": "1xO9vetez0n97FlJK7kdfi535ghSL1spV",
+   "kind": "prop",
+   "note": "Brown-fur cat soul container accessory."
+  },
+  {
+   "file": "pit_talon.vpk",
+   "name": "Pit (Hades) over Grey Talon",
+   "id": "1WAtOqduTa90tDn2HzHtdNAUrBfGTcuCY",
+   "kind": "hero skin",
+   "note": "106 files."
+  },
+  {
+   "file": "kinger_mirage.vpk",
+   "name": "Kinger (TADC) over Mirage",
+   "id": "1yPUKa6gJunaePFdBd8kZm9XKFawt-t9T",
+   "kind": "hero skin",
+   "note": "Body/queen variants."
+  },
+  {
+   "file": "xenomorph.vpk",
+   "name": "Xenomorph over Drifter",
+   "id": "16Em3TBg-TAaATdY9tlGw0MGaZH579S0W",
+   "kind": "hero skin",
+   "note": "Model + desperation VO lines."
+  },
+  {
+   "file": "rtl_unicorn.vpk",
+   "name": "RTL unicorn over Vyper",
+   "id": "1uqLnOsJUiirJ3zb4on75-9B10SngTIBB",
+   "kind": "hero skin",
+   "note": "Scary-bear-based unicorn."
+  },
+  {
+   "file": "flipped.vpk",
+   "name": "Werewolf model swap",
+   "id": "1iAPd8V91HkGk09VyDeTnn81Z6RIskmvZ",
+   "kind": "hero skin",
+   "note": "werewolf + transform models."
+  },
+  {
+   "file": "old_vindicta.vpk",
+   "name": "Old Deadlock Vindicta",
+   "id": "16wSSIjPunzFR2SSd8Gg6GWxKKIW4Gdqp",
+   "kind": "restore",
+   "note": "hornet_v3 era model restore."
+  },
+  {
+   "file": "archerv2.vpk",
+   "name": "Archer v2 model",
+   "id": "17PvsQlhWy6js10GXtc1bRpFdnZ19nB-h",
+   "kind": "model",
+   "note": ""
+  },
+  {
+   "file": "bebop_delivery_service_ahze.vpk",
+   "name": "Cowboy Bebop outfit on Bebop",
+   "id": "1UMDVM2VioPW0MxQh2JUM2AqUr56VR9Pb",
+   "kind": "hero skin",
+   "note": "Delivery-service clothing."
+  },
+  {
+   "file": "gloink_queen_viper.vpk",
+   "name": "Gloink Queen over Viper",
+   "id": "1WhROL9UkiY5vd0PDwlbvn6Io0rCbMh8b",
+   "kind": "hero skin",
+   "note": "44 files."
+  },
+  {
+   "file": "atlas_detective_ult.vpk",
+   "name": "Atlas Detective Abrams ult anim",
+   "id": "1K9yIfhYRrsTUhMSm7DHz9sBzpuQRzO7T",
+   "kind": "animation",
+   "note": "Ult animation clips."
+  },
+  {
+   "file": "old_deadlock_modern_ivy.vpk",
+   "name": "Old Deadlock modern Ivy",
+   "id": "1UEnyjN5VC3ojg6S2SvAg0LaR5wPP6w2D",
+   "kind": "restore",
+   "note": ""
+  },
+  {
+   "file": "trunks_rem.vpk",
+   "name": "Trunks (DBZ) over Rem",
+   "id": "1lgJr9ewEiG6WuxS3CBkhIuecfoE5EVir",
+   "kind": "hero skin",
+   "note": "118 files, familiar slot."
+  },
+  {
+   "file": "victor_yet_brokenly_ported_on.vpk",
+   "name": "Victor WIP port",
+   "id": "1O3oaimO2VC752xN3t2oEKj6IGLHAr6LQ",
+   "kind": "WIP",
+   "note": "'yet brokenly ported on' — frank/doorman cards."
+  },
+  {
+   "file": "harlem_rose_ivy.vpk",
+   "name": "Harlem Rose Ivy",
+   "id": "1LivG6I1Y2I0x53ZCZ9p4sWQEnmUvH3LJ",
+   "kind": "hero skin",
+   "note": "tengu cards."
+  },
+  {
+   "file": "harrier_du_bois_lash.vpk",
+   "name": "Harrier du Bois over Lash",
+   "id": "1EuPKtSb4iyNfRNQ_GySC2bBJFLd3zIsg",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "file": "bookworm_cu.vpk",
+   "name": "Bookworm CU over Sinclair",
+   "id": "1hlM9CRD2_gySsNIk695wf-PjrbcRhVWI",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "file": "trans_flag_bookworm_tassle.vpk",
+   "name": "Trans flag bookworm tassel",
+   "id": "1fNiFTZ_yuGrMrfpi_MREZ0Rl8ii93y5X",
+   "kind": "hero skin",
+   "note": "Sinclair."
+  },
+  {
+   "file": "face_drifter.vpk",
+   "name": "Face swap Drifter",
+   "id": "1HwIrHiAg0zQ05lLSZ6gPLJjtXXwpbobn",
+   "kind": "hero skin",
+   "note": ""
+  },
+  {
+   "file": "bloons monkey city ivy.vpk",
+   "name": "Bloons Monkey City Ivy",
+   "id": "1LHM_58pKir8cgi_pL_2HwPRRVPujhnwm",
+   "kind": "skin",
+   "note": ""
+  },
+  {
+   "file": "bobbyakimbo_jacket_billy.vpk",
+   "name": "Bobbyakimbo Jacket Billy",
+   "id": "1Y_qw_ydFeC5FNoVwl2aKWbTxeXPEF3pN",
+   "kind": "skin",
+   "note": ""
+  },
+  {
+   "file": "grungelock_lite.vpk",
+   "name": "Grungelock (lite)",
+   "id": "1BDLOrXvymU9nl0uNpreKZ6dRu2b_jJxC",
+   "kind": "hud",
+   "note": ""
+  },
+  {
+   "file": "holliday_dark_demon_recolor.vpk",
+   "name": "Holliday Dark Demon recolor",
+   "id": "1KE5fyjl7GlDjwiZZJ0gxCAt3T5j3VBuG",
+   "kind": "skin",
+   "note": ""
+  },
+  {
+   "file": "minecraft_archmother.vpk",
+   "name": "Minecraft Archmother",
+   "id": "1MknUTW4Qk1hSUkAE0dRSTo7CYWtBqKom",
+   "kind": "skin",
+   "note": ""
+  },
+  {
+   "file": "newitems.vpk",
+   "name": "New items",
+   "id": "1UTrgn45X6DM4hKnzJxRBRcwWQhGSXjA5",
+   "kind": "prop",
+   "note": "Unlabelled item pack from the releases folder."
+  },
+  {
+   "file": "rogue_venator.vpk",
+   "name": "Rogue Venator",
+   "id": "1dVahPI8fIh7Qw7cgy4MxNfoOvH0SoCJg",
+   "kind": "skin",
+   "note": ""
+  },
+  {
+   "file": "ROR Music Pack by Lurkeww with musicsoundevents from 4-10-2026.vpk",
+   "name": "ROR Music Pack",
+   "id": "1Z9EhvpBp64SfUYUFKSRqmQZJIQczexGY",
+   "kind": "sound",
+   "note": ""
+  },
+  {
+   "file": "stamina_manager.vpk",
+   "name": "Stamina Manager",
+   "id": "1w9GOh67hAjvVGbe0zvy_X9PYmE6hTBEO",
+   "kind": "hud",
+   "note": ""
+  },
+  {
+   "file": "maps.zip",
+   "name": "Map sources (zip)",
+   "id": "1Hya9jr_O5ZnklDrp4jl50pnGSsKez3fs",
+   "kind": "misc",
+   "note": "Source files for the custom maps."
+  },
+  {
+   "file": "mayu_jump.gif",
+   "name": "Mayu jump (gif)",
+   "id": "14RXFh0XaT_8bEBJGbXdHcYFB4CYk1Jim",
+   "kind": "misc",
+   "note": ""
+  },
+  {
+   "file": "ol_plains.vpk",
+   "name": "OpenLock — Plains",
+   "id": "1ZbsFFnpegXoezgPVBY7oG7qZLCuYKm5j",
+   "kind": "misc",
+   "note": ""
+  }
+ ],
+ "nsfw_drive_only": [
+  {
+   "file": "lovander_horse(nsfw_warning).vpk",
+   "name": "Lovander horse (NSFW)",
+   "id": "1D_b-FKBXDmTtv6M_2qrDTG72aReUPRMG",
+   "kind": "hero skin"
+  },
+  {
+   "file": "punisher_abrams(nsfw warning).vpk",
+   "name": "Punisher Abrams (NSFW)",
+   "id": "1kBHBwtqhr8S7ucXr_tVy5MYkR5gMRIPb",
+   "kind": "hero skin"
+  },
+  {
+   "file": "lovander_venator.vpk",
+   "name": "Lovander Venator",
+   "id": "1Wui7DOba2ADWrLlGoCgSwQDoXyf1NcuG",
+   "kind": "hero skin"
+  }
+ ],
+ "modpacks": [
+  {
+   "file": "Secret Pack.mrpack",
+   "name": "Secret Pack — \"F O R E V E R\"",
+   "id": "1bAyK4BjVtyOCYQHdx9AJnbeBUVp2iQ5E",
+   "format": "mrpack",
+   "size": "226 MB",
+   "minecraft": "1.21.1",
+   "loader": "NeoForge 21.1.217",
+   "mods": 247,
+   "verified_from": "modrinth.index.json inside the pack",
+   "note": "Ships pre-generated Distant Horizons LODs for the server world."
+  },
+  {
+   "file": "Coalescent Moons.zip",
+   "name": "Coalescent Moons 1.0",
+   "id": "1M-1Zzi-rzdqgNUjcKOauGGJCidSUhlTz",
+   "format": "zip (Prism instance)",
+   "size": "1.35 GB",
+   "minecraft": "1.21.1",
+   "loader": "NeoForge 21.1.229",
+   "mods": 551,
+   "verified_from": "mmc-pack.json and instance.cfg inside the archive",
+   "note": "Full Prism Launcher instance. Asks for 11 GB of RAM."
+  }
+ ],
+ "excluded_from_site": [
+  {
+   "file": "lovander_haze.vpk",
+   "name": "lovander_haze.vpk",
+   "id": "1zH6yAvjqr4afdLVsB0z2N5TJzrCCHxqN",
+   "path": "not_featured/lovander_haze.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "testmap.vpk",
+   "name": "testmap.vpk",
+   "id": "1KQszr8NWcZtjZUace7Sj6pL5N8D-FNjj",
+   "path": "not_featured/maps/testmap.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "black_white_bg.vpk",
+   "name": "black_white_bg.vpk",
+   "id": "1B2VEE7ws0hvKFd93eUdVsnlmY-BAf6nH",
+   "path": "not_featured/Minified-shop/black_white_bg.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak05_dir.vpk",
+   "name": "pak05_dir.vpk",
+   "id": "1kQVPT8bJBp28NDg9p8464zKvb7ajf3SE",
+   "path": "not_featured/pak05_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak15_dir.vpk",
+   "name": "pak15_dir.vpk",
+   "id": "1lhPMGHBHkbe_NzxCv_Q9hkiz-LcW939O",
+   "path": "not_featured/pak15_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak01_dir.vpk",
+   "name": "pak01_dir.vpk",
+   "id": "1oTKxTzc7WslsJe6XR171Eg8vvVIA-4vR",
+   "path": "not_featured/unknown/pak01_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak02_dir.vpk",
+   "name": "pak02_dir.vpk",
+   "id": "1sKJKQ2ru3D1jsWqwD1evSSUpUlKaIrtu",
+   "path": "not_featured/unknown/pak02_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak02_dir.vpk",
+   "name": "pak02_dir.vpk",
+   "id": "1ymUap4m9PNWM-Smd0274QDb7DbgaNTJt",
+   "path": "not_featured/unknown/pak02_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak06_dir.vpk",
+   "name": "pak06_dir.vpk",
+   "id": "1_Kjkdx7u9NCdNB42W5mTivto76nSHt4t",
+   "path": "not_featured/unknown/pak06_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  },
+  {
+   "file": "pak44_dir.vpk",
+   "name": "pak44_dir.vpk",
+   "id": "153I3wf3jjNA3BZmeyPJveL0f916nYY1c",
+   "path": "not_featured/unknown/pak44_dir.vpk",
+   "reason": "in the Drive not_featured folder"
+  }
+ ],
+ "servers": [
+  {
+   "name": "All The Mods 10 Aeronautics",
+   "address": "play-direct.monkestation.com:25583",
+   "kind": "modded",
+   "note": "The modded server the 1.21.1 NeoForge packs connect to."
+  },
+  {
+   "name": "Kitty Kat Server",
+   "address": "play-direct.monkestation.com:25582",
+   "kind": "optional vanilla+",
+   "note": "Vanilla+ 1.16.5 with Geyser (Bedrock cross-play), hosted for the Deadlock Modding Discord."
+  }
+ ],
+ "community": [
+  {
+   "name": "Coalescent Nights",
+   "note": "A small gaming community built around the Minecraft project Rainworld: Coalescence. Minecraft is the main focus, but we also support Don't Starve, Deadlock, Roblox, TF2 and more. We are LGBTQIA+ friendly, and both the Discord and the Minecraft server are moderated and updated constantly.",
+   "action": {
+    "label": "Join the Discord",
+    "href": "https://discord.gg/sQYHfY6Eyc"
+   }
+  },
+  {
+   "name": "Helpers team",
+   "note": "We are always looking for people to help out with creating the mod for our server. Reach out to @Cosmic if you would like to be added to the helpers team. This is a volunteer role that provides no compensation.",
+   "action": null
+  },
+  {
+   "name": "Build team and roles",
+   "note": "We have a build team role for anyone who would like creative build access on the server. That and other roles, such as game-specific ones, can be assigned by yourself in #reaction-roles.",
+   "action": null
+  },
+  {
+   "name": "Community events",
+   "note": "We can help set up community events if you want somewhere to hang out, play together, or just chat.",
+   "action": null
+  }
+ ],
+ "communityInvite": "https://discord.gg/sQYHfY6Eyc",
+ "hosting": "Minecraft servers hosted by Monkestation",
+ "also_on_gamebanana": {
+  "ava_headed_calico.vpk": {
+   "gb": "620626",
+   "gbName": "Ava-Headed Calico",
+   "tier": "strong",
+   "driveId": "1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX",
+   "evidence": [
+    "nano_card_critical_psd.vtex_c",
+    "nano_card_gloat_psd.vtex_c",
+    "nano_card_psd.vtex_c",
+    "nano_mm_psd.vtex_c"
+   ]
+  },
+  "blazion_inferno.vpk": {
+   "gb": "697789",
+   "gbName": "Blazion (Mega Blaziken) as Infernus [Commission]",
+   "tier": "strong",
+   "driveId": "1-hESOnuaaTzVeNqtyhClcdilbITQJQTh",
+   "evidence": [
+    "body.vmat_c"
+   ]
+  },
+  "cloakless_pocket_no_scarf.vpk": {
+   "gb": "696578",
+   "gbName": "Cloakless Pocket",
+   "tier": "model-only",
+   "driveId": "1QSMiu68dXhazkoN_TRDzzjV2agB5d_nx",
+   "evidence": [
+    "models/heroes_wip/pocket/pocket.vmdl_c"
+   ]
+  },
+  "cloakless_pocket_with_scarf.vpk": {
+   "gb": "696578",
+   "gbName": "Cloakless Pocket",
+   "tier": "exact",
+   "driveId": "12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h",
+   "evidence": [
+    "models/heroes_wip/pocket/pocket.vmdl_c"
+   ]
+  },
+  "gamma_doppler_graves.vpk": {
+   "gb": "668772",
+   "gbName": "Gamma Doppler Graves",
+   "tier": "strong",
+   "driveId": "1BzbR0k233CEd04Dkr7qduRNYK80VkQmM",
+   "evidence": [
+    "weapon_knife_butterfly.vmat_c",
+    "weapon_knife_butterfly_2.vmat_c"
+   ]
+  },
+  "gun_turret_mcginnis_v2.vpk": {
+   "gb": "619268",
+   "gbName": "Gun Turret McGinnis V2",
+   "tier": "exact",
+   "driveId": "1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h",
+   "evidence": [
+    "models/heroes_wip/mcginnis/mcginnis.vmdl_c"
+   ]
+  },
+  "ivy_with_big_wings.vpk": {
+   "gb": "692786",
+   "gbName": "Ivy with a MASSIVE wingspan",
+   "tier": "exact",
+   "driveId": "1hUozsl1JEr6yDfJyyz6Dn4kN-w2q_Rc0",
+   "evidence": [
+    "models/heroes_wip/ivy/ivy.vmdl_c"
+   ]
+  },
+  "jungle_creep_haze.vpk": {
+   "gb": "626307",
+   "gbName": "Glowing Jungle Creeps recolor",
+   "tier": "title",
+   "driveId": "1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi",
+   "evidence": [
+    "Glowing Jungle Creeps recolor == Glowing Jungle Creeps recolor"
+   ]
+  },
+  "limbus.vpk": {
+   "gb": "665822",
+   "gbName": "Sancho Mod (Apollo)",
+   "tier": "strong",
+   "driveId": "1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi",
+   "evidence": [
+    "limbus_body.vmat_c",
+    "limbus_cape.vmat_c",
+    "limbus_hair.vmat_c",
+    "limbus_weapons.vmat_c"
+   ]
+  },
+  "matara_magician.vpk": {
+   "gb": "687431",
+   "gbName": "Okina Matara Sinclair skin",
+   "tier": "strong",
+   "driveId": "17UrGoCqa_hEo_MXso-a3jEyM72amFOF-",
+   "evidence": [
+    "body.vmat_c",
+    "clothes.vmat_c",
+    "eyes.vmat_c",
+    "hair.vmat_c"
+   ]
+  },
+  "moa_chrono.vpk": {
+   "gb": "698733",
+   "gbName": "Moa from Warframe over Paradox",
+   "tier": "strong",
+   "driveId": "1lMP_r5eEN-GwvjtT8O75vfU4fDNEjnHx",
+   "evidence": [
+    "moa_body.vmat_c",
+    "moa_head.vmat_c",
+    "moa_turret.vmat_c"
+   ]
+  },
+  "noir-kodak-trix-400.vpk": {
+   "gb": "685208",
+   "gbName": "Noir Kodak Tri-x 400 PostProcessing",
+   "tier": "title",
+   "driveId": "1DBRaHeWecHVVWEnNKFQMc5zqUbrZ980S",
+   "evidence": [
+    "Noir Kodak Tri-X 400 == Noir Kodak Tri-x 400 PostProcessing"
+   ]
+  },
+  "sly_haze.vpk": {
+   "gb": "687330",
+   "gbName": "Sly Haze",
+   "tier": "model-only",
+   "driveId": "1y39qRsBdLEaD9rIZel1Mea8rJtyySkzQ",
+   "evidence": [
+    "models/heroes_staging/haze/haze.vmdl_c"
+   ]
+  },
+  "sly_haze_creature.vpk": {
+   "gb": "687330",
+   "gbName": "Sly Haze",
+   "tier": "exact",
+   "driveId": "1IOl9pTrgkmVX0OFaaxlF9YWLPiQXPBTm",
+   "evidence": [
+    "models/heroes_staging/haze/haze.vmdl_c"
+   ]
+  },
+  "sombra_wraith_wip.vpk": {
+   "gb": "695176",
+   "gbName": "Sombra Wraith Skin (Overwatch 2)",
+   "tier": "strong",
+   "driveId": "1joG-AqFEZfHRHrIuQ-ulKrR3L-mESpIo",
+   "evidence": [
+    "000000003180.vmat_c",
+    "0000000082fb.vmat_c",
+    "00000000985c.vmat_c",
+    "00000000985d.vmat_c"
+   ]
+  },
+  "tec-9_bobbyakimbo_haze.vpk": {
+   "gb": "623942",
+   "gbName": "Tec-9 bobbyakimbo Haze Refreshed",
+   "tier": "strong",
+   "driveId": "1i4f5CJjl6QBwMpxvJ-D_Y5IuZKf0cnrT",
+   "evidence": [
+    "tec9.vmat_c"
+   ]
+  },
+  "villince.vpk": {
+   "gb": "658752",
+   "gbName": "Villince The Nargacuga As Apollo",
+   "tier": "strong",
+   "driveId": "1szRtfsVvt8Hnee2W95QwmeUdJdrP5zdp",
+   "evidence": [
+    "body.vmat_c",
+    "eyes.vmat_c",
+    "fur.vmat_c",
+    "metals.vmat_c"
+   ]
+  }
+ }
 }

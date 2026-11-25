@@ -29,7 +29,10 @@ async function connect() {
         ws.onmessage = e => {
           const m = JSON.parse(e.data);
           if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); }
+          else if (m.method) EVENTS.push(m); // console + log events, for diagnosing a silent failure
         };
+        send("Runtime.enable");
+        send("Log.enable");
         return;
       }
     } catch { /* not up yet */ }
@@ -55,6 +58,23 @@ async function val(expression) {
   return inner ? inner.value : undefined;
 }
 
+function send(method, params) {
+  ws.send(JSON.stringify({ id: nextId++, method, params }));
+}
+function consoleText() {
+  return EVENTS.map(e => {
+    if (e.method === "Runtime.consoleAPICalled") {
+      return e.params.type + ": " + (e.params.args || []).map(a => a.value ?? a.description ?? "").join(" ");
+    }
+    if (e.method === "Log.entryAdded") {
+      const { level, text, url } = e.params.entry;
+      return level + ": " + text + (url ? "  <" + url + ">" : "");
+    }
+    return null;
+  }).filter(Boolean);
+}
+
+const EVENTS = [];
 const PASS = [], FAIL = [];
 function check(name, cond, detail = "") {
   (cond ? PASS : FAIL).push(name);
@@ -65,14 +85,24 @@ async function main() {
   await connect();
   await sleep(1500);
 
-  // open the Mayu preview: button has no inline onclick (script deferred module),
-  // so dispatch through openModelPreview directly if the click path is unwired
+  // an exception thrown inside a requestAnimationFrame callback is invisible to
+  // every other check here, and it is exactly how a render loop dies quietly
+  await val(`(() => {
+    window.__probeErrors = [];
+    window.addEventListener('error', e => window.__probeErrors.push('error: ' + (e.message || e)));
+    window.addEventListener('unhandledrejection', e => window.__probeErrors.push('rejection: ' + String(e.reason)));
+    return true;
+  })()`);
+
+  // Cards key their preview by what they are — drive:<file id> / pub:<gb id> —
+  // so this is the same key the page computes for Mayu's Drive card.
+  const MAYU = "drive:11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g";
   const opened = await val(`(() => {
-    const btn = document.querySelector('[data-preview-id="mayu"]');
+    const btn = document.querySelector('.preview-btn[data-preview-id="${MAYU}"]');
     if (!btn) return "no-button";
     btn.click();
     if (!document.getElementById('model-preview').hidden) return "ok";
-    if (typeof openModelPreview === "function") { openModelPreview("mayu", null, "Mayu"); return "ok-direct"; }
+    if (typeof openModelPreview === "function") { openModelPreview("${MAYU}", null, "Mayu"); return "ok-direct"; }
     return "clicked-but-modal-closed";
   })()`);
   check("mayu preview button opens", String(opened).startsWith("ok"), String(opened));
@@ -88,6 +118,23 @@ async function main() {
 
   const status = await val(`document.getElementById('model-preview-status').textContent`);
   check("status is NPR mode", /NPR/.test(status), status);
+
+  // Wait for the render handle before asserting anything about the picture. The
+  // canvas is unhidden before the model parses, on purpose, so "visible" says
+  // nothing about whether a frame has been drawn yet — reading pixels first is
+  // how this probe reported a working viewer as blank.
+  let render = { handle: null };
+  for (let i = 0; i < 60; i++) {
+    render = JSON.parse(await val(`(() => {
+      const h = document.getElementById('model-preview')._handle;
+      return JSON.stringify(h ? { frames: h.frames(), triangles: h.triangles(), meshes: h.meshes() }
+                              : { handle: null });
+    })()`));
+    if (render.frames > 0) break;
+    await sleep(500);
+  }
+  check("the render loop ran frames", render.frames > 0, JSON.stringify(render));
+  check("geometry was submitted to the GPU", render.triangles > 0, JSON.stringify(render));
 
   // read back pixels: WebGL needs preserveDrawingBuffer or a same-frame read.
   const pixelInfo = await val(`(() => {
@@ -124,27 +171,73 @@ async function main() {
   check("canvas shows rendered geometry (not blank fill)", px.variedTransitions > 50,
         JSON.stringify(px));
 
-  // check GLB loaded (scene has children with geometry)
-  const glbCheck = await val(`fetch('assets/previews/mayu/glb/models/heroes_wip/doorman_v2/doorman.glb', {method:'HEAD'})
-    .then(r => JSON.stringify({status: r.status, len: r.headers.get('content-length')}))
-    .catch(e => JSON.stringify({err: String(e)}))`);
-  check("GLB asset reachable", /"status":200/.test(glbCheck), glbCheck);
+  const errs = JSON.parse(await val(`JSON.stringify(window.__probeErrors || [])`));
+  check("no error escaped the render loop", errs.length === 0, errs.join(" | "));
 
-  // texture channel reachability for mayu nprMaterials
-  const texCheck = await val(`(async () => {
+  // Does the viewer settle at all? A promise that neither resolves nor rejects
+  // leaves the preview up with no model and nothing on screen to say why.
+  const direct = await val(`(async () => {
+    if (typeof window.renderSource2Model !== 'function') return 'no renderer function';
+    const c = document.createElement('canvas');
+    c.width = 320; c.height = 180;
+    try {
+      const p = window.renderSource2Model(c, 'assets/preview-models/mayu/glb/models/heroes_wip/doorman_v2/doorman.glb', []);
+      return await Promise.race([
+        p.then(h => 'resolved meshes=' + h.meshes() + ' triangles=' + h.triangles()),
+        p.then(() => 'resolved-empty', e => 'rejected: ' + (e && e.message)),
+        new Promise(r => setTimeout(() => r('still pending after 20s'), 20000)),
+      ]);
+    } catch (e) { return 'threw: ' + (e && e.message); }
+  })()`);
+  check("the viewer resolves or says why it did not", String(direct).startsWith("resolved"), String(direct));
+
+  const logs = consoleText();
+  check("the page logged no errors while rendering",
+    !logs.some(l => /^(error|severe)/i.test(l)), logs.filter(l => /^(error|severe)/i.test(l)).join(" | "));
+
+  // every asset the manifest promises must actually be there: the .glb the
+  // viewer loads and each channel URL, fetched exactly as written. Prefixing
+  // these paths again is how a previous probe reported a false failure.
+  const assets = JSON.parse(await val(`(async () => {
     const m = await (await fetch('tools/model_preview_manifest.json')).json();
-    const mayu = m.mods.find(x => x.id === 'mayu');
-    const urls = new Set();
-    mayu.nprMaterials.forEach(mm => Object.values(mm.channels).forEach(u => urls.add('assets/' + u)));
-    let ok = 0; const total = urls.size;
+    const rec = m.mods.find(x => x.id === '${MAYU}');
+    const urls = new Set(rec.browserModel ? [rec.browserModel] : []);
+    for (const mat of rec.nprMaterials || []) {
+      for (const v of Object.values(mat.channels || {})) {
+        if (typeof v === 'string') urls.add(v);
+      }
+    }
+    let ok = 0; const missing = [];
     for (const u of urls) {
       const r = await fetch(u, {method:'HEAD'});
-      if (r.ok) ok++;
+      if (r.ok) ok++; else missing.push(u + ' -> ' + r.status);
     }
-    return JSON.stringify({ok, total});
-  })()`);
-  const tc = JSON.parse(texCheck);
-  check("NPR texture channels reachable", tc.ok === tc.total && tc.total > 0, texCheck);
+    return JSON.stringify({ok, total: urls.size, missing});
+  })()`));
+  check("every manifest asset is reachable", assets.ok === assets.total && assets.total > 0,
+    JSON.stringify(assets));
+
+  // ── a GameBanana card resolves the same content as a Drive card ──
+  await val(`document.getElementById('model-preview-close').click()`);
+  const gb = JSON.parse(await val(`(async () => {
+    const btn = document.querySelector('.preview-btn[data-preview-id="pub:594818"]');
+    if (!btn) return JSON.stringify({err: 'no GameBanana preview button'});
+    btn.click();
+    const modal = document.getElementById('model-preview');
+    const files = [...document.querySelectorAll('#model-preview-files li')].map(li => li.textContent.trim());
+    return JSON.stringify({
+      open: !modal.hidden,
+      title: document.getElementById('model-preview-title').textContent,
+      status: document.getElementById('model-preview-status').textContent,
+      meta: document.getElementById('model-preview-meta').textContent,
+      files,
+    });
+  })()`));
+  check("GameBanana card opens a populated preview", gb.open === true && gb.files.length > 0,
+    JSON.stringify({ status: gb.status, files: gb.files.length }));
+  check("GameBanana preview names the model it overrides", /vmdl/.test(gb.meta || ""), gb.meta);
+  check("GameBanana preview reads as the GameBanana release", /gamebanana/i.test(gb.meta || ""), gb.meta);
+  await val(`document.getElementById('model-preview-close').click()`);
 
   console.log(`\\n${PASS.length} passed, ${FAIL.length} failed`);
   child.kill();
