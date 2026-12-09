@@ -25,3 +25,6 @@ _previews/
 _gbmeta/
 _gbpkg/
 _*.json
+
+# A capture, not content: the list a run writes of files that needed a hand fix.
+exceptions.txt

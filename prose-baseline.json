@@ -1,17 +1,21 @@
 {
   "counts": {
-    "all": 757,
-    "em-dash": 12,
-    "phrase": 3,
+    "all": 2149,
+    "comment-restates": 2,
+    "doc-sentence": 742,
+    "em-dash": 26,
+    "label-invented": 1,
+    "phrase": 170,
     "punctuation": 253,
     "sentence-budget": 117,
     "sentences": 77,
-    "structure": 10,
+    "structure": 313,
+    "tell": 18,
     "ui-budget": 277,
     "voice": 1,
-    "word": 7
+    "word": 152
   },
   "root": "F:\\Documents\\alacripose-landing",
   "schema": "popit.prose-baseline/1",
-  "visible": 4609
+  "visible": 4610
 }
