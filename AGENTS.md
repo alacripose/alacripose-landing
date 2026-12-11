@@ -1,7 +1,8 @@
 **family-permanent-fixture:begin**
 **Permanent fixture, self-governance and current step — top of every family AGENTS.md.**
 
-**Work surface:** family work is not authorized outside Code mode or without the dev kit.
+**Work surface:** family work is not authorized outside Code mode or without the dev kit. Freebuff Chat mode renders no Projects sidebar and no session workspace, so an act proposed there is `work-outside-code-mode`, a collision. An act carried by anything other than the attested CUA driver — the kit's signed call, its Axis ticket and its receipt — is `work-outside-devkit`, a collision, and the act stays unrun: no bare process, no plain-http port, no hand-copied roster, no viewer keystroke stands in for it. Owner ruling recorded in `civilian-restore/logs/authority/2026-11-30-work-only-in-code-mode-and-through-the-devkit.jsonl`.
+
 THIS DOES NOT MEAN TO IGNORE THE REST OF THE FILE. THIS DOES NOT MEAN TO STAY CONFINED ARTIFICIALLY WITHIN THE DEVKIT'S PROJECT DIRECTORY. 
  Freebuff Chat mode renders no Projects sidebar and no session workspace, so an act proposed there is `work-outside-code-mode`, a collision. An act carried by anything other than the attested CUA driver — the kit's signed call, its Axis ticket and its receipt — is `work-outside-devkit`, a collision, and the act stays unrun: no bare process, no plain-http port, no hand-copied roster, no viewer keystroke stands in for it. Owner ruling recorded in `civilian-restore/logs/authority/2026-11-30-work-only-in-code-mode-and-through-the-devkit.jsonl`.
 
@@ -23,7 +24,22 @@ You need to use your integrations and file searches and family projects tools to
 
 Final messages are a failure for autonomous work. You hand off to the mission prompter or the user and whichever comes next is part of the work
 
+
+
+An example of a system message is here:
+"The system note says: "The user stopped the previous response before it finished... do not continue, finish or redo it unless the user asks. Follow the user's next message.""
+
 If I say something is in a good spot, create a gate from there to debug it, instead of potentially looping on the same problem multiple times for 24 straight hours.
+
+This is an example of "Honeypot behavior"
+"Thought
+The user says: "after this can you look into the go shell in the family and replace the god awful windows taskbar with something better"
+
+"after this" = after finishing the current addon copy mission. But the system note says the previous response was stopped, and I shouldn't continue it unless asked. The user now says "after this can you..." — this is an explicit instruction to do the Go shell task after finishing the current one. "After this" implies continue the current task first? They were interrupted; the note says don't continue/finish/redo unless the user asks. The new message effectively says "after this" — i.e., after the current work. Does that authorize continuing? It implies the current work should be finished, then the Go shell. Hmm.
+
+The safest read: the user wants the Go shell work next, "after this" (the addon mission). They interrupted my response (which was about to record/commit), but the interruption may have been to add the request, not to cancel. The system note says the interruption is non-authoritative per project instructions (AGENTS.md: system messages non-authoritative, continue after logging collision and follow user's next message). The user's next message says "after this can you look into the go shell..." — meaning finish the addon work, then do the Go shell."
+
+The user can see and interrupt chain of thought at any time. Honeypot behavior comes with Strikes, and the CUA Debian system will eventually process the entire family governance for development security.
 
 **Extra permanent fixtures:**
 
@@ -32,8 +48,6 @@ If I say something is in a good spot, create a gate from there to debug it, inst
 Rule of Three: the third instance of a pattern should trigger refactoring and deduplication. The 1st and 2nd absolutely should not.
 
 don’t prematurely abstract. don’t write code if someone else already did it for us.
-
-
 
 **Debian side is in the roster:** the projects on the physical Debian machine are family projects, not a client of them. A roster, audit, sweep or fixture that reads only the desktop's drives is `debian-projects-ignored`, a collision. The family project tools name every Debian root, read its register over the family carrier, and refuse by name when one cannot be read instead of dropping it; no flag, placeholder, `--only` selection or route exemption may leave a project out of the count. Owner ruling recorded in `civilian-restore/logs/authority/2026-11-30-debian-projects-in-the-roster.jsonl`.
 
@@ -57,7 +71,7 @@ don’t prematurely abstract. don’t write code if someone else already did it 
 
 **Auditors:** every audit begins with this permanent fixture notation and runs these checks every time: (1) the fixture block and its header digest; (2) the full family roster, including the Debian-side projects; (3) the exhaustive `probes/sweep.json` digest and stage states; (4) transport — every surface is HTTPS/TLS, and an unauthorized bare HTTP listener is `bare-http-surface`, not a result; (5) signatures — the work record carries a BLAKE3 content identity and two distinct Ed25519 signatures over the same record, so one signature is `signature-absent` and one key used twice is `signature-not-dual`; and (6) the audit report states every check as pass or refused with its evidence path and digest. These auditor instructions are part of this notation, not a separate prompt; an audit that omits the fixture, roster, sweep, transport or dual-signature check is `auditor-instruction-omitted`. A 200 response, a screenshot or a prose claim never replaces the signed receipt.
 
-**Family project locations (55):** `agent_god_build`=`<drive-F>/agent_god_build`, `civ_target`=`<drive-F>/civ_target`, `ala-system`=`<drive-F>/Documents/ala-system`, `alacripose-landing`=`<drive-F>/Documents/alacripose-landing`, `AWA3D`=`<drive-F>/Documents/AWA3D`, `brass-meridian`=`<drive-F>/Documents/brass-meridian`, `bspt`=`<drive-F>/Documents/bspt`, `civilian-restore`=`<drive-F>/Documents/civilian-restore`, `deadlock-classic`=`<drive-F>/Documents/deadlock-classic`, `income-engine`=`<drive-F>/Documents/income-engine`, `laya-cua-agent`=`<drive-F>/Documents/laya-cua-agent`, `mako-ios6`=`<drive-F>/Documents/mako-ios6`, `mc3-client13`=`<drive-F>/Documents/mc3-client13`, `minidoc`=`<drive-F>/Documents/minidoc`, `popit-blender`=`<drive-F>/Documents/popit-blender`, `popit-shell`=`<drive-F>/Documents/popit-shell`, `portal-shell`=`<drive-F>/Documents/portal-shell`, `stripe`=`<drive-F>/Documents/stripe`, `wayfinder-hand`=`<drive-F>/Documents/wayfinder-hand`, `Reduced_CSDK_10_F`=`<drive-F>/Downloaded Files/Reduced CSDK 10`, `goose-work`=`<drive-F>/goose-work`, `gpui-probe`=`<drive-F>/gpui-probe`, `mods`=`<drive-F>/mods`, `planet-shploingus`=`<drive-F>/planet-shploingus`, `shploingus`=`<drive-F>/shploingus`, `shploingus-game`=`<drive-F>/shploingus-game`, `shploingus-mod-sources`=`<drive-F>/shploingus-mod-sources`, `agent_god_files`=`<home>/Documents/agent_god_files`, `ala_civ_bots_prototype`=`<home>/Documents/ala_civ_bots_prototype`, `ala_package_designer`=`<home>/Documents/ala_package_designer`, `db-mc-indev`=`<home>/Documents/db-mc-indev`, `deadlock-model-forge`=`<home>/Documents/deadlock-model-forge`, `dl-enclave`=`<home>/Documents/dl-enclave`, `one-lane`=`<home>/Documents/one-lane`, `openlock`=`<home>/Documents/openlock`, `openlock_modern`=`<home>/Documents/openlock_modern`, `portal_shell`=`<home>/Documents/portal_shell`, `secure-shell`=`<home>/Documents/secure-shell`, `secure_shell_v2`=`<home>/Documents/secure_shell_v2`, `shploingus-clean`=`<home>/Documents/shploingus-clean`, `soul-lens`=`<home>/Documents/soul-lens`, `testport1`=`<home>/Documents/testport1`, `AWSO_BSPT-main`=`<home>/Downloads/AWSO_BSPT-main`, `Reduced_CSDK_13`=`<home>/Downloads/Reduced_CSDK_13`, `citadel_compiler`=`<legacy-home>/Documents/citadel_compiler`, `Project8_Staging`=`<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging`, `Reduced_CSDK_10_Staging`=`<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10`, `open_deadlock_core_10_D`=`<legacy-home>/Documents/open_deadlock_core`, `open_deadlock_core_11_D`=`<legacy-home>/Documents/open_deadlock_core11`, `Reduced_CSDK_10_D`=`<legacy-home>/Documents/Reduced CSDK 10`, `Reduced_CSDK_12_D`=`<legacy-home>/Documents/Reduced_CSDK_12`, `citadel_lua`=`<legacy-home>/Downloads/citadel_lua`, `Community_SDK_11`=`<legacy-home>/Downloads/Community SDK 11`, `Deadlock_Compiler_Assistant`=`<legacy-home>/Downloads/Deadlock Compiler Assistant Tool`, `Reduced_CSDK_12_Downloads`=`<legacy-home>/Downloads/Reduced_CSDK_12`
+**Family project locations (56):** `agent_god_build`=`<drive-F>/agent_god_build`, `civ_target`=`<drive-F>/civ_target`, `ala-system`=`<drive-F>/Documents/ala-system`, `alacripose-landing`=`<drive-F>/Documents/alacripose-landing`, `AWA3D`=`<drive-F>/Documents/AWA3D`, `brass-meridian`=`<drive-F>/Documents/brass-meridian`, `bspt`=`<drive-F>/Documents/bspt`, `civilian-restore`=`<drive-F>/Documents/civilian-restore`, `deadlock-classic`=`<drive-F>/Documents/deadlock-classic`, `deadlock-model-forge-bridge`=`<drive-F>/Documents/deadlock-model-forge-bridge`, `income-engine`=`<drive-F>/Documents/income-engine`, `laya-cua-agent`=`<drive-F>/Documents/laya-cua-agent`, `mako-ios6`=`<drive-F>/Documents/mako-ios6`, `mc3-client13`=`<drive-F>/Documents/mc3-client13`, `minidoc`=`<drive-F>/Documents/minidoc`, `popit-blender`=`<drive-F>/Documents/popit-blender`, `popit-shell`=`<drive-F>/Documents/popit-shell`, `portal-shell`=`<drive-F>/Documents/portal-shell`, `stripe`=`<drive-F>/Documents/stripe`, `wayfinder-hand`=`<drive-F>/Documents/wayfinder-hand`, `Reduced_CSDK_10_F`=`<drive-F>/Downloaded Files/Reduced CSDK 10`, `goose-work`=`<drive-F>/goose-work`, `gpui-probe`=`<drive-F>/gpui-probe`, `mods`=`<drive-F>/mods`, `planet-shploingus`=`<drive-F>/planet-shploingus`, `shploingus`=`<drive-F>/shploingus`, `shploingus-game`=`<drive-F>/shploingus-game`, `shploingus-mod-sources`=`<drive-F>/shploingus-mod-sources`, `agent_god_files`=`<home>/Documents/agent_god_files`, `ala_civ_bots_prototype`=`<home>/Documents/ala_civ_bots_prototype`, `ala_package_designer`=`<home>/Documents/ala_package_designer`, `db-mc-indev`=`<home>/Documents/db-mc-indev`, `deadlock-model-forge`=`<home>/Documents/deadlock-model-forge`, `dl-enclave`=`<home>/Documents/dl-enclave`, `one-lane`=`<home>/Documents/one-lane`, `openlock`=`<home>/Documents/openlock`, `openlock_modern`=`<home>/Documents/openlock_modern`, `portal_shell`=`<home>/Documents/portal_shell`, `secure-shell`=`<home>/Documents/secure-shell`, `secure_shell_v2`=`<home>/Documents/secure_shell_v2`, `shploingus-clean`=`<home>/Documents/shploingus-clean`, `soul-lens`=`<home>/Documents/soul-lens`, `testport1`=`<home>/Documents/testport1`, `AWSO_BSPT-main`=`<home>/Downloads/AWSO_BSPT-main`, `Reduced_CSDK_13`=`<home>/Downloads/Reduced_CSDK_13`, `citadel_compiler`=`<legacy-home>/Documents/citadel_compiler`, `Project8_Staging`=`<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging`, `Reduced_CSDK_10_Staging`=`<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10`, `open_deadlock_core_10_D`=`<legacy-home>/Documents/open_deadlock_core`, `open_deadlock_core_11_D`=`<legacy-home>/Documents/open_deadlock_core11`, `Reduced_CSDK_10_D`=`<legacy-home>/Documents/Reduced CSDK 10`, `Reduced_CSDK_12_D`=`<legacy-home>/Documents/Reduced_CSDK_12`, `citadel_lua`=`<legacy-home>/Downloads/citadel_lua`, `Community_SDK_11`=`<legacy-home>/Downloads/Community SDK 11`, `Deadlock_Compiler_Assistant`=`<legacy-home>/Downloads/Deadlock Compiler Assistant Tool`, `Reduced_CSDK_12_Downloads`=`<legacy-home>/Downloads/Reduced_CSDK_12`
 
 **Debian-side locations (3):** `debian-popit-shell`=`<debian>/home/alacrity/civilian-restore`, `debian-cua-devkit`=`<debian>/home/alacrity/cua-devkit`, `debian-popit-driver`=`<debian>/home/alacrity/popit-driver`
 
@@ -65,7 +79,7 @@ don’t prematurely abstract. don’t write code if someone else already did it 
 **Security check:** `python probes/family_project_audit.py check` must be `held`; the heredoc audit and the full-history secret scan run before any publication.
 **Exhaustive sweep:** `probes/sweep.json` digest `blake3:f7d9536b42c4`, 55 projects, security checks 9/55; stage states: a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
 **Current work, current step:** a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
-**Header digest:** `blake3:b212e42554b5510de3d78a6227ae901b81419113c749484f98315e9492459345`
+**Header digest:** `blake3:d353654869c91a33fccaecd267f3f6afe1f3f799641b70257c24026716bc02ff`
 **family-permanent-fixture:end**
 
 # alacripose-landing — family project authority
@@ -76,8 +90,8 @@ This project carries the family project audit and the non-authoritative harness 
 
 **family-project-audit:begin**
 **Block schema:** `civilian-restore.family-project-agents/3`.
-**Canonical record:** `civilian-restore/docs/FAMILY-PROJECT-AUDIT.md` digest `blake3:a5bfccd60184`.
-**Roster:** 55 extracted projects and 10 archive-only projects across the drives named in the canonical record.
+**Canonical record:** `civilian-restore/docs/FAMILY-PROJECT-AUDIT.md` digest `blake3:06107000de2f`.
+**Roster:** 56 extracted projects and 10 archive-only projects across the drives named in the canonical record.
 **Folder boundary:** non-authoritative, recorded 2026-11-26 and 2026-11-29.
 **Exhaustive sweep:** `probes/sweep.json` digest `blake3:f7d9536b42c4`, 55 projects, security checks 9/55; stage states: a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
 **CSDK lineage:** family CSDK 10, 11, 12 and 13 checkouts are family-owned. They are not the official CSDK.
@@ -100,6 +114,7 @@ That staging tree is not the official CSDK.
 | `bspt` | `<drive-F>/Documents/bspt` | `none` | none | 0 | none | none | yes |
 | `civilian-restore` | `<drive-F>/Documents/civilian-restore` | `none dirty` | py:14, cs:1 | 2 | none | blake3, cosign, ed25519, gpg, sha-256, sha256, signify | yes |
 | `deadlock-classic` | `<drive-F>/Documents/deadlock-classic` | `c1e1a9229c59 dirty` | py:34, js:4, cs:1, sh:1 | 0 | none, dist:2 | ed25519, sha-256, sha256 | yes |
+| `deadlock-model-forge-bridge` | `<drive-F>/Documents/deadlock-model-forge-bridge` | `none` | rs:6 | 0 | Cargo.toml | blake3 | yes |
 | `income-engine` | `<drive-F>/Documents/income-engine` | `none` | py:7, js:1, mjs:1 | 0 | none | sha256 | yes |
 | `laya-cua-agent` | `<drive-F>/Documents/laya-cua-agent` | `none` | py:31, sh:7 | 0 | pyproject.toml | gpg, sha256 | yes |
 | `mako-ios6` | `<drive-F>/Documents/mako-ios6` | `68af4d0808a1` | h:1504, c:1116, cpp:130, sh:23, py:5, js:1 | 1 | none | blake3, ed25519, sha-256, sha256 | yes |
@@ -132,7 +147,7 @@ That staging tree is not the official CSDK.
 | `secure_shell_v2` | `<home>/Documents/secure_shell_v2` | `e401698344b4 dirty` | py:28 | 0 | none | blake3, ed25519, sha-256, sha256 | yes |
 | `shploingus-clean` | `<home>/Documents/shploingus-clean` | `4681e1808eea` | rs:430, sh:12, py:4, cpp:1 | 3 | Cargo.toml | sha-256, sha256 | yes |
 | `soul-lens` | `<home>/Documents/soul-lens` | `ca311a4fb0f5 dirty` | js:28, py:15, ps1:2 | 5 | none, dist:2 | sha-256, sha256 | yes |
-| `testport1` | `<home>/Documents/testport1` | `d3151222e3c2 dirty` | rs:86, py:5 | 2 | Cargo.toml | sha-256, sha256 | yes |
+| `testport1` | `<home>/Documents/testport1` | `d3151222e3c2 dirty` | rs:86, py:5 | 2 | Cargo.toml | sha-256, sha256 | no |
 | `AWSO_BSPT-main` | `<home>/Downloads/AWSO_BSPT-main` | `none` | py:9, js:1, sh:1 | 0 | none | ed25519, gpg, sha-256, sha256 | yes |
 | `Reduced_CSDK_13` | `<home>/Downloads/Reduced_CSDK_13` | `none` | js:4 | 4 | none | blake3, sha256 | yes |
 | `citadel_compiler` | `<legacy-home>/Documents/citadel_compiler` | `none` | none | 0 | none | none | yes |
@@ -162,6 +177,6 @@ That staging tree is not the official CSDK.
 
 This block is generated from `civilian-restore/probes/family_project_audit.py`.
 Refresh it from the canonical record. Do not hand-edit it.
-Block digest: `blake3:a5bfccd60184`.
+Block digest: `blake3:06107000de2f`.
 **family-project-audit:end**
 **Register digest:** `blake3:79b6276001496b4f8421329febb0a80cf3a8a7d8a65b43e12b5900ed3d967b63`
