@@ -77,9 +77,9 @@ don’t prematurely abstract. don’t write code if someone else already did it 
 
 **Prose ledger:** `AGENTS.md`, `AGENTS-LOG.md`, `docs/`, `docs/prose/`. **Automated ledger:** `logs/authority/`, `logs/records/`, `ledger/`, `data/probes/`, `probes/sweep.json`, `probes/stages/`.
 **Security check:** `python probes/family_project_audit.py check` must be `held`; the heredoc audit and the full-history secret scan run before any publication.
-**Exhaustive sweep:** `probes/sweep.json` digest `blake3:f7d9536b42c4`, 55 projects, security checks 9/55; stage states: a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
+**Exhaustive sweep:** `probes/sweep.json` digest `blake3:0238ed90c7ce`, 56 projects, security checks 9/56; stage states: a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
 **Current work, current step:** a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
-**Header digest:** `blake3:7785db6f303c96ad74a3b0e23559fe72f9da18d126f1c847eb1810bc650a7b7f`
+**Header digest:** `blake3:1983aa214ffc02adb6d7009c5759bd72815a24a88b1360887c278d21f1d67202`
 **family-permanent-fixture:end**
 
 # alacripose-landing — family project authority
@@ -93,7 +93,7 @@ This project carries the family project audit and the non-authoritative harness 
 **Canonical record:** `civilian-restore/docs/FAMILY-PROJECT-AUDIT.md` digest `blake3:06107000de2f`.
 **Roster:** 56 extracted projects and 10 archive-only projects across the drives named in the canonical record.
 **Folder boundary:** non-authoritative, recorded 2026-11-26 and 2026-11-29.
-**Exhaustive sweep:** `probes/sweep.json` digest `blake3:f7d9536b42c4`, 55 projects, security checks 9/55; stage states: a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
+**Exhaustive sweep:** `probes/sweep.json` digest `blake3:0238ed90c7ce`, 56 projects, security checks 9/56; stage states: a-engine-tunnel-session=held, b-civ01-store=held, c-popit-package-and-desk=held.
 **CSDK lineage:** family CSDK 10, 11, 12 and 13 checkouts are family-owned. They are not the official CSDK.
 **Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work.
 **WSL role:** WSL on the desktop is the transport to the physical Debian machine, never a workspace. Debian work (builds, tests, servers, stores, residents, logs) runs on that machine through the family ssh path the owning project resolves locally; a host address is never written into a public file. A server, store, resident, build or log created inside the WSL filesystem is a recorded collision, `wsl-workspace-substitution`, not a result. WSL was never the restore target and it never stands in for the Debian machine: a working Debian machine exists, so a project that answers a Debian act from WSL, or reports Debian work as done because WSL answered, records `wsl-stands-in-for-debian` and the act stays unrun. The Debian machine has a visible surface: LXQt on its own DISPLAY :0 at 1024x768, signed in as the owner, reached over its ssh path and driven there with xdotool and ImageMagick `import` captures. A GUI act on that machine is performed on that surface; the WSLg display of the desktop's WSL distro is a different surface and is never presented as the Debian machine's screen.
@@ -179,4 +179,4 @@ This block is generated from `civilian-restore/probes/family_project_audit.py`.
 Refresh it from the canonical record. Do not hand-edit it.
 Block digest: `blake3:06107000de2f`.
 **family-project-audit:end**
-**Register digest:** `blake3:2b02ec0690515bf42a41738c450eac28be7017ef088fd5e0fba095624aed3271`
+**Register digest:** `blake3:5e688314fc1086a263d78f2da0841e1cd0d508e1f11255a6c4eefe0d916ff06f`
